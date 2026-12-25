@@ -1,0 +1,5 @@
+"comparison","evidence_confidence","evidence_length"
+"Both correct",0.740368544533923,173.929405657929
+"Both incorrect",0.67102567503388,168.27743902439
+"Claim-only model only correct",0.606483641555905,187.86624928856
+"Evidence model only correct",0.611286287363849,176.050878815911

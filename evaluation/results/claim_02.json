@@ -1,0 +1,121 @@
+{
+  "status": "evidence_found",
+  "verdict": "REFUTES",
+  "claim": "The Earth revolves around the Sun.",
+  "message": "Retrieved evidence contradicts the claim.",
+  "selected_evidence": {
+    "title": "Chapter 2: Reference Systems - NASA Science",
+    "evidence": "Earth revolves in orbit around the Sun in 365 days, 6 hours, 9 minutes with reference to the stars, at a speed ranging from 29.29 to 30.29 km/s. The 6 hours, 9 minutes adds up to about an extra day every fourth year, which is designated a leap year, with the extra day added as February 29th. Earth's orbit is elliptical and reaches its closest approach to the Sun, a perihelion of 147,090,000 km, on about January fourth of each year. Aphelion comes six months later at 152,100,000 km. [...] ### Epochs\n\nBecause we make observations from Earth, knowledge of Earth's natural motions is essential. As described above, our planet rotates on its axis daily and revolves around the Sun annually. Its axis precesses and nutates. Even the \"fixed\" stars move about on their own. Considering all these motions, a useful coordinate system for locating stars, planets, and spacecraft must be pinned to a single snapshot in time. This snapshot is called an epoch. [...] ### Rotation and Revolution\n\n\"Rotation\" refers to an object's spinning motion about its own axis. \"Revolution\" refers the object's orbital motion around another object. For example, Earth _rotates_ on its own axis, producing the 24-hour day. Earth _revolves_ about the Sun, producing the 365-day year. A satellite revolves around a planet.\n\n### Earth's Rotation",
+    "url": "https://science.nasa.gov/learn/basics-of-space-flight/chapter2-1",
+    "search_score": 0.90039873,
+    "contradiction_probability": 0.06989268213510513,
+    "entailment_probability": 0.08260086923837662,
+    "neutral_probability": 0.8475064635276794,
+    "nli_prediction": "neutral",
+    "nli_confidence": 0.8475064635276794,
+    "relevance_score": 0.8792418234110717
+  },
+  "candidates": [
+    {
+      "title": "Chapter 2: Reference Systems - NASA Science",
+      "evidence": "Earth revolves in orbit around the Sun in 365 days, 6 hours, 9 minutes with reference to the stars, at a speed ranging from 29.29 to 30.29 km/s. The 6 hours, 9 minutes adds up to about an extra day every fourth year, which is designated a leap year, with the extra day added as February 29th. Earth's orbit is elliptical and reaches its closest approach to the Sun, a perihelion of 147,090,000 km, on about January fourth of each year. Aphelion comes six months later at 152,100,000 km. [...] ### Epochs\n\nBecause we make observations from Earth, knowledge of Earth's natural motions is essential. As described above, our planet rotates on its axis daily and revolves around the Sun annually. Its axis precesses and nutates. Even the \"fixed\" stars move about on their own. Considering all these motions, a useful coordinate system for locating stars, planets, and spacecraft must be pinned to a single snapshot in time. This snapshot is called an epoch. [...] ### Rotation and Revolution\n\n\"Rotation\" refers to an object's spinning motion about its own axis. \"Revolution\" refers the object's orbital motion around another object. For example, Earth _rotates_ on its own axis, producing the 24-hour day. Earth _revolves_ about the Sun, producing the 365-day year. A satellite revolves around a planet.\n\n### Earth's Rotation",
+      "url": "https://science.nasa.gov/learn/basics-of-space-flight/chapter2-1",
+      "search_score": 0.90039873,
+      "contradiction_probability": 0.06989268213510513,
+      "entailment_probability": 0.08260086923837662,
+      "neutral_probability": 0.8475064635276794,
+      "nli_prediction": "neutral",
+      "nli_confidence": 0.8475064635276794,
+      "relevance_score": 0.8792418234110717
+    },
+    {
+      "title": "Earth's Rotation & Revolution Around the Sun Explained | Britannica",
+      "evidence": "The newly formed planets inherited the angular momentum of the solar nebula—basically, keeping the original rotation going. (The Sun spins, too, but much slower—only about one rotation per month.)\nEarth doesn’t just rotate, though—it also revolves around the Sun. In approximately 365 days, 6 hours, and 9 minutes, Earth completes one full trip around our home star. This extra quarter of a day is a bit of a headache for our calendars. [...] So…we know that Earth spins because of the solar nebula’s rotation, but why does it revolve around the Sun? Basically, because the Sun is so ridiculously big. The star is more than 100 times wider and 300,000 times more massive than our planet.\nAs a result, its gravitational pull is significantly greater than that of any of the planets. The Sun’s gravity holds them in its orbit. Earth never stood a chance. [...] While Earth’s rotation is causing day and night, its revolution is causing the seasons. As our planet revolves around the Sun, different hemispheres tilt toward and away from the Sun. Tilt toward the Sun and you get summer; tilt away, and it’s winter.\nSpring and fall include the halfway points, at which everyone gets a fair share of the light—about 12 hours of daylight and 12 hours of night.",
+      "url": "https://www.britannica.com/video/Earth-rotation-axis-revolution-Sun/-159380",
+      "search_score": 0.8976328,
+      "contradiction_probability": 0.18400804698467255,
+      "entailment_probability": 0.051721494644880295,
+      "neutral_probability": 0.7642704248428345,
+      "nli_prediction": "neutral",
+      "nli_confidence": 0.7642704248428345,
+      "relevance_score": 0.8442878499371338
+    },
+    {
+      "title": "Earth's orbit - Wikipedia",
+      "evidence": "Earth orbits the Sun at an average distance of 149.60 million km (92.96 million mi), or 8.317 light-minutes, in a counterclockwise direction as viewed from above the Northern Hemisphere. One complete orbit takes 365.256 days (1 sidereal year), during which time Earth has traveled 940 million km (584 million mi). Ignoring the influence of other Solar System bodies, Earth's orbit, also called Earth's revolution, is an ellipse with the Earth–Sun barycenter as one focus \"Focus (geometry)\") with a [...] From a vantage point above the north pole of either the Sun or Earth, Earth would appear to revolve in a counterclockwise direction around the Sun. From the same vantage point, both the Earth and the Sun would appear to rotate in a counterclockwise direction.\n\n## History of study\n\n[edit]\n\nMain article: Heliocentrism\n\n in comparison to the geocentric model (upper panel), not to scale [...] As seen from Earth, the planet's orbital prograde motion makes the Sun appear to move with respect to other stars at a rate of about 1° eastward per solar day (or a Sun or Moon diameter every 12 hours). Earth's orbital speed averages 29.78 km/s (18.50 mi/s; 107,208.00 km/h; 66,615.96 mph), which is fast enough to cover the planet's diameter in 7 minutes and the distance to the Moon in 4 hours. The point towards which the Earth in its solar orbit is directed at any given instant is known as the",
+      "url": "https://en.wikipedia.org/wiki/Earth%27s_orbit",
+      "search_score": 0.89053273,
+      "contradiction_probability": 0.6476791501045227,
+      "entailment_probability": 0.09495273977518082,
+      "neutral_probability": 0.25736820697784424,
+      "nli_prediction": "contradiction",
+      "nli_confidence": 0.6476791501045227,
+      "relevance_score": 0.793391298041809
+    },
+    {
+      "title": "Is it wrong to say that the sun turns around the earth ? : r/AskPhysics",
+      "evidence": "Here is a hypothesis: The Earth is ROUND, and revolves AROUND the Sun.Image 19 r/HypotheticalPhysics•3mo ago    ### Here is a hypothesis: The Earth is ROUND, and revolves AROUND the Sun.    50 upvotes ·77 comments    \n\n  \n\n   Excluding Seasons, does the Earth's orbit around the sun contribute to any physical processes?Image 20 r/askscience•1mo ago    ### Excluding Seasons, does the Earth's orbit around the sun contribute to any physical processes?    570 upvotes ·129 comments [...] According to the National Science Foundation—26% of Americans believe that the Sun revolves around the Earth. This belief is much more common than support for the Flat Earth Theory, which \"only\" polls at 10%. Other polls—16% of Germans and 32% of Russians believe that the Sun orbits the Earth.Image 27 r/Astronomy•10mo ago    ### According to the National Science Foundation—26% of Americans believe that the Sun revolves around the Earth. This belief is much more common than support for the [...] If you constructed a model with a stationary Earth and the sun revolving around it, in order for that model to match reality you'd have to introduce one or more \"fictitious forces\" with no physical cause to produce the effects of being in an accelerating frame. The same is not true the other way around.\n\nSometimes when trying to calculate things the maths is easier if we swap to a non-inertial reference frame and accept these fictitious forces, so these frames do have a use.\n\n1 more reply",
+      "url": "https://www.reddit.com/r/AskPhysics/comments/1hfqp71/is_it_wrong_to_say_that_the_sun_turns_around_the",
+      "search_score": 0.83452857,
+      "contradiction_probability": 0.16725865006446838,
+      "entailment_probability": 0.029444778338074684,
+      "neutral_probability": 0.8032966256141663,
+      "nli_prediction": "neutral",
+      "nli_confidence": 0.8032966256141663,
+      "relevance_score": 0.8220357922456665
+    },
+    {
+      "title": "Earth's Orbit and Rotation | Science Lesson For Kids in Grades 3-5",
+      "evidence": "The Earth moves in two different ways. Earth orbits the sun once a year and rotates on its axis once a day. The Earth’s orbit makes a circle around the sun. At the same time the Earth orbits around the sun, it also spins. In science, we call that rotating on its axis. Since the Earth orbits the sun AND rotates on its axis at the same time we experience seasons, day and night, and changing shadows throughout the day.\n\nTo better understand Earth’s rotation around the sun…. [...] diagram of earth's orbit around the sun taking 365.25 days\n\nWhile the Earth is rotating on its axis, it also orbits the sun. It takes a little more than 365 days for the Earth to make a complete trip around the sun.\n\nOther planets have different orbital times. It takes only 87 days for Mercury to orbit the sun, but 12 years for Jupiter to make the journey. [...] As Earth rotates, it seems like the sun is moving across the sky, but it’s really the Earth that is spinning. It takes 24 hours to complete one rotation, which is why there are 24 hours in one day.\n\nIn other words, if the sun is visible in the morning starting around 6:00 AM, the Earth will spin completely around by the next morning at 6:00 AM and you will see the sun in about the same place.\n\n### The Earth orbits around the sun every 365.25 days.",
+      "url": "https://www.generationgenius.com/blog/earth-rotation-and-orbit",
+      "search_score": 0.7101667,
+      "contradiction_probability": 0.06877075135707855,
+      "entailment_probability": 0.022481732070446014,
+      "neutral_probability": 0.9087474942207336,
+      "nli_prediction": "neutral",
+      "nli_confidence": 0.9087474942207336,
+      "relevance_score": 0.7895990176882934
+    },
+    {
+      "title": "When did we realize Earth orbits the Sun?",
+      "evidence": "Login / Register\n Logout\n Shop\n Subscribe\n\nFrom the March 2017 issue\n\n# When did we realize that Earth orbits the Sun?\n\nBy Astronomy Staff   |   Published: April 12, 2024  | Last updated on May 20, 2024\n\n  \n \n\n8980150253_4ac1b9cc30_b\n\nFlickr/ Kevin Gill\n\nQ: What are the accepted proofs that Earth revolves around the Sun? When did this realization take place?\n\nBob James  \n Las Vegas [...] A: We had no direct view of Earth until the dawn of the Space Age. Finding physical evidence that our planet revolves around the Sun took some clever thinking to prove that this heliocentric model of our solar system represents reality. [...] With improved telescopes, astronomers started looking for another proof of Earth’s motion around the Sun, stellar parallax. Earth’s orbit is huge — some 186 million miles (300,000,000 kilometers) in diameter. If an astronomer measures the position of a nearby star, and then measures it again six months later, the star’s apparent position against the background of more distant stars should shift a tiny amount.",
+      "url": "https://www.astronomy.com/science/when-did-we-realize-that-the-earth-orbits-the-sun",
+      "search_score": 0.6912478,
+      "contradiction_probability": 0.4010370373725891,
+      "entailment_probability": 0.01908314786851406,
+      "neutral_probability": 0.5798798203468323,
+      "nli_prediction": "neutral",
+      "nli_confidence": 0.5798798203468323,
+      "relevance_score": 0.6467006081387329
+    },
+    {
+      "title": "Animation Shows Changing Seasons As the Earth Orbits the Sun - Business Insider",
+      "evidence": "Earth is currently tilted 23.4 degrees relative to the plane where most objects in the solar system orbit the sun. That means that as our planet travels in a nearly circular orbit around the sun, different parts of the globe receive different amounts of sunlight throughout the course of a year. [...] Most places experience four noticeable seasons: spring, summer, autumn, and winter. Below, view how the seasons change with Earth's orbit around the sun:\n\nEleanor Lutz, an award-winning graphics designer who has worked for The New York Times and the Dutch newspaper De Volkskrant, made the animation in 2019 using open data from NASA, USGS, and Natural Earth. [...] Earth is divided into a northern and southern hemisphere by an imaginary ring called the equator. When the northern hemisphere is leaning toward the sun in June, it experiences summer. That's when the sun's rays hit that part of Earth more directly, heating Earth's surface. When it's summer in the northern hemisphere, it's winter in the southern hemisphere.",
+      "url": "https://www.businessinsider.com/animation-shows-changing-seasons-as-the-earth-orbits-the-sun",
+      "search_score": 0.62523276,
+      "contradiction_probability": 0.5308690667152405,
+      "entailment_probability": 0.2663280665874481,
+      "neutral_probability": 0.20280279219150543,
+      "nli_prediction": "contradiction",
+      "nli_confidence": 0.5308690667152405,
+      "relevance_score": 0.5874872826860962
+    },
+    {
+      "title": "Day and Night – The Rotation of the Earth",
+      "evidence": "Now, here's the fun part - when one side of Earth is facing towards the sun, that side experiences daylight. And when the other side of Earth is facing away from the sun, that side experiences night time. So, as the Earth rotates, different parts of the planet are exposed to the sun's light, while other parts are in the shadows, creating day and night. [...] In space, the Earth moves in different ways. One way the Earth moves is by spinning on its axis. An axis is an imaginary line that runs through the Earth’s center. This spinning movement on its axis is called a rotation. \r\rAs it rotates, part of the Earth is facing the sun. This part of the Earth it lit up and experiences daytime. At the same time, the opposite side of the Earth is facing away from the sun. This part of the Earth is in darkness and it is nighttime. [...] ### Transcript\n[0:00] [Music]\n[0:07] what causes the repeating pattern of day and night in space the earth moves in\n[0:17] different ways one way the earth moves\n[0:23] is by spinning on its axis an axis is an imaginary line that runs through the Earth's center this spinning movement on\n[0:32] its axis is called a rotation as it rotates part of the earth is facing the\n[0:41] Sun this part of the earth is lit up and\n[0:46] experiences daytime at the same time the",
+      "url": "https://www.youtube.com/watch?v=MtRzy2TJAOQ",
+      "search_score": 0.4921643,
+      "contradiction_probability": 0.9285808205604553,
+      "entailment_probability": 0.02617114968597889,
+      "neutral_probability": 0.045247968286275864,
+      "nli_prediction": "contradiction",
+      "nli_confidence": 0.9285808205604553,
+      "relevance_score": 0.6667309082241821
+    }
+  ],
+  "source_count": 8,
+  "relevant_source_count": 8,
+  "supporting_source_count": 0,
+  "contradicting_source_count": 1,
+  "conflicting_evidence": false
+}

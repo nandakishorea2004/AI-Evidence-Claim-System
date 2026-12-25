@@ -1,0 +1,121 @@
+{
+  "status": "conflicting_evidence",
+  "verdict": "NOT_ENOUGH_INFO",
+  "claim": "The chemical symbol for oxygen is Ox.",
+  "message": "Sources contain both supporting and contradicting evidence.",
+  "selected_evidence": {
+    "title": "Oxygen | Discovery, Symbol, Properties, Uses, & Facts | Britannica",
+    "evidence": "The chemical symbol for oxygen is O, and its atomic number is 8. Oxygen, a nonmetallic chemical element in Group 16 of the periodic table, is a colorless, odorless, and tasteless gas essential for living organisms. It readily forms compounds with almost all other elements. Oxygen has two allotropic forms: diatomic ((O\\_2)) and triatomic (ozone, (O\\_3)).\n  \n  2 Britannica SourcesCreated from Britannica articlesusing AI. AI can make mistakes, so verify using Britannica articles.",
+    "url": "https://www.britannica.com/science/oxygen/Introduction",
+    "search_score": 0.7999117,
+    "contradiction_probability": 0.998046875,
+    "entailment_probability": 0.0010538101196289062,
+    "neutral_probability": 0.001010894775390625,
+    "nli_prediction": "contradiction",
+    "nli_confidence": 0.998046875,
+    "relevance_score": 0.87916577
+  },
+  "candidates": [
+    {
+      "title": "OXYGEN CHEMICAL SYMBOL",
+      "evidence": "Oxygen was discovered independently by Carl Wilhelm Scheele and Joseph Priestley in the 18th century. Priestley called it \"dephlogisticated air,\" while Antoine Lavoisier later named it \"oxygen,\" meaning \"acid-former\" in Greek, based on the mistaken belief that oxygen was essential to all acids. The adoption of \"O\" as the chemical symbol followed the development of the periodic table and the standardization of chemical nomenclature. This symbol became a universal shorthand for oxygen, [...] Oxygen chemical symbol might seem straightforward at first glance—just the letter \"O\" on the periodic table. But behind this simple symbol lies a fascinating story that connects chemistry, history, and everyday life. Whether you're a student diving into the world of science or simply curious about the elements that make up our universe, understanding what the oxygen chemical symbol represents opens a window into how this vital element interacts with the world around us. [...] The oxygen chemical symbol is \"O.\" This single-letter symbol is the standardized representation of the element oxygen, which is atomic number 8 on the periodic table. But why \"O\"? The symbol comes directly from the element's name, making it easy to recognize and remember.",
+      "url": "https://beeclassifieds.beenews.com/info/188/4TW/gpAei7/chemical_symbol",
+      "search_score": 0.81405276,
+      "contradiction_probability": 0.908203125,
+      "entailment_probability": 0.0709228515625,
+      "neutral_probability": 0.0208587646484375,
+      "nli_prediction": "contradiction",
+      "nli_confidence": 0.908203125,
+      "relevance_score": 0.8517129059999999
+    },
+    {
+      "title": "1. What is the chemical symbol of Oxygen?",
+      "evidence": "On Answer: a) O Explanation: The chemical symbol for Oxygen is \"O.\" The Symbol for Oxygen is ____ (O/Ox/Og).",
+      "url": "https://www.facebook.com/groups/343008874133762/posts/1528188275615810",
+      "search_score": 0.81405276,
+      "contradiction_probability": 0.9970703125,
+      "entailment_probability": 0.0010623931884765625,
+      "neutral_probability": 0.0020160675048828125,
+      "nli_prediction": "contradiction",
+      "nli_confidence": 0.9970703125,
+      "relevance_score": 0.887259781
+    },
+    {
+      "title": "The Symbol for Oxygen is ____ (O/Ox/Og).",
+      "evidence": "Oxygen is the element with atomic number 8 and represented by the symbol O. Oxygen is a chemical element with the symbol O and atomic number 8.",
+      "url": "https://www.facebook.com/groups/163953887750801/posts/1989837255162446",
+      "search_score": 0.8118252,
+      "contradiction_probability": 0.9814453125,
+      "entailment_probability": 0.00965118408203125,
+      "neutral_probability": 0.0087890625,
+      "nli_prediction": "contradiction",
+      "nli_confidence": 0.9814453125,
+      "relevance_score": 0.879673245
+    },
+    {
+      "title": "Oxygen | Discovery, Symbol, Properties, Uses, & Facts | Britannica",
+      "evidence": "The chemical symbol for oxygen is O, and its atomic number is 8. Oxygen, a nonmetallic chemical element in Group 16 of the periodic table, is a colorless, odorless, and tasteless gas essential for living organisms. It readily forms compounds with almost all other elements. Oxygen has two allotropic forms: diatomic ((O\\_2)) and triatomic (ozone, (O\\_3)).\n  \n  2 Britannica SourcesCreated from Britannica articlesusing AI. AI can make mistakes, so verify using Britannica articles.",
+      "url": "https://www.britannica.com/science/oxygen/Introduction",
+      "search_score": 0.7999117,
+      "contradiction_probability": 0.998046875,
+      "entailment_probability": 0.0010538101196289062,
+      "neutral_probability": 0.001010894775390625,
+      "nli_prediction": "contradiction",
+      "nli_confidence": 0.998046875,
+      "relevance_score": 0.87916577
+    },
+    {
+      "title": "[Solved] What is the chemical symbol for oxygen?",
+      "evidence": "- Oxygen is a chemical element with the symbol O and an atomic number of 8.\n- It is one of the most abundant elements on Earth and is essential for life as it is used in the process of cellular respiration.\n- The symbol O is derived from the first letter of the element's name, which is a standard convention in the periodic table.\n- It is a highly reactive nonmetal and an oxidizing agent that readily forms compounds (notably oxides) with most elements. [...] Important Points\n\n- Incorrect Options:\n  \n  - Oc: This is not a recognized chemical symbol for oxygen.\n  - Om: This does not correspond to any element in the periodic table.\n  - Os: This is the symbol for the element osmium, not oxygen.\n- Periodic Table Context:\n  \n  - Oxygen is a part of the chalcogen group (Group 16) in the periodic table.\n  - It is classified as a nonmetal and is the second most electronegative element after fluorine.\n- Oxygen is a part of the\n\nLast updated on Jun 23, 2026 [...] ## Question\n\n# What is the chemical symbol for oxygen?\n\nView all MP Forest Guard Papers &gt;\n\n## Answer (Detailed Solution Below)\n\nFree Tests\n\nView all Free tests &gt;\n\n## Detailed Solution\n\nThe correct answer is O.\n\nKey Points",
+      "url": "https://testbook.com/question-answer/what-is-the-chemical-symbol-for-oxygen--69b8f27f35d492716af8c4de",
+      "search_score": 0.79865825,
+      "contradiction_probability": 0.83984375,
+      "entailment_probability": 0.049957275390625,
+      "neutral_probability": 0.1099853515625,
+      "nli_prediction": "contradiction",
+      "nli_confidence": 0.83984375,
+      "relevance_score": 0.81513245
+    },
+    {
+      "title": "What is the chemical symbol for oxygen?",
+      "evidence": "Oxygen is represented by the symbol O. It has atomic number 8 and is essential for respiration.",
+      "url": "https://www.facebook.com/groups/1409918007401114/posts/1726770182382560",
+      "search_score": 0.7970834,
+      "contradiction_probability": 0.97802734375,
+      "entailment_probability": 0.005191802978515625,
+      "neutral_probability": 0.016632080078125,
+      "nli_prediction": "contradiction",
+      "nli_confidence": 0.97802734375,
+      "relevance_score": 0.8694609775
+    },
+    {
+      "title": "Oxygen - Properties and Data",
+      "evidence": "Electronegativity3.5 (Pauling original)  \n3.44 (Pauling)  \n3.610 (Allen)  \n3.0 (Mulliken)  \n3.46 (Sanderson)  \n3.50 (Allred-Rochow)  \n8.7861 eV (Gosh Gupta)  \n7.54 eV (Pearson)Electron affinity1.461 113 6(9) eV  \n140.976 0(2) kJ mol-1\n\n \n\n\n\n### Standard Electrode Potential\n\nE0 (V)SymbolNoxName Ox.  \nName Red.Ox.  \nRed.e-\n\n-0.13O0  \n\\- IOxygen  \nHydroperoxy radicalO2 (g) + H+  \n⇄ HO2• (aq)+ e-\n\n0.401O0  \n\\- IIOxygen  \nHydroxy anionO2 (g) + 2 H2O  \n⇄ 4 OH-+ 4 e- [...] Regular nameOxygenChemical symbolOOther namesHistorical namesName meaning, originDiscovery (year)OccurencePosition in the PSEGroup membership\n\n \n\n\n\n## Atomar Properties of Oxygen\n\nAtomic number Z8 = number of protonsStandard Atomic Weight15.999  \nintervall: \\[15.99903, 15.99977]\n\n \n\n\n\n### Electron configuration of Oxygen",
+      "url": "https://www.chemlin.org/chemical-elements/oxygen.php",
+      "search_score": 0.7898827,
+      "contradiction_probability": 0.012939453125,
+      "entailment_probability": 0.97998046875,
+      "neutral_probability": 0.006893157958984375,
+      "nli_prediction": "entailment",
+      "nli_confidence": 0.97998046875,
+      "relevance_score": 0.8659218075
+    },
+    {
+      "title": "Oxygen ***",
+      "evidence": "This short simple guide to the element oxygen will provide facts and information for chemistry students who are learning about the periodic table and in particular the element oxygen. Each chemical element is given a unique chemical symbol which is used all over the world. The chemical symbol for oxygen is O. The chemical symbols of elements come from their English, Greek or Latin names. The first letter of a symbol is always a capital letter and if there are any subsequent letters, they are [...] are placed in order of their atomic numbers. Atomic numbers increase as you move across a row called a group or down a column called a period. The atomic number of oxygen is 8. The element symbol for oxygen is O. The discovery of oxygen is attributed to Joseph Priestley. In 1774, Priestley obtained the element by heating a compound of mercury and oxygen known as red oxide of mercury. The element oxygen is one of over 100 different chemical elements that are known to modern chemistry. Each [...] letters, they are expressed in lowercase. The name originates from the Greek oxis for sharp acid because oxygen was believed to be the key constituent in the formation of acids and the Greek words genen or genesis meaning forming. French chemist Antoine Laurent Lavoier originally thought that oxygen was an acid producer because by burning phosphorus and sulfur and dissolving them in water he was able to produce acids. All of the chemical elements are given a unique atomic number. The atomic",
+      "url": "https://www.youtube.com/watch?v=qYMbh-l-fRs",
+      "search_score": 0.7897206,
+      "contradiction_probability": 0.99072265625,
+      "entailment_probability": 0.004058837890625,
+      "neutral_probability": 0.00518035888671875,
+      "nli_prediction": "contradiction",
+      "nli_confidence": 0.99072265625,
+      "relevance_score": 0.8701214225
+    }
+  ],
+  "source_count": 8,
+  "relevant_source_count": 8,
+  "supporting_source_count": 1,
+  "contradicting_source_count": 7,
+  "conflicting_evidence": true
+}

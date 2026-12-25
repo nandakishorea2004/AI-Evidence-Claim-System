@@ -1,0 +1,121 @@
+{
+  "status": "insufficient_evidence",
+  "verdict": "NOT_ENOUGH_INFO",
+  "claim": "The town of Bellmere introduced a new underwater railway in 2025.",
+  "message": "No sufficiently strong supporting or contradicting evidence was found.",
+  "selected_evidence": {
+    "title": "Engineers begin massive intercontinental underwater railway project - HFP News",
+    "evidence": "Skip to content\n\nHFP News\n\nEngineers begin massive intercontinental underwater railway project\n\n# Engineers begin massive intercontinental underwater railway project\n\nby Kellier Jane\n\nEngineers begin massive intercontinental underwater railway project: A groundbreaking feat of modern engineering has officially moved from the drawing board to the seabed. This ambitious venture aims to link two major continents via a high-speed rail network tucked deep beneath the ocean floor. [...] Engineers are now deploying specialized equipment to begin the initial phase of excavation, signaling a new era of connectivity. This project isn’t just about moving people; it is about reshaping the economic landscape of the entire hemisphere.\n\n## The Vision Behind the Submerged Superhighway [...] However, recent breakthroughs in material science have paved the way for reinforced structures that can withstand immense pressure. These new tunnels will be bored deeper than any prior transit system, carving through bedrock to create a stable path for lightning-fast trains.",
+    "url": "https://www.hilaryfarrerphysiotherapy.co.uk/engineers-begin-massive-intercontinental-underwater-railway-project",
+    "search_score": 0.11496336,
+    "contradiction_probability": 0.0009179115295410156,
+    "entailment_probability": 0.0005445480346679688,
+    "neutral_probability": 0.99853515625,
+    "nli_prediction": "neutral",
+    "nli_confidence": 0.99853515625,
+    "relevance_score": 0.4683920785
+  },
+  "candidates": [
+    {
+      "title": "Revolutionary underwater railway will connect continents in under 30 minutes - HFP News",
+      "evidence": "| Transport Type | Top Speed | Travel Time (500 miles) | Environmental Impact |\n ---  --- |\n| Conventional Rail | 125 mph | 4 hours | Low |\n| Commercial Flight | 550 mph | 1.5 hours (plus airport wait) | High |\n| Underwater Railway | 620+ mph | Under 30 minutes | Minimal |\n\n## Environmental benefits and sustainability [...] The implications for the United Kingdom are profound. As an island nation, our connectivity has always relied on the English Channel or long-haul flights. This new sub-sea network could redefine our relationship with the rest of the world, making international commuting as simple as a trip on the Tube.\n\n## The engineering marvel beneath the waves [...] Building beneath the sea is not a new concept, but the scale of this project far surpasses the Channel Tunnel. Engineers are looking at submerged floating tunnels which sit deep enough to avoid ships but stay above the crushing pressure of the seabed. This “bridge under water” method allows for smoother paths across unpredictable ocean floors.",
+      "url": "https://www.hilaryfarrerphysiotherapy.co.uk?p=2042",
+      "search_score": 0.15469499,
+      "contradiction_probability": 0.0018444061279296875,
+      "entailment_probability": 0.0006084442138671875,
+      "neutral_probability": 0.99755859375,
+      "nli_prediction": "neutral",
+      "nli_confidence": 0.99755859375,
+      "relevance_score": 0.4918404315
+    },
+    {
+      "title": "Bellmere Suburb Profile and Insights - Somners",
+      "evidence": "Bellmere State School is within the suburb, while government secondary schooling is available nearby in Caboolture and enrolment remains subject to current catchment arrangements. Warbu Bellmere Shopping Village provides a local supermarket, pharmacy, dental and everyday services, with Caboolture and Morayfield supplying major shopping, hospital care, rail, tertiary education and a much larger employment base. There is no railway station within Bellmere, although regular buses connect the [...] buses connect the suburb with both Caboolture and Morayfield stations. [...] Bellmere’s western setting has also changed materially since the creation of new localities in the former Caboolture West growth area. Boundary changes in 2023 removed some land historically described as Bellmere, and the Waraba Priority Development Area now begins immediately to the west. Older property records and estate marketing can therefore use Bellmere for places that no longer sit within the present suburb. Waraba will progressively change the wider western growth corridor, but it",
+      "url": "https://www.somners.com/suburbs/bellmere",
+      "search_score": 0.14390805,
+      "contradiction_probability": 0.04779052734375,
+      "entailment_probability": 0.004077911376953125,
+      "neutral_probability": 0.9482421875,
+      "nli_prediction": "neutral",
+      "nli_confidence": 0.9482421875,
+      "relevance_score": 0.465641705
+    },
+    {
+      "title": "Engineers Reveal Progress Engineers confirm that construction is underway on an underwater rail line designed to connect entire continents through a vast deep sea tunnel – M T C News",
+      "evidence": "One of the most significant benefits is the dramatic reduction in travel times between distant regions. Instead of relying on air travel or slow, inefficient sea routes, people and goods could move quickly and efficiently across vast expanses of ocean, opening up new opportunities for business, tourism, and cultural exchange. [...] Skip to content\n\nM T C News\n\n News\n\nNews  \n\n# Engineers Reveal Progress Engineers confirm that construction is underway on an underwater rail line designed to connect entire continents through a vast deep sea tunnel\n\nBy  middletowncafe  /\n\n  Engineers Reveal Progress Engineers confirm that construction is underway on an underwater rail line designed to connect entire continents through a vast deep sea tunnel [...] Amid the swirling currents and crushing depths of the world’s oceans, a bold engineering vision is taking shape – a vast, interconnected network of tunnels designed to revolutionize global transportation and trade. For years, the concept of an underwater railway system linking entire continents seemed like the stuff of science fiction, but now, a team of pioneering engineers has confirmed that construction is underway on this ambitious project.",
+      "url": "https://www.middletowncafe.com.au/engineers-reveal-progress-engineers-confirm-that-construction-is-underway-on-an-underwater-rail-line-designed-to-connect-entire-continents-through-a-vast-deep-sea-tunnel",
+      "search_score": 0.14151853,
+      "contradiction_probability": 0.0021190643310546875,
+      "entailment_probability": 0.000640869140625,
+      "neutral_probability": 0.9970703125,
+      "nli_prediction": "neutral",
+      "nli_confidence": 0.9970703125,
+      "relevance_score": 0.48373924300000004
+    },
+    {
+      "title": "They are building the world's longest high-speed underwater train : it will run beneath the ocean and link two continents in minutes - Kiwi KR",
+      "evidence": "The primary goal of this project is to create a seamless infrastructure corridor between two major landmasses. Historically, crossing these waters required reliance on ferries or expensive air travel, both of which are subject to weather conditions and logistical delays. The new high-speed rail system will operate independently of surface conditions, ensuring 24/7 reliability. [...] If successful, this underwater high-speed railway will serve as a blueprint for other ambitious projects globally. Already, there are discussions about linking other [...] Skip to content\n\nKiwi KR\n\nKiwi KR\n\n# They are building the world’s longest high-speed underwater train : it will run beneath the ocean and link two continents in minutes\n\nBy   admin   /  March 13, 2026  / Internet\n\nThey are building the worlds longest highspeed underwater",
+      "url": "https://www.kiwikr.co.nz/they-are-building-the-worlds-longest-highspeed-underwater",
+      "search_score": 0.12199923,
+      "contradiction_probability": 0.0287628173828125,
+      "entailment_probability": 0.0039825439453125,
+      "neutral_probability": 0.96728515625,
+      "nli_prediction": "neutral",
+      "nli_confidence": 0.96728515625,
+      "relevance_score": 0.46011360050000005
+    },
+    {
+      "title": "Engineers begin massive intercontinental underwater railway project - HFP News",
+      "evidence": "Skip to content\n\nHFP News\n\nEngineers begin massive intercontinental underwater railway project\n\n# Engineers begin massive intercontinental underwater railway project\n\nby Kellier Jane\n\nEngineers begin massive intercontinental underwater railway project: A groundbreaking feat of modern engineering has officially moved from the drawing board to the seabed. This ambitious venture aims to link two major continents via a high-speed rail network tucked deep beneath the ocean floor. [...] Engineers are now deploying specialized equipment to begin the initial phase of excavation, signaling a new era of connectivity. This project isn’t just about moving people; it is about reshaping the economic landscape of the entire hemisphere.\n\n## The Vision Behind the Submerged Superhighway [...] However, recent breakthroughs in material science have paved the way for reinforced structures that can withstand immense pressure. These new tunnels will be bored deeper than any prior transit system, carving through bedrock to create a stable path for lightning-fast trains.",
+      "url": "https://www.hilaryfarrerphysiotherapy.co.uk/engineers-begin-massive-intercontinental-underwater-railway-project",
+      "search_score": 0.11496336,
+      "contradiction_probability": 0.0009179115295410156,
+      "entailment_probability": 0.0005445480346679688,
+      "neutral_probability": 0.99853515625,
+      "nli_prediction": "neutral",
+      "nli_confidence": 0.99853515625,
+      "relevance_score": 0.4683920785
+    },
+    {
+      "title": "Top 5 Underwater Trains In The World -- You Will Love Number 1!",
+      "evidence": "lake sector 5 to salt lake stadium is nearly finished and will be operational soon according to railways the project will ferry 1 million passengers per day by 2035. the metro train is india's first of its kind drawing comparisons to the eurostar which connects london and paris it's estimated that the train will travel at a depth comparable to a 10 story building while underwater the metro trains underwater stretch will be made up of twin tunnels made of 1.4 meter wide concrete rings they've [...] 320 kilometers per hour china's high-speed rail network which spans 12 500 kilometers is the world's largest with the government aiming to complete 38 000 kilometers of track by 2025. number four india's underwater train on february 13 2020 kolkata india's city of joy will host the country's first underwater race the said train is a metro line the east-west corridor and will run between salt lake sector 5 and haura the metro line in question is approximately 16 kilometers long with a portion of [...] making it the city's second metro line number three eurostar the new eurostar the newest train that runs beneath the sea connecting england to france and beyond meet the eurostar e320 one of 17 all new trains set to enter service later next year as part of a 1.57 billion dollar upgrade to the company's trains networks and stations eurostar is a train service that connects london to paris and beyond of course there's a c in the way but the eurostar travels beneath it via the 31 mile channel",
+      "url": "https://www.youtube.com/watch?v=_fq85YpzmyA",
+      "search_score": 0.09518112,
+      "contradiction_probability": 0.230712890625,
+      "entailment_probability": 0.01145172119140625,
+      "neutral_probability": 0.7578125,
+      "nli_prediction": "neutral",
+      "nli_confidence": 0.7578125,
+      "relevance_score": 0.360233672
+    },
+    {
+      "title": "Railway (R)evolution in Denmark: From Odin’s Locomotives to Underwater Tunnels | RAILTARGET",
+      "evidence": "In the following years, Denmark completed its electrification and modernized its railways. As part of this, speeds on selected routes were increased to 200 km/h, and new lines were built. The first domestic Danish line to reach this speed was opened in 2019, connecting Copenhagen with Ringsted. More lines are set to follow. The goal, to be achieved after 2030, is a network connecting major Danish cities at speeds of 200 to 250 km/h. Another significant project is a collaboration with Germany, [...] is evidenced by the decision to electrify the main Danish lines only in 1979. [...] The railway miracle transformed the Danish landscape and strengthened its ties with Europe. Dive into the story of how the construction of railway bridges and tunnels opened new horizons for travel and trade. The railway revolution not only changed Denmark but also solidified its place in Europe.",
+      "url": "https://www.railtarget.eu/technologies-and-infrastructure/railway-revolution-in-denmark-from-odins-locomotives-to-underwater-tunnels-9141.html",
+      "search_score": 0.09170696,
+      "contradiction_probability": 0.005847930908203125,
+      "entailment_probability": 0.0279998779296875,
+      "neutral_probability": 0.96630859375,
+      "nli_prediction": "neutral",
+      "nli_confidence": 0.96630859375,
+      "relevance_score": 0.4415476135
+    },
+    {
+      "title": "The construction of the longest single-headed undersea high-speed railway shield tunnel completed in South China after 33 months | thestructuralengineer.info",
+      "evidence": "An innovative achievement was reached in South China on Friday 15th of March with the completion of the construction of an undersea tunnel for a high-speed railway. The completion of the Zhanjiang Bay Undersea Tunnel lays a solid foundation for the Guangzhou-Zhanjiang High-Speed Railway, expected to be operational by the end of 2025. The tunnel was under construction for 33 months.",
+      "url": "https://www.thestructuralengineer.info/news/the-construction-of-the-longest-single-headed-undersea-high-speed-railway-shield-tunnel-completed-in-south-china-after-33-months",
+      "search_score": 0.073963374,
+      "contradiction_probability": 0.1402587890625,
+      "entailment_probability": 0.0024261474609375,
+      "neutral_probability": 0.857421875,
+      "nli_prediction": "neutral",
+      "nli_confidence": 0.857421875,
+      "relevance_score": 0.38734677440000004
+    }
+  ],
+  "source_count": 8,
+  "relevant_source_count": 0,
+  "supporting_source_count": 0,
+  "contradicting_source_count": 0,
+  "conflicting_evidence": false
+}

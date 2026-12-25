@@ -1,0 +1,121 @@
+{
+  "status": "insufficient_evidence",
+  "verdict": "NOT_ENOUGH_INFO",
+  "claim": "A newly discovered planet named Xylora orbits a star 847 light years away.",
+  "message": "No sufficiently strong supporting or contradicting evidence was found.",
+  "selected_evidence": {
+    "title": "Newly discovered giant planet slingshots around its star",
+    "evidence": "\"This planet is unlike the planets in our solar system, but more than that, it is unlike any other exoplanets we have discovered so far,\" says Sarah Blunt, a Caltech graduate student and first author on the new study publishing in The Astronomical Journal. \"Other planets detected far away from their stars tend to have very low eccentricities, meaning that their orbits are more circular. The fact that this planet has such a high eccentricity speaks to some difference in the way that it either [...] The planet was discovered using the radial velocity method, a workhorse of exoplanet discovery that detects new worlds by tracking how their parent stars \"wobble\" in response to gravitational tugs from those planets. However, analyses of these data usually require observations taken over a planet's entire orbital period. For planets orbiting far from their stars, this can be difficult: a full orbit can take tens or even hundreds of years. [...] \"This planet spends most of its time loitering in the outer part of its star's planetary system in this highly eccentric orbit, then it starts to accelerate in and does a slingshot around its star,\" explains Howard. \"We detected this slingshot motion. We saw the planet come in and now it's on its way out. That creates such a distinctive signature that we can be sure that this is a real planet, even though we haven't seen a complete orbit.\"",
+    "url": "https://phys.org/news/2019-08-newly-giant-planet-slingshots-star.html",
+    "search_score": 0.16424818,
+    "contradiction_probability": 0.0004429817199707031,
+    "entailment_probability": 0.00063323974609375,
+    "neutral_probability": 0.9990234375,
+    "nli_prediction": "neutral",
+    "nli_confidence": 0.9990234375,
+    "relevance_score": 0.49815828300000004
+  },
+  "candidates": [
+    {
+      "title": "Scientists Will Look For Signs of Life on This Newly Discovered Earth-Size Planet : ScienceAlert",
+      "evidence": "Basically, as a planet orbits a star, it doesn't stay fixed in place. The planet exerts a very slight gravitational force on the star, too, causing it to move in a small circle or ellipse.\n\nThis means a star's distance from Earth changes slightly - and, as it does so, its light spectrum changes. As it moves closer to Earth, it is slightly bluer; as it is farther, it becomes slightly redder. This is called the Doppler shift, and it's what the radial velocity method measures. [...] But there is a significant weakness in the transit method. It requires that the planet's orbit be lined up in such a way that it will actually pass between the telescope and the star.\n\nFor exoplanets that aren't aligned in this way, the radial velocity of the host star can be used to infer the presence of an exoplanet. [...] The transit method is one of the most commonly used in the planet-hunting kit. It determines the presence of an exoplanet based on its transits in front of its host star. When the planet orbits between the telescope and the star, the star's light appears to dim.\n\nThis is how the Kepler spacecraft detects exoplanets, and it's found 2,337 confirmed exoplanets this way. This makes the method the most productive way of finding exoplanets, based on sheer numbers.",
+      "url": "https://www.sciencealert.com/exoplanet-11-light-years-away-ross-128-b-biomarkers-close-neighbour",
+      "search_score": 0.17469168,
+      "contradiction_probability": 0.0006871223449707031,
+      "entailment_probability": 0.0007548332214355469,
+      "neutral_probability": 0.99853515625,
+      "nli_prediction": "neutral",
+      "nli_confidence": 0.99853515625,
+      "relevance_score": 0.5042290705
+    },
+    {
+      "title": "Kepler-847 b",
+      "evidence": "Kepler-847 b is a super Earth exoplanet that orbits a K-type star. Its mass is 1.76 Earths, it takes 2.3 days to complete one orbit of its star,",
+      "url": "https://science.nasa.gov/exoplanet-catalog/kepler-847-b",
+      "search_score": 0.16545822,
+      "contradiction_probability": 0.84619140625,
+      "entailment_probability": 0.0186920166015625,
+      "neutral_probability": 0.135009765625,
+      "nli_prediction": "contradiction",
+      "nli_confidence": 0.84619140625,
+      "relevance_score": 0.4377514945
+    },
+    {
+      "title": "Newly discovered giant planet slingshots around its star",
+      "evidence": "\"This planet is unlike the planets in our solar system, but more than that, it is unlike any other exoplanets we have discovered so far,\" says Sarah Blunt, a Caltech graduate student and first author on the new study publishing in The Astronomical Journal. \"Other planets detected far away from their stars tend to have very low eccentricities, meaning that their orbits are more circular. The fact that this planet has such a high eccentricity speaks to some difference in the way that it either [...] The planet was discovered using the radial velocity method, a workhorse of exoplanet discovery that detects new worlds by tracking how their parent stars \"wobble\" in response to gravitational tugs from those planets. However, analyses of these data usually require observations taken over a planet's entire orbital period. For planets orbiting far from their stars, this can be difficult: a full orbit can take tens or even hundreds of years. [...] \"This planet spends most of its time loitering in the outer part of its star's planetary system in this highly eccentric orbit, then it starts to accelerate in and does a slingshot around its star,\" explains Howard. \"We detected this slingshot motion. We saw the planet come in and now it's on its way out. That creates such a distinctive signature that we can be sure that this is a real planet, even though we haven't seen a complete orbit.\"",
+      "url": "https://phys.org/news/2019-08-newly-giant-planet-slingshots-star.html",
+      "search_score": 0.16424818,
+      "contradiction_probability": 0.0004429817199707031,
+      "entailment_probability": 0.00063323974609375,
+      "neutral_probability": 0.9990234375,
+      "nli_prediction": "neutral",
+      "nli_confidence": 0.9990234375,
+      "relevance_score": 0.49815828300000004
+    },
+    {
+      "title": "Newly discovered super-Earth orbits in and out of its star's habitable zone. Could life survive its extreme climate?",
+      "evidence": "The planet provides a brilliant target for the next generation of telescopes to probe its atmosphere, and for scientists to test the extreme limits of planetary habitability. \"Its luminosity and proximity make it an ideal candidate for future telescopes whose mission will be to observe the atmospheres of exoplanets directly,\" said Xavier Dumusque of the University of Geneva in a statement. Dumusque is a member of the team that discovered and characterized the new planet. [...] A super-Earth planet that dips in and out of its star's habitable zone has been discovered just 19.7 light-years away. [...] # Newly discovered super-Earth orbits in and out of its star's habitable zone. Could life survive its extreme climate?\n\n- A super-Earth planet, HD 20794d, has been discovered just 19.7 light-years away, with an orbit that takes it in and out of its star's habitable zone.\n\nWhen you buy through links on our articles, Future and its syndication partners may earn a commission.\n\nCredit: MARK GARLICK/SCIENCE PHOTO",
+      "url": "https://www.yahoo.com/news/newly-discovered-super-earth-orbits-170000969.html",
+      "search_score": 0.1606607,
+      "contradiction_probability": 0.86181640625,
+      "entailment_probability": 0.00946807861328125,
+      "neutral_probability": 0.1285400390625,
+      "nli_prediction": "contradiction",
+      "nli_confidence": 0.86181640625,
+      "relevance_score": 0.4411229825
+    },
+    {
+      "title": "Astronomers are freaking out over this newly discovered Earth-sized planet — and for good reason",
+      "evidence": "(Thomson Reuters)  \nChemical compounds and molecules interact differently with different energies of light, and, as a result, each molecule leaves a unique fingerprint that scientists can see when they map out the light over what is called a spectrum.\n\nBut when an object is hundreds of light-years away, it's nearly impossible to differentiate the light that's passing through an exoplanet's atmosphere from the light that's emanating from the larger, brighter host star.",
+      "url": "https://finance.yahoo.com/news/astronomers-freaking-over-newly-discovered-201319286.html",
+      "search_score": 0.16026603,
+      "contradiction_probability": 0.0004940032958984375,
+      "entailment_probability": 0.0006823539733886719,
+      "neutral_probability": 0.9990234375,
+      "nli_prediction": "neutral",
+      "nli_confidence": 0.9990234375,
+      "relevance_score": 0.49576899300000005
+    },
+    {
+      "title": "The Secrets Of The Universe on Facebook: \"🚨 A newly discovered planet is racing so close to its star that its year lasts less than a morning o…\"",
+      "evidence": "world. ￼ • Orbit: extremely close to its star — about 0.0063 AU (for comparison, Mercury is ~0.39 AU). ￼ • Temperature: Estimated equilibrium ~2000 K (≈1700 °C) — essentially a molten lava world. ￼ 🔥 What Makes It Extreme Because it orbits so close: • The star’s gravity strongly deforms the planet, so it may not be a perfect sphere. ￼ • Tidal forces are so strong that the orbit is expected to decay over time — the planet is spiraling inward and may be destroyed in ~30 million years, which is [...] formation and evolution It’s not a habitable world — it’s literally a super-hot lava world circling its star faster than some stars rotate! [...] - Leonard Dijoseph: Can we just call it an \"orbit\".\n- Cliff Dacey: Mustafar has been discovered!!! 😁\n- Doris Burton: It is expected that the planet's rotation about its axis will persist at a high rate ! ⭐️👩🏻‍🦳⭐️\n- Burhan Kuyruk: That’s not true gravity that distance makes more slower to moving",
+      "url": "https://www.facebook.com/secretsofuniverse/posts/a-newly-discovered-planet-is-racing-so-close-to-its-star-that-its-year-lasts-les/1468015028305427",
+      "search_score": 0.15027806,
+      "contradiction_probability": 0.0325927734375,
+      "entailment_probability": 0.324951171875,
+      "neutral_probability": 0.642578125,
+      "nli_prediction": "neutral",
+      "nli_confidence": 0.642578125,
+      "relevance_score": 0.34719808599999996
+    },
+    {
+      "title": "A New Planet Has Just Been Discovered Orbiting The Nearest Star to The Sun",
+      "evidence": "There seemed to be something orbiting the star on a five-day period. The signal was so faint, however, that more observations were required to try to work out if it was an external influence, or if the fluctuations in light were emanating from internal processes in the star itself. It was, indeed, the team determined, an exoplanet; one so tiny that it was causing the star to move back and forth at just 40 centimeters (16 inches) per second. Being able to detect that ever-so-subtle motion from [...] The other most commonly used method is known as the radial velocity (or wobble) method. When two bodies, such as a star and a planet, are gravitationally bound, one doesn't orbit the other. Instead, they orbit their common center of mass; the Solar System's barycenter, for example, is just outside the Sun's surface. This causes the star to 'wobble' slightly on the spot; in turn, that affects the light that reaches us, causing a Doppler shift. As the star moves away from us, the wavelengths of [...] the wavelengths of its light stretch out slightly; when it moves towards us, they compress. Astronomers can look for those regular Doppler shifts to infer the presence of an exoplanet. Both of these methods are much better at detecting bigger exoplanets. A bigger exoplanet will block more light from the star, or produce a more pronounced stellar wobble. To date, and at time of writing, just 36 exoplanets of the 32,073 recorded on the Exoplanet Archive are less massive than Earth. Hints of",
+      "url": "https://www.youtube.com/watch?v=LcEyC38uiRw",
+      "search_score": 0.14633106,
+      "contradiction_probability": 0.0022430419921875,
+      "entailment_probability": 0.0037212371826171875,
+      "neutral_probability": 0.994140625,
+      "nli_prediction": "neutral",
+      "nli_confidence": 0.994140625,
+      "relevance_score": 0.48545488600000003
+    },
+    {
+      "title": "Astronomers are running out of time to study a bizarre giant planet | ScienceDaily",
+      "evidence": "# Astronomers are running out of time to study a bizarre giant planet\n\nDate:\n\nDecember 6, 2026\n\nSource:\n\nUniversity of Tokyo\n\nSummary:\n\nAstronomers have discovered an extreme planet that circles a scorching-hot star every two days in a bizarre orbit that hints at a violent cosmic past. The rare discovery could reveal how giant planets migrate and evolve, but scientists only have until around 2033 to observe its transits.\n\nShare:\n\nA Scorching Giant Planet With a Bizarre Orbit [...] the planet's orbit continues to shift, it is expected to stop passing in front of its star from Earth's perspective around 2033.",
+      "url": "https://www.sciencedaily.com/releases/2026/11/261130075021.htm",
+      "search_score": 0.13262685,
+      "contradiction_probability": 0.0006508827209472656,
+      "entailment_probability": 0.0003972053527832031,
+      "neutral_probability": 0.9990234375,
+      "nli_prediction": "neutral",
+      "nli_confidence": 0.9990234375,
+      "relevance_score": 0.479185485
+    }
+  ],
+  "source_count": 8,
+  "relevant_source_count": 0,
+  "supporting_source_count": 0,
+  "contradicting_source_count": 0,
+  "conflicting_evidence": false
+}

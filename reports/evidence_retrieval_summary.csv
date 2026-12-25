@@ -1,0 +1,11 @@
+"split","label","evidence_status","count"
+"dev","REFUTES","complete",6570
+"train","REFUTES","complete",29434
+"dev","SUPPORTS","complete",6555
+"train","SUPPORTS","complete",79081
+"dev","NOT ENOUGH INFO","not_required_in_annotation",6666
+"train","NOT ENOUGH INFO","not_required_in_annotation",35639
+"dev","REFUTES","partial",96
+"train","REFUTES","partial",341
+"dev","SUPPORTS","partial",111
+"train","SUPPORTS","partial",954

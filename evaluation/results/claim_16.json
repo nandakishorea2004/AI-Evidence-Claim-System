@@ -1,0 +1,121 @@
+{
+  "status": "insufficient_evidence",
+  "verdict": "NOT_ENOUGH_INFO",
+  "claim": "A researcher named Arvin published a paper proving that dreams predict lottery numbers.",
+  "message": "No sufficiently strong supporting or contradicting evidence was found.",
+  "selected_evidence": {
+    "title": "Arvin",
+    "evidence": "# Arvin Pierre [...] to the academic community through publication, presenting at conferences, and mentoring students. [...] ## Experience\n- Postdoctoral Researcher at INSERM (Jul 2023 to present)\n- Graduate Teaching Assistant at University of Glasgow (Nov 2020 to Jun 2023)\n- First Line Support Assistant at University of Glasgow (Aug 2020 to Dec 2022)\n- Doctoral Student at University of Glasgow, College of Medical, Veterinary and Life Sciences (Feb 2019 to Jun 2023)\n- Student Support Analyst at University of Glasgow (Jul 2019 to Oct 2019)\n- Lecturer at T.A. Marryshow Community College (Sep 2009 to Feb 2019)",
+    "url": "https://linkedin.com/in/arvinpierre",
+    "search_score": 0.09073549,
+    "contradiction_probability": 0.0011644363403320312,
+    "entailment_probability": 0.0004532337188720703,
+    "neutral_probability": 0.99853515625,
+    "nli_prediction": "neutral",
+    "nli_confidence": 0.99853515625,
+    "relevance_score": 0.4538553565
+  },
+  "candidates": [
+    {
+      "title": "Study debunks theory that lottery wins can affect the winner's health",
+      "evidence": "But a recent study is attempting to stick a pin in some of those dreams and letting out some of the hot air about the ostensibly life-changing effects of winning the lottery and wealth in general.\n\nThe paper, which was published in the Quarterly Journal of Economic, looks at administrative data on Swedish lottery winners, as well as their children, and how the \"wealth shocks\" affected their health. [...] \"We look at a large number of health outcomes and find no systematic tendency for winners and non-winners to differ,\" one of the paper's authors and professor of economics at New York University, David Cesarini, told Yahoo Finance Canada. [...] The research examines a prize pool of nearly US$1 billion, making it 100 times larger than any previous study of lottery winners' health.\n\nThe prizes varied in size, but 75 per cent of the pool was made up of wins in the range of 1 to 40 times the Swedish median annual disposable income or roughly $20,000 to $800,000.\n\nTheir health outcomes were compared to a control group who participated in the same lotteries but did not win large prizes.",
+      "url": "https://ca.finance.yahoo.com/blogs/insight/do-lottery-winners-live-healthier-lives--171811655.html",
+      "search_score": 0.18817474,
+      "contradiction_probability": 0.8076171875,
+      "entailment_probability": 0.0012598037719726562,
+      "neutral_probability": 0.1910400390625,
+      "nli_prediction": "contradiction",
+      "nli_confidence": 0.8076171875,
+      "relevance_score": 0.435951719
+    },
+    {
+      "title": "When Dreaming Is Believing: The (Motivated) Interpretation of Dreams",
+      "evidence": "Forty-two undergraduate students at the Delhi School of Economics and master’s students at Jawa-harlal Nehru University in New Delhi, India (9 women; Mage \u0001 21.6, SD \u0001 3.2) participated in a short online survey in ex-change for participation in a lottery. The survey was adminis-tered in English. [...] We close by noting that, although dreams are unlikely to predict future world events, it is possible that they may provide some hidden insight into diurnal life in the way that laypeople believe they do. Just as unconscious thought can provide insight that is superior to more deliberative forms of thinking when making decisions (Dijksterhuis, Bos, Nordgren, & van Baaren, 2006; Di-jksterhuis & van Olden, 2006; Wilson & Schooler, 1991), gener-ating creative solutions (Dijksterhuis & Meurs, 2006), [...] First, even when events in the world are explicitly and undeniably random (as many dreams certainly seem to be; Hobson & McCar-ley, 1977; Muzur et al., 2002), people seek to explain those events in an effort to control and predict them (Langer, 1975; Pronin, Wegner, McCarthy, & Rodriguez, 2006; Skinner, 1948; Wright, 1962). Second, returning to our earlier discussion of correction processes, even blatantly implausible and obviously false informa-tion can exert an impact on judgment:",
+      "url": "https://www.hbs.edu/ris/download.aspx?name=morewedge+norton+when+dreaming+is.pdf",
+      "search_score": 0.1193055,
+      "contradiction_probability": 0.03985595703125,
+      "entailment_probability": 0.00122833251953125,
+      "neutral_probability": 0.958984375,
+      "nli_prediction": "neutral",
+      "nli_confidence": 0.958984375,
+      "relevance_score": 0.45517704999999997
+    },
+    {
+      "title": "Arvin",
+      "evidence": "# Arvin Pierre [...] to the academic community through publication, presenting at conferences, and mentoring students. [...] ## Experience\n- Postdoctoral Researcher at INSERM (Jul 2023 to present)\n- Graduate Teaching Assistant at University of Glasgow (Nov 2020 to Jun 2023)\n- First Line Support Assistant at University of Glasgow (Aug 2020 to Dec 2022)\n- Doctoral Student at University of Glasgow, College of Medical, Veterinary and Life Sciences (Feb 2019 to Jun 2023)\n- Student Support Analyst at University of Glasgow (Jul 2019 to Oct 2019)\n- Lecturer at T.A. Marryshow Community College (Sep 2009 to Feb 2019)",
+      "url": "https://linkedin.com/in/arvinpierre",
+      "search_score": 0.09073549,
+      "contradiction_probability": 0.0011644363403320312,
+      "entailment_probability": 0.0004532337188720703,
+      "neutral_probability": 0.99853515625,
+      "nli_prediction": "neutral",
+      "nli_confidence": 0.99853515625,
+      "relevance_score": 0.4538553565
+    },
+    {
+      "title": "Arvin Dini",
+      "evidence": "# Arvin Dini\nHotchkiss Brain Institute\nCanada, CA  \n500 connections, 4678 followers\n\n## About\nI am a highly motivated Biomedical Engineer and researcher with a demonstrated history of…\n\n## Experience\nN/A\n\n## Education\n### N/A  \nN/A  \n2020-01 - 2023-09  \nNone\n\n### N/A  \nN/A  \n2016 - 2020  \nNone\n\n### N/A  \nN/A  \n2012-11 - 2016-01  \nNone\n\n## Publications\nN/A\n\n## Honors & Awards\nN/A [...] once in 3 months two years ago, I would have made a lot of effort to get them on board. I now only do a cursory read and archive them. If you are ‘genuinely’ interested in our work, please read a paper (not necessarily ours) and share what you learnt, imperfect but uniquely yours. You will get a response from me, may be delayed, but surely. [...] - Like many academics, my inbox is inundated with emails from prospective applicants who want to join our lab. Almost all of these emails have a summary of one of our papers, a very confident sounding proposal for future research, and highly professional tone to top it off. I’m receiving about ten such emails a day, seven days a week. Same monotonous style of writing, devoid of a human touch. No human can respond to them at any rate. If I was even getting a single such email once in 3 months",
+      "url": "https://linkedin.com/in/arvin-dini-8a157191",
+      "search_score": 0.08740792,
+      "contradiction_probability": 0.0013790130615234375,
+      "entailment_probability": 0.0008511543273925781,
+      "neutral_probability": 0.99755859375,
+      "nli_prediction": "neutral",
+      "nli_confidence": 0.99755859375,
+      "relevance_score": 0.4514681895
+    },
+    {
+      "title": "Arvin",
+      "evidence": "# Arvin Vaziri [...] Headline: M.Sc. Engineering and Construction Management | Researcher\nCurrent role: Teacher Assistant\nSeniority: Specialist, Education\nLocation: Iran\nExperience: 13 years 6 months\nLinkedIn: www.linkedin.com/in/arvin-vaziri · 2,179 followers [...] ## Education\n- Bu-Ali Sina University, M.Sc Engineering and Construction Management\n- University of Kurdistan, Sanandaj, B.Sc Civil Engineering\n- National Organization for Development of Exceptional Talents (Sampad), High School Diploma Mathematics",
+      "url": "https://linkedin.com/in/arvin-vaziri",
+      "search_score": 0.0751764,
+      "contradiction_probability": 0.0017671585083007812,
+      "entailment_probability": 0.0004954338073730469,
+      "neutral_probability": 0.99755859375,
+      "nli_prediction": "neutral",
+      "nli_confidence": 0.99755859375,
+      "relevance_score": 0.44412927750000003
+    },
+    {
+      "title": "The lottery numbers most likely to win big",
+      "evidence": "# The lottery numbers most likely to win big\n\nThe Powerball jackpot continues to climb, jumping to an estimated $1.23 billion after another drawing without a winner.\n\nThe jackpot, which now ranks as the eighth-largest in U.S. lottery history, has been growing for more than three months.\n\nThe numbers selected were: 11, 38, 41, 62, 65 and the Powerball 15.\n\nIf you plan to play the drawing, do you have numbers in mind?\n\nA new study reveals the lottery numbers you should play to win big: [...] |  |  |  |\n---\n| Rank | Number | Average Frequency |\n| 1 | 28 | 201.4 |\n| 2 | 16 | 200.6 |\n| 3 | 39 | 199 |\n| 4 | 32 | 198.8 |\n| 5 | 15 | 198 |\n\nOn the other hand, here are the unluckiest numbers in American lottery:\n\n|  |  |  |\n---\n| Rank | Number | Average Frequency |\n| 1 | 47 | 138 |\n| 2 | 46 | 139.4 |\n| 3 | 43 | 148.4 |\n| 4 | 41 | 153.2 |\n| 5 | 44 | 153.6 | [...] Online gambling experts at JustGamblers analyzed the numbers that have appeared in all previous draws across Powerball, Mega Millions, The Big Game, Hot Lotto and Lucky for Life. They determined each number's average frequency across all five lotteries to determine which ones are the luckiest and unluckiest. \n\nOut of the 47 numbers that appear in all five lotteries, these are the luckiest:",
+      "url": "https://finance.yahoo.com/news/lottery-numbers-most-likely-win-151947637.html",
+      "search_score": 0.064535476,
+      "contradiction_probability": 0.005054473876953125,
+      "entailment_probability": 0.0010633468627929688,
+      "neutral_probability": 0.99365234375,
+      "nli_prediction": "neutral",
+      "nli_confidence": 0.99365234375,
+      "relevance_score": 0.4361822231
+    },
+    {
+      "title": "Over 2,000 people picked all zeros as lottery numbers and won",
+      "evidence": "who selected the winning number combination of 1-1-1. [...] Kevin O'Leary knows exactly what to do if you win the lottery – but does America? [...] CORRECTION: This article has been corrected to show that the federal government requires that lottery officials withhold 24% of lottery winnings of $5,000 or more, while other prize money is taxed like regular income.\n\nDon't Miss:\n\nThese people won the lottery multiple times, taking home millions—a Harvard prof. talks odds\n\nKevin O'Leary: This is what you should do if you win the $750 million Powerball\n\nLike this story? Subscribe to CNBC Make It on YouTube!",
+      "url": "https://www.cnbc.com/2019/06/25/over-2000-people-picked-all-zeros-as-lottery-numbers-and-won.html",
+      "search_score": 0.023779983,
+      "contradiction_probability": 0.00146484375,
+      "entailment_probability": 0.0004496574401855469,
+      "neutral_probability": 0.998046875,
+      "nli_prediction": "neutral",
+      "nli_confidence": 0.998046875,
+      "relevance_score": 0.4134867398
+    },
+    {
+      "title": "Sage Research Methods - Do the Math!: On Growth, Greed, and Strategic Thinking - Who to Believe? Numbers and the Art of Deception",
+      "evidence": "A better understanding of numbers helps us see how various systems have been based on error, superstition, or ignorance. Indeed, many “legacy” systems have been created through the ages, based on incomplete information, and are with us today only because of custom or tradition rather than validity. In this chapter, we look at a few such systems to see how astrology was erroneously devised using pre-Newtonian concepts, the days of the week were incorrectly named, and so-called lucky numbers came [...] lucky numbers came to be. [...] We also analyze the basics of codes and number scams before looking at the lottery, a highly questionable means of raising funds that has undermined centuries of communal values and replaced them with a seemingly ...\n\n- Loading...\n\n## Get a 30 day FREE TRIAL\n\n-  Watch videos from a variety of sources bringing classroom topics to life\n-  Read modern, diverse business cases\n-  Explore hundreds of books and reference titles\n\nsign up today!\n\n(opens in new window)",
+      "url": "https://methods.sagepub.com/book/mono/do-the-math/chpt/who-believe-numbers-the-art-deception",
+      "search_score": 0.023644341,
+      "contradiction_probability": 0.0021610260009765625,
+      "entailment_probability": 0.0010404586791992188,
+      "neutral_probability": 0.99658203125,
+      "nli_prediction": "neutral",
+      "nli_confidence": 0.99658203125,
+      "relevance_score": 0.41281941710000003
+    }
+  ],
+  "source_count": 8,
+  "relevant_source_count": 0,
+  "supporting_source_count": 0,
+  "contradicting_source_count": 0,
+  "conflicting_evidence": false
+}

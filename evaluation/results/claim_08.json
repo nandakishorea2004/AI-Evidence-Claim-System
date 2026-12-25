@@ -1,0 +1,121 @@
+{
+  "status": "evidence_found",
+  "verdict": "REFUTES",
+  "claim": "Paris is the capital of Germany.",
+  "message": "Retrieved evidence contradicts the claim.",
+  "selected_evidence": {
+    "title": "What is the capital of France? A) Berlin B) Madrid C) Paris D) Rome",
+    "evidence": "Let's understand why the other options are incorrect. Berlin is the capital of Germany, not France. This vibrant city became Germany's capital after reunification and is known for its rich history and cultural significance. Madrid serves as the capital of Spain and is famous for its royal palaces, museums, and lively atmosphere. Rome, the \"Eternal City,\" is Italy's capital and holds immense historical importance as the center of the ancient Roman Empire.",
+    "url": "https://www.vedantu.com/question-answer/what-is-the-capital-of-france-a-berlin-b-madrid-693002ab78417d2be4b72cf6",
+    "search_score": 0.805173,
+    "contradiction_probability": 0.99853515625,
+    "entailment_probability": 0.00037598609924316406,
+    "neutral_probability": 0.0010156631469726562,
+    "nli_prediction": "contradiction",
+    "nli_confidence": 0.99853515625,
+    "relevance_score": 0.8825178625
+  },
+  "candidates": [
+    {
+      "title": "What Is The Capital Of Germany And France-and How They Differ",
+      "evidence": "| Feature | Berlin | Paris |\n --- \n| Country | Germany | France |\n| Population (city) | ~3.7 million | ~2.1 million |\n| Capital since | 1990 (reunified Germany) | 10th century |\n| Economic output | €180 billion | €750+ billion (metro) |\n| Global reputation | Innovation, history | Culture, luxury, diplomacy |\n\n## Historical Context of Both Capitals [...] The European capitals of Berlin and Paris are among the most influential cities in the world, shaping policy within the European Union and beyond. Berlin became Germany's capital after reunification in 1990, while Paris has been France's capital continuously since the 10th century. Both cities host national governments, embassies, and key international institutions.\n\nSushi mit Lachs und Garnelen Tempura roll Stockfotografie - Alamy [...] The capital of Germany is Berlin, and the capital of France is Paris. These two cities serve as the political, economic, and cultural centers of their respective countries, each with distinct histories, governance structures, and global influence.\n\n## Overview of Germany and France Capitals",
+      "url": "https://www.shop.bottegadelsarto.com/feed/what-is-the-capital-of-germany-and-france-885768",
+      "search_score": 0.84195566,
+      "contradiction_probability": 0.99755859375,
+      "entailment_probability": 0.0013179779052734375,
+      "neutral_probability": 0.0010843276977539062,
+      "nli_prediction": "contradiction",
+      "nli_confidence": 0.99755859375,
+      "relevance_score": 0.9041968335
+    },
+    {
+      "title": "▷ What is the capital of Germany ? |",
+      "evidence": "In conclusion, while Bonn may have played a significant role in Germany’s history, it is Berlin that now holds the title of the capital of Germany. Its historical significance, central location, and practicality as a major city all played a role in the decision to make it the capital of the country.\n\n### Discover Germany’s Currency and Capital: A Guide to the Euro and Berlin [...] Germany’s capital is Berlin, a vibrant city known for its rich history, cultural landmarks, and diverse population. As the capital of Germany, Berlin serves as the political, economic, and cultural center of the country.\n\nBerlin is home to many iconic landmarks such as the Brandenburg Gate, Berlin Wall, and Reichstag building. Visitors can also explore the city’s numerous museums, art galleries, and theaters, making it a popular destination for tourists from around the world. [...] In conclusion, the capital of Germany is Berlin. This vibrant and historic city is not only the political center of the country, but also a cultural hub with a rich and complex history. From its iconic landmarks to its diverse neighborhoods, Berlin is a city that truly embodies the spirit of modern Germany. So next time you find yourself wondering about the capital of this European powerhouse, remember that it is Berlin that holds the title.",
+      "url": "https://traveltogermanyguide.com/what-is-the-capital-of-germany",
+      "search_score": 0.8057851,
+      "contradiction_probability": 0.0665283203125,
+      "entailment_probability": 0.0257568359375,
+      "neutral_probability": 0.90771484375,
+      "nli_prediction": "neutral",
+      "nli_confidence": 0.90771484375,
+      "relevance_score": 0.8465569975
+    },
+    {
+      "title": "What is the capital of France? A) Berlin B) Madrid C) Paris D) Rome",
+      "evidence": "Let's understand why the other options are incorrect. Berlin is the capital of Germany, not France. This vibrant city became Germany's capital after reunification and is known for its rich history and cultural significance. Madrid serves as the capital of Spain and is famous for its royal palaces, museums, and lively atmosphere. Rome, the \"Eternal City,\" is Italy's capital and holds immense historical importance as the center of the ancient Roman Empire.",
+      "url": "https://www.vedantu.com/question-answer/what-is-the-capital-of-france-a-berlin-b-madrid-693002ab78417d2be4b72cf6",
+      "search_score": 0.805173,
+      "contradiction_probability": 0.99853515625,
+      "entailment_probability": 0.00037598609924316406,
+      "neutral_probability": 0.0010156631469726562,
+      "nli_prediction": "contradiction",
+      "nli_confidence": 0.99853515625,
+      "relevance_score": 0.8825178625
+    },
+    {
+      "title": "Capital of Germany",
+      "evidence": "The capital of Germany is the city of Berlin. It is the seat of the Federal President of Germany, whose official residence is Bellevue Castle. The Federal Council is the representation of the Lands of Germany and has its seat at the former Prussian House of Lords. Though most of the ministries are seated in Berlin, some of them, as well as some minor departments, are seated in Bonn, the former capital of West Germany. Although Berlin is officially the capital of Germany, 8,000 out of the 18,000 [...] to Berlin by 1999. However, six ministries remained in Bonn, each with a second office in Berlin. The German constitution was amended in 2006 to explicitly state that Berlin is the capital of Germany. [...] In 1990, with the reunification of Germany, Berlin was also reunified and became the capital of the enlarged Germany. There was some debate, however, on whether the seat of government should move to Berlin. Many believed that Bonn should remain the seat of government – a situation analogous to that of the Netherlands, where Amsterdam is the capital but The Hague is the seat of government. In 1991, after an emotional debate, the Bundestag voted to move the seat of government to Berlin by 1999.",
+      "url": "https://en.wikipedia.org/wiki/Capital_of_Germany",
+      "search_score": 0.7884203,
+      "contradiction_probability": 0.541015625,
+      "entailment_probability": 0.0014982223510742188,
+      "neutral_probability": 0.457763671875,
+      "nli_prediction": "contradiction",
+      "nli_confidence": 0.541015625,
+      "relevance_score": 0.68945843
+    },
+    {
+      "title": "Gertrud Resch on Facebook: \"What is the capital of? 1. Germany 2. France 3. Spain\"",
+      "evidence": "## Comments\n\n- Bharat Pitti: Berlin, Paris(La Ville Lumière), Madrid.\n- Hassan Hassan: Berlin Paris Madrid\n- MK Narayanan: Berlin Paris Madrid\n  - Gertrud Resch: Bharat Pitti Thank you ❤️ Excellent\n- Jayanta Majumdar: 1. Berlin is the capital of Germany. 2. Paris (La Ville Lumière) is the capital of France. 3. Madrid is the capital of Spain.\n  - Gertrud Resch: Hassan Hassan Thank you ❤️ Excellent\n  - Gertrud Resch: MK Narayanan Thank you ❤️ Excellent",
+      "url": "https://www.facebook.com/groups/1136262036500093/posts/8480382142088009",
+      "search_score": 0.7316342,
+      "contradiction_probability": 0.99560546875,
+      "entailment_probability": 0.0016927719116210938,
+      "neutral_probability": 0.0028171539306640625,
+      "nli_prediction": "contradiction",
+      "nli_confidence": 0.99560546875,
+      "relevance_score": 0.8372227075
+    },
+    {
+      "title": "What is the Capital of Germany? - Capital-of.com",
+      "evidence": "Flag of Germany\n\nThe Capital City of Germany (officially named Federal Republic of Germany) is the city of Berlin. The population of Berlin in the year 2007 was 3,415,742 (4,940,000 in the metropolitan area).\n\nGermany is a German speaking country on the coasts of the Baltic and the North Sea.\n\n## Additional Information\n\nBerlin Hotels\n\n|  |\n\n|  |\n\n© 2007-2026 Capital Of. All rights reserved.\n\nYou are here: Germany\n\nValid XHTML 1.0 [...] |  |  |  |\n---\n|  |  |  |\n\n|  |\n\n|  |\n\n|  |  |  |\n---\n|  |  |  |\n\n|  |\n\n|  |\n|  |\n|  |\n\n|  |  |\n---|\n|  |  |\n\n|  |\n\n| Capital of |\n| Find out what is the capital city of countries around the world. |\n\n|  |  |\n---|\n|  |  |\n\n|  |\n\n|  |\n|  |\n|  |\n\n|  |  |\n---|\n| Capital Cities |  |\n| Capitals of Africa |  |\n| Capitals of Asia |  |\n| Capitals of Europe |  |\n| Capitals of North America |  |\n| Capitals of Oceania |  |\n| Capitals of South America |  |\n\n|  |\n\n| Our Sponsors: |\n\n# Capital of Germany",
+      "url": "https://www.capital-of.com/germany",
+      "search_score": 0.71711093,
+      "contradiction_probability": 0.76904296875,
+      "entailment_probability": 0.0029926300048828125,
+      "neutral_probability": 0.22802734375,
+      "nli_prediction": "contradiction",
+      "nli_confidence": 0.76904296875,
+      "relevance_score": 0.7378837455
+    },
+    {
+      "title": "Germany is the capital of Paris | Buenos Aires Times",
+      "evidence": "– more of a factor for CFK than for Merkel, it would seem. [...] There can be little doubt that this identification was inspired by Merkel as much as by Germany as such. Still relatively new to the game with less than 30 months in office, Merkel extended virtual state visit status to CFK that September even though she was then only a presidential candidate while through to 2011 (when Dilma Rousseff reached the Brazilian presidency) Merkel was the only other female G20 leader in the world, thus making for potential gender bonding at summits – more of a factor [...] The latest chapter in this saga was last Wednesday’s 40-minute exchange between President Fernández and Chancellor Merkel. We do not know exactly wh",
+      "url": "https://www.batimes.com.ar/news/opinion-and-analysis/germany-is-the-capital-of-paris.phtml",
+      "search_score": 0.7159208,
+      "contradiction_probability": 0.9736328125,
+      "entailment_probability": 0.00527191162109375,
+      "neutral_probability": 0.021148681640625,
+      "nli_prediction": "contradiction",
+      "nli_confidence": 0.9736328125,
+      "relevance_score": 0.8190056050000001
+    },
+    {
+      "title": "Capital of France — Paris | 247CountryInfo",
+      "evidence": "Andorra la Vella, capital of Andorra\n Brussels, capital of Belgium\n Berlin, capital of Germany\n Rome, capital of Italy\n Luxembourg, capital of Luxembourg\n Monaco, capital of Monaco\n Madrid, capital of Spain\n Bern, capital of Switzerland\n\n## France in context [...] ### Is Paris the capital of France?\n\nYes — Paris is the capital of France (official name: French Republic).\n\n### Paris is the capital of which country?\n\nParis is the capital of France, in Western Europe.\n\n## Other capitals in Europe\n\n Capital of Russia: Moscow\n Capital of Germany: Berlin\n Capital of United Kingdom: London\n Capital of Italy: Rome\n Capital of Spain: Madrid\n Capital of Poland: Warsaw",
+      "url": "https://247countryinfo.com/capital-of-france",
+      "search_score": 0.70750576,
+      "contradiction_probability": 0.93798828125,
+      "entailment_probability": 0.00986480712890625,
+      "neutral_probability": 0.052215576171875,
+      "nli_prediction": "contradiction",
+      "nli_confidence": 0.93798828125,
+      "relevance_score": 0.7996987685000001
+    }
+  ],
+  "source_count": 8,
+  "relevant_source_count": 8,
+  "supporting_source_count": 0,
+  "contradicting_source_count": 6,
+  "conflicting_evidence": false
+}

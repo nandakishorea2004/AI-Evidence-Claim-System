@@ -1,0 +1,25 @@
+# R session files
+.RData
+.Rhistory
+
+# Python environments
+.venv/
+.venv-nli/
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Credentials
+.env
+.env.*
+!.env.example
+
+# Temporary backups
+*.backup
+*.bak
+
+# Intermediate dataset snapshots
+*_before_exact_title_fix.csv
+*_before_group_selection_fix.csv

@@ -1,0 +1,2 @@
+"Model","Accuracy","Macro_F1","Vocabulary_Size","Lambda"
+"TF-IDF + Multinomial Logistic Regression",0.333333333333333,0.166666666666667,12757,3.15380710901775

@@ -1,0 +1,2 @@
+"threshold","accuracy","refutes_precision","refutes_recall","refutes_f1","macro_f1","TP","TN","FP","FN","selected_threshold"
+0.6,0.71142162818955,0.819784749255782,0.54300015167602,0.653284671532847,NA,3580,5788,787,3013,0.6

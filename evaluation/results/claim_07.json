@@ -1,0 +1,121 @@
+{
+  "status": "evidence_found",
+  "verdict": "SUPPORTS",
+  "claim": "Light travels faster than sound in air.",
+  "message": "Retrieved evidence supports the claim.",
+  "selected_evidence": {
+    "title": "Explain why light travels faster than sound. | Filo",
+    "evidence": "- Light is an electromagnetic wave, which means it does not need a medium (like air or water) to travel. It can travel through empty space.\n- Sound is a mechanical wave, which means it needs a medium (such as air, water, or solids) to move through.\n\n### Speed comparison:\n\n- The speed of light in air is approximately 300,000 kilometers per second (km/s).\n- The speed of sound in air is about 340 meters per second (m/s), which is much slower than light.\n\n### Why is light faster? [...] - Light waves consist of oscillating electric and magnetic fields which propagate at the speed limit of the universe.\n- Sound waves are vibrations of molecules in a medium; since these molecules must move and collide to pass along the sound, it limits the speed.\n\nThus, light travels faster than sound because it does not rely on the movement of particles and can propagate through vacuum at a much higher speed.\n\nAsk your next question\n\ntutor 0tutor 1tutor 2",
+    "url": "https://askfilo.com/user-question-answers-smart-solutions/explain-why-light-travels-faster-than-sound-3336393732393835",
+    "search_score": 0.8568123,
+    "contradiction_probability": 0.0005550384521484375,
+    "entailment_probability": 0.99755859375,
+    "neutral_probability": 0.0021266937255859375,
+    "nli_prediction": "entailment",
+    "nli_confidence": 0.99755859375,
+    "relevance_score": 0.9131108175
+  },
+  "candidates": [
+    {
+      "title": "https://trajdash.usc.edu/sound-or-light-faster",
+      "evidence": "Comparing the speeds of sound and light reveals a stark contrast. While sound travels at a few hundred meters per second in air, light travels at nearly 300,000 kilometers per second (km/s) in a vacuum. This means that light is approximately 874,030 times faster than sound in air.\n\n#### Key Points [...] #### Key Points\n\n   Sound is a mechanical wave requiring a medium, traveling at approximately 343 m/s in air.\n   Light is an electromagnetic wave traveling at about 299,792,458 m/s in a vacuum.\n   The speed of sound varies by medium, with faster speeds in water and steel.\n   Light's speed in a vacuum is a universal constant and limit.\n   Light travels significantly faster than sound, approximately 874,030 times faster in air.\n\nPractical Implications",
+      "url": "https://trajdash.usc.edu/sound-or-light-faster",
+      "search_score": 0.86488205,
+      "contradiction_probability": 0.0034046173095703125,
+      "entailment_probability": 0.9150390625,
+      "neutral_probability": 0.0814208984375,
+      "nli_prediction": "entailment",
+      "nli_confidence": 0.9150390625,
+      "relevance_score": 0.8849448549999999
+    },
+    {
+      "title": "Is the Speed of Light Faster than Sound - Oreate AI Blog",
+      "evidence": "To answer this, let’s dive into some fascinating science. The speed of light is approximately 299,792 kilometers per second (or about 186,282 miles per second) when traveling through a vacuum. In contrast, sound travels at roughly 343 meters per second (about 1,125 feet per second) in air at room temperature. When we put these numbers side by side—well, it becomes clear that light zooms ahead like a sprinter off the blocks compared to sound’s leisurely jog.",
+      "url": "https://www.oreateai.com/blog/is-the-speed-of-light-faster-than-sound",
+      "search_score": 0.86385167,
+      "contradiction_probability": 0.001575469970703125,
+      "entailment_probability": 0.994140625,
+      "neutral_probability": 0.00414276123046875,
+      "nli_prediction": "entailment",
+      "nli_confidence": 0.994140625,
+      "relevance_score": 0.915967252
+    },
+    {
+      "title": "Mark Donald on Facebook: \"Between sound and light which of them travail faster in air\"",
+      "evidence": "- Landry Dinard: Light travels faster than sound in air. The speed of sound in air is approximately 343 meters per second (or about 767 miles per hour) at normal room temperature and pressure conditions. On the other hand, the speed of light in a vacuum is an astonishing 299,792,458 meters per second (or about 671 million miles per hour). So, light travels significantly faster than sound in the same medium, such as air. [...] - Aujanio MW: Light travels at 3.0×10⁸m/s while sound travels at about 340m/s in air\n- Xiao Ling: In general, light travels faster than sound in air. The speed of light in air is approximately 299,792 kilometers per second, while the speed of sound in air is about 343 meters per second at room temperature.\n- Nkpozi Emmanuel: Light\n- Abdelrhman Fawzy: Light sure\n- Peter Thaddy: Light\n- Lãst Børñ: Light\n- Ashok Kumar: Light 🕯️\n- Sarah Ibok: Light\n- John Clark: Light\n- Rimjhim Jhuma: Light [...] - Fred van Zanten: Light at 300k per second\n- Kaylex Pete: But light don't travel through air so the answer is sound although light travels faster but not in air\n- SirDee VirJay: Light\n- Oyindunmola Glory: Light\n- Joseph Kiach: Sound\n- Emmanuel Ogbodo: Light\n- Þhàþ Ĺòvè P Ìì: Light\n- Selenje Mphatso: light\n- Mikel Di'ego: During lightning,,light and sound both are produced the same time but becoz light travels faster , sound comes later\n- Humble Lion: Light\n- Clarence Phiri Emmarence: Sound",
+      "url": "https://www.facebook.com/groups/163953887750801/posts/1806044110208429",
+      "search_score": 0.8620035,
+      "contradiction_probability": 0.0266876220703125,
+      "entailment_probability": 0.9501953125,
+      "neutral_probability": 0.02325439453125,
+      "nli_prediction": "entailment",
+      "nli_confidence": 0.9501953125,
+      "relevance_score": 0.897280225
+    },
+    {
+      "title": "Why Light Travels Faster Than Sound.  The Science Explained!",
+      "evidence": "this phenomenon is known as refraction for example in water light travels at about 75% of its speed in a vacuum but even then it's still incredibly fast fast even in the densest materials light still moves at speeds that are hard to Fathom so light is a speed demon zipping through the universe at the fastest speed possible but what about sound sound travels much slower than light in air sound travels at about 343 m/s Which is less than a millionth of the speed of light this is why we see [...] and the Thunderclap happen at the same time but because Light reaches your eyes almost instantaneously while sound takes its sweet time traveling through the air you experience them as separate events this delay between the Flash and the bang is a perfect illustration of the speed difference between light and sound sound it's a cool reminder that even though we perceive them together they're traveling at vastly different speeds this difference in speed isn't just a cool scientific fact it's a [...] in dry air at room temperature sound travels at a leisurely 343 m/s or about 767 m per hour that's still pretty fast but nowhere near the speed of light here's the thing about Sound Speed it's not constant it changes depending on what the sound is traveling through sound travels faster in water than in air and even faster in solids like steel why the difference remember sound needs a medium to travel the denser the medium the closer together the molecules are and the faster they can pass those",
+      "url": "https://www.youtube.com/watch?v=ZX22pHpIRlo&pp=0gcJCdgAo7VqN5tD",
+      "search_score": 0.8568123,
+      "contradiction_probability": 0.005260467529296875,
+      "entailment_probability": 0.9794921875,
+      "neutral_probability": 0.015228271484375,
+      "nli_prediction": "entailment",
+      "nli_confidence": 0.9794921875,
+      "relevance_score": 0.905884255
+    },
+    {
+      "title": "Explain why light travels faster than sound. | Filo",
+      "evidence": "- Light is an electromagnetic wave, which means it does not need a medium (like air or water) to travel. It can travel through empty space.\n- Sound is a mechanical wave, which means it needs a medium (such as air, water, or solids) to move through.\n\n### Speed comparison:\n\n- The speed of light in air is approximately 300,000 kilometers per second (km/s).\n- The speed of sound in air is about 340 meters per second (m/s), which is much slower than light.\n\n### Why is light faster? [...] - Light waves consist of oscillating electric and magnetic fields which propagate at the speed limit of the universe.\n- Sound waves are vibrations of molecules in a medium; since these molecules must move and collide to pass along the sound, it limits the speed.\n\nThus, light travels faster than sound because it does not rely on the movement of particles and can propagate through vacuum at a much higher speed.\n\nAsk your next question\n\ntutor 0tutor 1tutor 2",
+      "url": "https://askfilo.com/user-question-answers-smart-solutions/explain-why-light-travels-faster-than-sound-3336393732393835",
+      "search_score": 0.8568123,
+      "contradiction_probability": 0.0005550384521484375,
+      "entailment_probability": 0.99755859375,
+      "neutral_probability": 0.0021266937255859375,
+      "nli_prediction": "entailment",
+      "nli_confidence": 0.99755859375,
+      "relevance_score": 0.9131108175
+    },
+    {
+      "title": "DailyHoodPosts on Instagram: \"Light travels much faster than sound, which is why you often see an event before you hear it. For ex…\"",
+      "evidence": "Sound, on the other hand, travels through air at roughly 767 miles per hour (1,235 km per hour) under normal conditions at sea level. Because sound relies on vibrations moving through a medium such as air, water, or solid materials, it travels far slower than light. The large difference in speed explains many everyday experiences where visual events reach our eyes well before the sound reaches our ears.\n\n#science #physics #light #sound #learning [...] Light travels much faster than sound, which is why you often see an event before you hear it. For example, during a thunderstorm the flash of lightning appears in the sky first, while the thunder arrives moments later. This happens because light moves through space at about 186,000 miles per second (300,000 km per second), making it one of the fastest phenomena in the universe.",
+      "url": "https://www.instagram.com/reel/DV6u8hpCRoL?hl=en",
+      "search_score": 0.856092,
+      "contradiction_probability": 0.0009531974792480469,
+      "entailment_probability": 0.9970703125,
+      "neutral_probability": 0.0018224716186523438,
+      "nli_prediction": "entailment",
+      "nli_confidence": 0.9970703125,
+      "relevance_score": 0.912483325
+    },
+    {
+      "title": "Light vs. Sound: Which Travels Faster? - The Enlightened Mindset",
+      "evidence": "Light travels at an incredibly fast speed of approximately 300 million meters per second (m/s). This means that if you were to shine a light from one side of the world to the other, it would take just over 1 second for the light to reach its destination. On the other hand, sound travels much slower than light, at roughly 343 m/s. This means that if you were to shout from one side of the world to the other, it would take almost 3 seconds for the sound to reach its destination. [...] When comparing the speed of light versus the speed of sound, it is clear that light travels much faster than sound. Light travels at an incredible speed of 300 million m/s, whereas sound travels at a much slower speed of 343 m/s. This means that if you were to shine a light from one side of the world to the other, it would take just over 1 second for the light to reach its destination, whereas if you were to shout from one side of the world to the other, it would take almost 3 seconds for the [...] The difference in the speeds of light and sound can be explained by the fact that light is a form of electromagnetic radiation, while sound is a mechanical wave that needs to vibrate particles in order to travel. Since light does not require any particles in order to travel, it can travel much faster than sound. Additionally, the speed of sound is affected by the density of the medium through which it travels. For example, sound travels faster in water than it does in air.",
+      "url": "https://www.tffn.net/what-travels-faster-light-or-sound",
+      "search_score": 0.8525676,
+      "contradiction_probability": 0.0027942657470703125,
+      "entailment_probability": 0.5693359375,
+      "neutral_probability": 0.427734375,
+      "nli_prediction": "entailment",
+      "nli_confidence": 0.5693359375,
+      "relevance_score": 0.739274935
+    },
+    {
+      "title": "https://www.calendar-uk.co.uk/frequently-asked-questions/how-much-faster-is-light-than-sound",
+      "evidence": "As a rule sound travels slowest through gases, faster through liquids, and fastest through solids. The speed of light as it travels through air and space is much faster than that of sound; it travels at 300 million meters per second or 273,400 miles per hour.\n\n## Is light or dark faster?\n\nIf you turn on a flashlight, the shadow region created by an object reaches a distant wall at the exact same moment that the light reaches the wall, indicating that darkness travels at the speed of light. [...] The time taken to reach a particular distance (in most general sense) depends on how fast someone is moving. The speed of light is much faster than the speed of sound in air. If you want to compare, the speed of sound in air is ~ 343 m/s and the speed of light is 3x1010 m/s.\n\n### What is 1% the speed of light? [...] With our current understanding of motion, it seems that the speed of light is the highest of all, being 874,030 times faster than the speed of sound. The speed of sound travels at around 343 m/s, while the speed of light travels at 299,792,458 m/s.\n\n## Is sound faster than the speed of light?",
+      "url": "https://www.calendar-uk.co.uk/frequently-asked-questions/how-much-faster-is-light-than-sound",
+      "search_score": 0.8484707,
+      "contradiction_probability": 0.3212890625,
+      "entailment_probability": 0.66259765625,
+      "neutral_probability": 0.0160064697265625,
+      "nli_prediction": "entailment",
+      "nli_confidence": 0.66259765625,
+      "relevance_score": 0.7741214825
+    }
+  ],
+  "source_count": 8,
+  "relevant_source_count": 8,
+  "supporting_source_count": 6,
+  "contradicting_source_count": 0,
+  "conflicting_evidence": false
+}

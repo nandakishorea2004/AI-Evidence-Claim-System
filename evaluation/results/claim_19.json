@@ -1,0 +1,61 @@
+{
+  "status": "insufficient_evidence",
+  "verdict": "NOT_ENOUGH_INFO",
+  "claim": "A scientist named Mira Voss discovered a new element called Vossium.",
+  "message": "No sufficiently strong supporting or contradicting evidence was found.",
+  "selected_evidence": {
+    "title": "Mira Voss",
+    "evidence": "# Mira Voss\n\nHeadline: Verwaltungsfachwirt bei BAMF\nCurrent role: Verwaltungsfachwirt\nSeniority: Specialist, Administrative\nLocation: Greater Bielefeld Area Germany\nLinkedIn: www.linkedin.com/in/mira-voss-141206167 · 0 followers\n\n## Experience\n- Verwaltungsfachwirt at BAMF",
+    "url": "https://linkedin.com/in/mira-voss-141206167",
+    "search_score": 0.10302442,
+    "contradiction_probability": 0.00664520263671875,
+    "entailment_probability": 0.0013790130615234375,
+    "neutral_probability": 0.9921875,
+    "nli_prediction": "neutral",
+    "nli_confidence": 0.9921875,
+    "relevance_score": 0.458689652
+  },
+  "candidates": [
+    {
+      "title": "MIRA VOSS — Singularity Reign",
+      "evidence": "Mira Voss was recruited by Corporate Intelligence at nineteen because of her eidetic memory and what her recruiter described as \"an unusual talent",
+      "url": "https://soruniverse.com/heroes/mira-voss.html",
+      "search_score": 0.1185891,
+      "contradiction_probability": 0.0271148681640625,
+      "entailment_probability": 0.001407623291015625,
+      "neutral_probability": 0.9716796875,
+      "nli_prediction": "neutral",
+      "nli_confidence": 0.9716796875,
+      "relevance_score": 0.459825335
+    },
+    {
+      "title": "Mira Voss",
+      "evidence": "# Mira Voss\n\nHeadline: Verwaltungsfachwirt bei BAMF\nCurrent role: Verwaltungsfachwirt\nSeniority: Specialist, Administrative\nLocation: Greater Bielefeld Area Germany\nLinkedIn: www.linkedin.com/in/mira-voss-141206167 · 0 followers\n\n## Experience\n- Verwaltungsfachwirt at BAMF",
+      "url": "https://linkedin.com/in/mira-voss-141206167",
+      "search_score": 0.10302442,
+      "contradiction_probability": 0.00664520263671875,
+      "entailment_probability": 0.0013790130615234375,
+      "neutral_probability": 0.9921875,
+      "nli_prediction": "neutral",
+      "nli_confidence": 0.9921875,
+      "relevance_score": 0.458689652
+    },
+    {
+      "title": "First element discovered in Asia named 'nihonium', after Japan By Reuters",
+      "evidence": "\"I believe the fact that we, in Japan, found one of only 118 known atomic elements gives this discovery great meaning,\" said Kosuke Morita, a university professor who led the discovery team from the RIKEN Nishina Center for Accelerator-Based Science.\n\n\"Another important meaning is that until now, all the elements in the periodic table have been discovered in Europe and the United States,\" he told a news conference on Thursday. [...] Though the element was publicly recognized by the International Union of Pure and Applied Chemistry (IUPAC) in December 2015, the name was not announced by IUPAC until Wednesday. It will become permanent after a five-month public review.\n\nIf approved, it will join other newly announced elements: moscovium for element 116, tennessine for element 117 and oganesson for element 118. [...] It will also not be the only element to be named after a country, having been proceeded by polonium and francium after the places they were discovered.",
+      "url": "https://www.investing.com/news/general-news/first-element-discovered-in-asia-named-'nihonium',-after-japan-407398",
+      "search_score": 0.03149938,
+      "contradiction_probability": 0.062225341796875,
+      "entailment_probability": 0.002166748046875,
+      "neutral_probability": 0.935546875,
+      "nli_prediction": "neutral",
+      "nli_confidence": 0.935546875,
+      "relevance_score": 0.39311837800000005
+    }
+  ],
+  "source_count": 3,
+  "relevant_source_count": 0,
+  "supporting_source_count": 0,
+  "contradicting_source_count": 0,
+  "conflicting_evidence": false
+}

@@ -1,0 +1,121 @@
+{
+  "status": "conflicting_evidence",
+  "verdict": "NOT_ENOUGH_INFO",
+  "claim": "The Sun orbits the Earth.",
+  "message": "Sources contain both supporting and contradicting evidence.",
+  "selected_evidence": {
+    "title": "Flexi answers - Does the Sun orbit the Earth? | CK-12 Foundation",
+    "evidence": "# Does the Sun orbit the Earth?\n\nFlexi Says:\n\n## No, the Sun does not orbit the Earth. It's actually the other way around! The Earth orbits the Sun. This is part of our solar system, where the Sun is at the center, and the planets, including Earth, revolve around it. This model is known as the heliocentric model. It's like how the planets in the Star Wars galaxy orbit their suns! 🌞\n\nBy messaging Flexi, you agree to our Terms and Privacy Policy",
+    "url": "https://www.ck12.org/flexi/earth-science/planet-orbits-in-the-solar-system/does-the-sun-orbit-the-earth",
+    "search_score": 0.8097278,
+    "contradiction_probability": 0.99658203125,
+    "entailment_probability": 0.0018978118896484375,
+    "neutral_probability": 0.001354217529296875,
+    "nli_prediction": "contradiction",
+    "nli_confidence": 0.99658203125,
+    "relevance_score": 0.8844694925000001
+  },
+  "candidates": [
+    {
+      "title": "Earth Orbit Around The Sun - Consensus Academic Search Engine",
+      "evidence": "The Earth orbits the Sun in a nearly circular, slightly elliptical path, taking about 365.256 days to complete one revolution. The Sun sits at one focus of this ellipse, not at the center. The orbit’s shape and orientation are responsible for the changing seasons, equinoxes, and solstices, while its stability is maintained by a balance of gravitational forces, with only minor perturbations over long periods. Understanding the true nature of Earth's orbit is essential for both scientific [...] The Sun is not at the center of the Earth's orbit, but at one of the two foci of the ellipse. This means that the distance between the Earth and the Sun changes slightly over the course of a year. Analytical and numerical methods, as well as solar position algorithms, are used to calculate the Earth's position and velocity as it moves along this elliptical path. These methods also help determine the Sun’s apparent position in the sky for observers on Earth, which is important for applications [...] The Earth's orbit lies in a plane called the ecliptic. As the Earth travels along this path, the Sun appears to move through the twelve constellations of the zodiac. The equinoxes occur when the Sun crosses the celestial equator, resulting in nearly equal day and night lengths. The solstices mark the points when the Sun is at its highest or lowest point in the sky at noon, corresponding to the longest and shortest days of the year .\n\n### Factors Affecting Earth's Orbit",
+      "url": "https://consensus.app/questions/earth-orbit-around-the-sun",
+      "search_score": 0.85919183,
+      "contradiction_probability": 0.70703125,
+      "entailment_probability": 0.279541015625,
+      "neutral_probability": 0.0135498046875,
+      "nli_prediction": "contradiction",
+      "nli_confidence": 0.70703125,
+      "relevance_score": 0.798327598
+    },
+    {
+      "title": "Flexi answers - Does the Sun orbit the Earth? | CK-12 Foundation",
+      "evidence": "# Does the Sun orbit the Earth?\n\nFlexi Says:\n\n## No, the Sun does not orbit the Earth. It's actually the other way around! The Earth orbits the Sun. This is part of our solar system, where the Sun is at the center, and the planets, including Earth, revolve around it. This model is known as the heliocentric model. It's like how the planets in the Star Wars galaxy orbit their suns! 🌞\n\nBy messaging Flexi, you agree to our Terms and Privacy Policy",
+      "url": "https://www.ck12.org/flexi/earth-science/planet-orbits-in-the-solar-system/does-the-sun-orbit-the-earth",
+      "search_score": 0.8097278,
+      "contradiction_probability": 0.99658203125,
+      "entailment_probability": 0.0018978118896484375,
+      "neutral_probability": 0.001354217529296875,
+      "nli_prediction": "contradiction",
+      "nli_confidence": 0.99658203125,
+      "relevance_score": 0.8844694925000001
+    },
+    {
+      "title": "Earth's orbit",
+      "evidence": "Earth orbits the Sun at an average distance of 149.60 million km (92.96 million mi), or 8.317 light-minutes, in a counterclockwise direction as viewed from above the Northern Hemisphere. One complete orbit takes 365.256 days (1 sidereal year), during which time Earth has traveled 940 million km (584 million mi). Ignoring the influence of other Solar System bodies, Earth's orbit, also called Earth's revolution, is an ellipse with the Earth–Sun barycenter as one focus with a current eccentricity",
+      "url": "https://en.wikipedia.org/wiki/Earth%27s_orbit",
+      "search_score": 0.80837,
+      "contradiction_probability": 0.98974609375,
+      "entailment_probability": 0.006443023681640625,
+      "neutral_probability": 0.0038967132568359375,
+      "nli_prediction": "contradiction",
+      "nli_confidence": 0.98974609375,
+      "relevance_score": 0.8809204375
+    },
+    {
+      "title": "Earth's orbit - Wikipedia",
+      "evidence": "Earth orbits the Sun at an average distance of 149.60 million km (92.96 million mi), or 8.317 light-minutes,[\\[1\\]](#cite_note-1) in a counterclockwise direction as viewed from above the Northern Hemisphere. One complete orbit takes 365.256 days (1 sidereal year), during which time Earth has traveled 940 million km (584 million mi).[\\[2\\]](#cite_note-AA-2) Ignoring the influence of other Solar System bodies, Earth's orbit, also called Earth's revolution, is an ellipse with the Earth–Sun [...] 1. ↑ The Sun's orbit relative to the Solar System's barycenter (the point often used as a coordinate origin) is nearly periodic over 179 years, varying between about 70,000 km and 1,500,000 km from the barycenter)\n2. ↑ Earth takes about 365 days to orbit the Sun. A full orbit has 360°. That fact demonstrates that each day, Earth travels roughly 1° in its orbit. Thus, the Sun will appear to move across the sky relative to the stars by that same amount.",
+      "url": "https://en.wikipedia.org/wiki/Sun%E2%80%93Earth_system",
+      "search_score": 0.79502225,
+      "contradiction_probability": 0.73486328125,
+      "entailment_probability": 0.2244873046875,
+      "neutral_probability": 0.04083251953125,
+      "nli_prediction": "contradiction",
+      "nli_confidence": 0.73486328125,
+      "relevance_score": 0.7709586625
+    },
+    {
+      "title": "HOW THE EARTH ORBITS ROUND THE SUN",
+      "evidence": "moving, it would simply fall into the sun. But the Earth is moving very fast as it orbits the Sun. The Earth's forward motion makes it move in a curved path around the Sun. The faster an object moves, the more it curves. If the Earth was moving even faster, it would completely escape from the Sun's gravitational pull and fly off into outer space. It takes the Earth 365 days to orbit the Sun once. This means that the Earth is moving very fast. If the Earth was to slow down or speed up, its orbit [...] orbit is also elliptical, meaning that sometimes it's closer to the sun and sometimes it's further away. This means that the amount of sunlight we receive from the sun is constantly changing, which causes the weather to change. In January, the Earth is at its farthest point from the Sun. This means that the days are shorter and the weather is colder. In July, the Earth is at its closest point to the Sun, which means the days are longer and the weather is warmer. But why doesn't the Earth just [...] speed up, its orbit would change. If the Earth slowed down, it would fall into the Sun. If the Earth sped up, it would fly off into outer space. So the Earth stays in orbit around the Sun because of the balance between its forward motion and the sun gravitational pull. And that's why the Earth goes around the Sun. Now you know that as the Earth orbits the Sun, the amount of sunlight we receive changes, which causes the seasons and the weather to change. You also now know that the Earth does end",
+      "url": "https://www.youtube.com/watch?v=rncUc7hwads",
+      "search_score": 0.7947038,
+      "contradiction_probability": 0.22216796875,
+      "entailment_probability": 0.76904296875,
+      "neutral_probability": 0.00891876220703125,
+      "nli_prediction": "entailment",
+      "nli_confidence": 0.76904296875,
+      "relevance_score": 0.7844394674999999
+    },
+    {
+      "title": "Why does the Earth orbit the sun physics?",
+      "evidence": "Anyway, the basic reason why the planets revolve around, or orbit, the Sun, is that the gravity of the Sun keeps them in their orbits. Just as the Moon orbits the Earth because of the pull of Earth’s gravity, the Earth orbits the Sun because of the pull of the Sun’s gravity.\n\n### On this page\n\n## What Newton law is Earth orbiting the sun? [...] The gravity of the sun and the planets works together with the inertia to create the orbits and keep them consistent. The gravity pulls the sun and the planets together, while keeping them apart. The inertia provides the tendency to maintain speed and keep moving.\n\n## What causes an orbit to happen? [...] The Sun’s gravity is enough to keep the Earth from flying off in a straight line, away from the Sun, but not enough to bring the Earth closer in – the Earth is continually changing its direction of movement, but in such a way that it follows a nearly circular path around the Sun.\n\n## What force keeps Earth in orbit?\n\nFirst, gravity is the force that pulls us to the surface of the Earth, keeps the planets in orbit around the Sun and causes the formation of planets, stars and galaxies.",
+      "url": "https://scienceoxygen.com/why-does-the-earth-orbit-the-sun-physics",
+      "search_score": 0.7947038,
+      "contradiction_probability": 0.9931640625,
+      "entailment_probability": 0.00412750244140625,
+      "neutral_probability": 0.00279998779296875,
+      "nli_prediction": "contradiction",
+      "nli_confidence": 0.9931640625,
+      "relevance_score": 0.8740879049999999
+    },
+    {
+      "title": "How Does The Sun Affect Earth's Orbit? - Physics Frontier",
+      "evidence": "How does the sun affect Earth's orbit? Have you ever wondered why Earth moves in a specific path around the Sun? The answer lies in the Sun's gravitational influence. The Sun is immensely massive and that mass creates a strong gravitational pole. This pole is what keeps Earth in orbit. The force of gravity between two objects depends on their masses and the distance between them. Since the sun is so much heavier than Earth, its gravitational force has a large impact on our planet's motion. [...] to the sun, a point known as perihelion, and at other times it is farther away called ahelion. When Earth is closer, the gravitational force is stronger. When it is farther away, the force weakens. Despite these changes in distance, the balance between the gravitational pole and Earth's speed remains consistent, ensuring that our planet stays in orbit. Understanding how the sun affects Earth's orbit is important for predicting seasonal changes. The tilt of Earth's axis also plays a role in [...] planet's motion. Earth travels around the sun in an elliptical path. This shape is not a perfect circle, but rather an elongated circle. The balance between the sun's gravitational force and earth's forward velocity allows this orbit to remain just stable. On average, Earth moves at a speed of about 29.78 km/ second. This high speed prevents Earth from falling into the sun, allowing it to maintain its orbit. As Earth orbits, its distance from the sun changes. At times it is closer to the sun, a",
+      "url": "https://www.youtube.com/watch?v=-9h9XmtdgBs",
+      "search_score": 0.7704648,
+      "contradiction_probability": 0.978515625,
+      "entailment_probability": 0.0166778564453125,
+      "neutral_probability": 0.004741668701171875,
+      "nli_prediction": "contradiction",
+      "nli_confidence": 0.978515625,
+      "relevance_score": 0.8536851299999999
+    },
+    {
+      "title": "How can you prove the earth orbits the sun? - Answers",
+      "evidence": "0\n\nAnonymous\n\nWe can observe nearby stars moving forward and back against the background of distant stars (parallax). Scientific analysis coupled with observations show that the Earth is held in its orbit by the gravitational force of the Sun which is far more massive than the Earth.\n\nKaitlyn Anderson\n\nThe sun is in the center of the solar system. The Earth orbits the sun, and the moon orbits the Earth.",
+      "url": "https://www.answers.com/astronomy/How_can_you_prove_the_earth_orbits_the_sun",
+      "search_score": 0.7685595,
+      "contradiction_probability": 0.99560546875,
+      "entailment_probability": 0.0023403167724609375,
+      "neutral_probability": 0.0022335052490234375,
+      "nli_prediction": "contradiction",
+      "nli_confidence": 0.99560546875,
+      "relevance_score": 0.8593778875
+    }
+  ],
+  "source_count": 8,
+  "relevant_source_count": 8,
+  "supporting_source_count": 1,
+  "contradicting_source_count": 5,
+  "conflicting_evidence": true
+}

@@ -1,0 +1,9 @@
+"category","actual_label","count"
+"Both correct","REFUTES",3416
+"Both incorrect","REFUTES",1763
+"Claim-only model only correct","REFUTES",813
+"Evidence model only correct","REFUTES",601
+"Both correct","SUPPORTS",4290
+"Both incorrect","SUPPORTS",861
+"Claim-only model only correct","SUPPORTS",944
+"Evidence model only correct","SUPPORTS",480

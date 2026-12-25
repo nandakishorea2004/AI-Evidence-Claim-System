@@ -1,0 +1,15 @@
+split,label,evidence_status,claims,split_total,percentage
+dev,NOT ENOUGH INFO,not_required_in_annotation,6666,19998,33.33
+dev,REFUTES,complete,6593,19998,32.97
+dev,REFUTES,partial,9,19998,0.05
+dev,REFUTES,unavailable,64,19998,0.32
+dev,SUPPORTS,complete,6575,19998,32.88
+dev,SUPPORTS,partial,18,19998,0.09
+dev,SUPPORTS,unavailable,73,19998,0.37
+train,NOT ENOUGH INFO,not_required_in_annotation,35639,145449,24.5
+train,REFUTES,complete,29487,145449,20.27
+train,REFUTES,partial,61,145449,0.04
+train,REFUTES,unavailable,227,145449,0.16
+train,SUPPORTS,complete,79260,145449,54.49
+train,SUPPORTS,partial,205,145449,0.14
+train,SUPPORTS,unavailable,570,145449,0.39

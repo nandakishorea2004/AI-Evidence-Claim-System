@@ -1,0 +1,121 @@
+{
+  "status": "insufficient_evidence",
+  "verdict": "NOT_ENOUGH_INFO",
+  "claim": "The government of the fictional country Eldoria announced a lunar colony for 2027.",
+  "message": "No sufficiently strong supporting or contradicting evidence was found.",
+  "selected_evidence": {
+    "title": "Government of Eldoria | Eldorian Archives Wiki | Fandom",
+    "evidence": "The Government of Eldoria is a unitary republican government that centralized political authority in Remdant City. Under the leadership of the President of Eldoria, the GOE exercised executive, legislative, and judicial functions. The GOE is formed after the revolutionary movement led by Elandria Felora, Eldoria's first president, successfully overthrew the former monarchy. Following this revolutionary period, the new government is built upon the ideals of justice, fairness and freedom. [...] The GOE established the foundations of modern Eldorian governance, including the key principles of representation, separation of powers, and rule of law. It also introduced a national constitution that defined the structure of government, the rights of citizens, and the framework for a unicameral legislature.\n\n## Structure of the Government of Eldoria [...] It encompassed a variety of institutions, offices, and agencies with the primary purpose of governing the country, ensuring justice, maintaining public order, and advancing national development.\n\n## Contents\n\n 1 Overview\n 2 Structure of the Government of Eldoria\n  + 2.1 Executive Branch\n  + 2.2 Legislative Branch\n  + 2.3 Judicial Branch\n 3 Key Governmental Institutions\n 4 Political Parties and Elections\n\n## Overview\n\n𝗣𝗢𝗟𝗜𝗧𝗜𝗖𝗦 𝗢𝗙 𝗘𝗟𝗗𝗢𝗥𝗜𝗔\n\nGovernment",
+    "url": "https://eldorian-archives.fandom.com/wiki/Government_of_Eldoria",
+    "search_score": 0.28676808,
+    "contradiction_probability": 0.51025390625,
+    "entailment_probability": 0.033721923828125,
+    "neutral_probability": 0.455810546875,
+    "nli_prediction": "contradiction",
+    "nli_confidence": 0.51025390625,
+    "relevance_score": 0.3761624105
+  },
+  "candidates": [
+    {
+      "title": "Government of Eldoria | Eldorian Archives Wiki | Fandom",
+      "evidence": "The Government of Eldoria is a unitary republican government that centralized political authority in Remdant City. Under the leadership of the President of Eldoria, the GOE exercised executive, legislative, and judicial functions. The GOE is formed after the revolutionary movement led by Elandria Felora, Eldoria's first president, successfully overthrew the former monarchy. Following this revolutionary period, the new government is built upon the ideals of justice, fairness and freedom. [...] The GOE established the foundations of modern Eldorian governance, including the key principles of representation, separation of powers, and rule of law. It also introduced a national constitution that defined the structure of government, the rights of citizens, and the framework for a unicameral legislature.\n\n## Structure of the Government of Eldoria [...] It encompassed a variety of institutions, offices, and agencies with the primary purpose of governing the country, ensuring justice, maintaining public order, and advancing national development.\n\n## Contents\n\n 1 Overview\n 2 Structure of the Government of Eldoria\n  + 2.1 Executive Branch\n  + 2.2 Legislative Branch\n  + 2.3 Judicial Branch\n 3 Key Governmental Institutions\n 4 Political Parties and Elections\n\n## Overview\n\n𝗣𝗢𝗟𝗜𝗧𝗜𝗖𝗦 𝗢𝗙 𝗘𝗟𝗗𝗢𝗥𝗜𝗔\n\nGovernment",
+      "url": "https://eldorian-archives.fandom.com/wiki/Government_of_Eldoria",
+      "search_score": 0.28676808,
+      "contradiction_probability": 0.51025390625,
+      "entailment_probability": 0.033721923828125,
+      "neutral_probability": 0.455810546875,
+      "nli_prediction": "contradiction",
+      "nli_confidence": 0.51025390625,
+      "relevance_score": 0.3761624105
+    },
+    {
+      "title": "Republic of Eldoria - Eldorian Archives Wiki - Fandom",
+      "evidence": "The country follows a presidential system of government, which features a dual leadership structure comprising a President and a Chancellor who bridges the",
+      "url": "https://eldorian-archives.fandom.com/wiki/Republic_of_Eldoria",
+      "search_score": 0.20071429,
+      "contradiction_probability": 0.77001953125,
+      "entailment_probability": 0.004302978515625,
+      "neutral_probability": 0.2255859375,
+      "nli_prediction": "contradiction",
+      "nli_confidence": 0.77001953125,
+      "relevance_score": 0.42843638650000004
+    },
+    {
+      "title": "NASA plans for lunar colony revealed",
+      "evidence": "announcement, and getting ready to begin stacking Artemis 3 this summer with a target launch in mid 2027. Moon base will be home base for our Artemis crews and will encompass long-duration stays, expanded robotic and human capabilities, and an enduring presence on the lunar surface. With moon base, Artemis astronauts will stay longer, explore farther, and conduct the kinds of science that advances exploration itself. Understanding how humans operate off-world, how we build infrastructure, and [...] to show you what he had to say about the different parts of this plan. But right now they're doing their learning, testing, building phase, getting the stuff ready, getting the the pieces ready. They'll start early habitation around 2029 to 2032. Wow. It's like assembling the infrastructure. And then some people are going to stay there and they're going to start having longer and longer stays. And then starting in 2032 we'll do a little longer crew rotation, so people will just be living on the [...] # NASA plans for lunar colony revealed\n## KXAN\n219000 subscribers\n6 likes\n\n### Description\n210 views\nPosted: 28 May 2026\nNASA announced this week plans for a new lunar colony, while a new space telescope readies to study dark matter",
+      "url": "https://www.youtube.com/watch?v=m8RVUgG2pQ8",
+      "search_score": 0.19574778,
+      "contradiction_probability": 0.6064453125,
+      "entailment_probability": 0.032012939453125,
+      "neutral_probability": 0.361572265625,
+      "nli_prediction": "contradiction",
+      "nli_confidence": 0.6064453125,
+      "relevance_score": 0.360026793
+    },
+    {
+      "title": "Government of Eldoria (1926–1946) - Eldorian Archives Wiki - Fandom",
+      "evidence": "The Government of Eldoria (GOE) was the national governing authority of the Republic of Eldoria from the establishment of the republic in 1926 AC following",
+      "url": "https://eldorian-archives.fandom.com/wiki/Government_of_Eldoria_(1926%E2%80%931946)",
+      "search_score": 0.19208428,
+      "contradiction_probability": 0.272216796875,
+      "entailment_probability": 0.005710601806640625,
+      "neutral_probability": 0.72216796875,
+      "nli_prediction": "neutral",
+      "nli_confidence": 0.72216796875,
+      "relevance_score": 0.4041177555
+    },
+    {
+      "title": "TPC Book Series | Eldorian Archives Wiki | Fandom",
+      "evidence": "The fragile interim government is ultimately overthrown by Brian Crawford, the nation's first Chief Justice, who leads a coup d'état and establishes the Council of Presidents. Supported by socialist allies, Crawford consolidates executive authority and rules Eldoria as its de facto president for more than seven years, effectively suspending democratic institutions and creating an authoritarian regime. [...] The Purple Country explores the origins of democracy, revolution, leadership, and national identity through the fictional history of the Republic of Eldoria. The series examines the struggle between authoritarian rule and democratic governance, highlighting the sacrifices required to achieve freedom and the challenges of building a new nation after years of conflict. Throughout its narrative, it explores themes of constitutional government, political succession, justice, corruption, military [...] The subsequent election brings independent candidate Walter Edward Brown to the presidency, making him the first democratically elected head of state and government in both Eldoria and Rhagum. His administration is cut short by his assassination, triggering the country's first constitutional succession. Vice President Varley Houst, one of the Founding Mothers of the republic, assumes office as Acting President in an effort to preserve political stability.",
+      "url": "https://eldorian-archives.fandom.com/wiki/TPC_Book_Series",
+      "search_score": 0.17924304,
+      "contradiction_probability": 0.03466796875,
+      "entailment_probability": 0.00125885009765625,
+      "neutral_probability": 0.9638671875,
+      "nli_prediction": "neutral",
+      "nli_confidence": 0.9638671875,
+      "relevance_score": 0.493092699
+    },
+    {
+      "title": "Medium",
+      "evidence": "Listen\n\nShare\n\nThe name Republic of Eldoria, which resonated for two decades, has now formally come to an end. Federal Republic of Eldoria is now official following the ratification of the Federal Constitution last year, Eldoria entered the new year awaiting the Supreme Judicial Court’s ruling on the 100 Transitionary Members (TMs) nominated by President Dianna Felora and approved by the General Assembly.\n\nPress enter or click to view image in full size\n\n## Supreme Court Declaration [...] Sitemap\n\nOpen in app\n\nSign up\n\nSign in\n\nMedium Logo\n\nGet app\n\nWrite\n\nSearch\n\nSign up\n\nSign in\n\nUnknown user\n\n1. Supreme Court Declaration\n2. Dissolution of the Assembly\n3. Astrum 3: First Session of the Transitional Council\n4. A Nation in Transition\n5. Disclaimer: A Work of Fiction\n\nThe Feloralist\n\n## The Feloralist\n\nThe Feloralist, officially known as the Federal Gazette of Eldoria is the official government publication of the Federal Republic of Eldoria.\n\nEldoria\n\nNews\n\nFictional\n\nConstitution [...] Constitution\n\nGovernment And Politics\n\n# Transitional Council Takes Power as Eldoria Enters Federal Era\n\n## By The Editorial Team | Astrum 1–3, 1947\n\nThe Feloralist\n\nThe Feloralist\n\n3 min read\n\n·\n\nNov 30, 2025\n\n\n\n--\n\n\n\n\n\nListen\n\nShare",
+      "url": "https://medium.com/@thefeloralist/transitional-council-takes-power-as-eldoria-enters-federal-era-1e27e221a147",
+      "search_score": 0.14463145,
+      "contradiction_probability": 0.1602783203125,
+      "entailment_probability": 0.006626129150390625,
+      "neutral_probability": 0.8330078125,
+      "nli_prediction": "neutral",
+      "nli_confidence": 0.8330078125,
+      "relevance_score": 0.41998199500000005
+    },
+    {
+      "title": "Fictional Country Names 2026: 500+ Creative Ideas",
+      "evidence": "Historical Layers:\n\nCountries get renamed after conquests or revolutions.\n\nShow history through multiple names:\n\n- Ancient name: Eldoria\n- Colonial period: New Britannia\n- Modern era: Republic of Eldor\n\nThis adds depth to your fictional geography.\n\nTrade and Economy:\n\nEconomic power influences naming.\n\nMerchant republics: Goldport, Tradehaven Industrial nations: Ironforge, Steamcity Agricultural lands: Grainfields, Harvest Plains\n\n## Frequently Asked Questions [...] ## Classic Fantasy Country Names\n\nThese timeless fantasy nation names work for medieval kingdoms and magical empires:\n\nAncient Magical Realms:\n\n- Eldoria (eternal enchanted forests)\n- Mystharion (where myths become reality)\n- Silvermoor (moonlit highlands)\n- Crystalwyn (shimmering peaks)\n- Aurelion (golden age kingdom)\n\nWarrior Nations: [...] Bad: The Democratic Federation of United Northern Alpine Territories Good: Northern Federation\n\nShorter is stronger. Complex names tire readers.\n\nMistake 4: Cultural Insensitivity\n\nResearch before using real cultural elements. Don’t appropriate sacred names or mock real nations.\n\nUse inspiration, not imitation.\n\nMistake 5: Inconsistent Naming\n\nIf one country is “Eldoria,” don’t name the neighbor “Bob’s Land.”\n\nMaintain linguistic consistency across your world.\n\nMistake 6: Ignoring Geography",
+      "url": "https://namezeno.com/fictional-country-names",
+      "search_score": 0.12962294,
+      "contradiction_probability": 0.005420684814453125,
+      "entailment_probability": 0.004825592041015625,
+      "neutral_probability": 0.98974609375,
+      "nli_prediction": "neutral",
+      "nli_confidence": 0.98974609375,
+      "relevance_score": 0.4736722015
+    },
+    {
+      "title": "Fake Country Names: The Ultimate Guide to Creating Fictional Nations for Stories, Games, and Creative Worlds - Namezz Net",
+      "evidence": "Examples:\n\n|  |  |\n --- |\n| Name | Meaning or Feel |\n| Valoria | Noble and regal kingdom |\n| Eldoria | Ancient magical civilization |\n| Sylvaria | Forest-based nation |\n| Aerwyn | Wind and sky-inspired realm |\n| Thaloria | Elegant coastal empire |\n| Lunaris | Moon-themed kingdom |\n| Elarion | Mystical and scholarly nation |\n| Drakoria | Dragon-influenced empire |\n| Celestia | Heavenly or divine kingdom |\n| Mythara | Legendary fantasy realm |\n\n### Science Fiction Country Names [...] ### Nature-Inspired Countries\n\nInspired by:\n\n Mountains\n Rivers\n Oceans\n Forests\n Seasons\n Weather\n\nExamples:\n\n Stormreach\n Evergreen\n Frostmark\n Riverhold\n\n### Celestial-Inspired Countries\n\nInspired by:\n\n Stars\n Suns\n Moons\n Galaxies\n\nExamples:\n\n Lunaris\n Solara\n Celestia\n Starhaven\n\n### Mythological Countries\n\nInspired by legends and folklore.\n\nExamples:\n\n Mythara\n Arcadia\n Eldoria\n Faeloria\n\n### Military-Inspired Countries\n\nIdeal for war-focused worlds.\n\nExamples: [...] 1. Valoria – symbolizes strength and honor.\n2. Eldoria – ancient and magical.\n3. Lumera – bright and prosperous.\n4. Astoria – sophisticated and wealthy.\n5. Seraphia – graceful and heavenly.\n6. Veridia – lush and fertile.\n7. Aurelia – golden and majestic.\n8. Belloria – beautiful and peaceful.\n9. Celestara – celestial inspiration.\n10. Miralune – moonlit wonder.\n\n### Powerful Nation Names",
+      "url": "https://namezznet.com/fake-country-names",
+      "search_score": 0.124000706,
+      "contradiction_probability": 0.0172119140625,
+      "entailment_probability": 0.008331298828125,
+      "neutral_probability": 0.974609375,
+      "nli_prediction": "neutral",
+      "nli_confidence": 0.974609375,
+      "relevance_score": 0.46424417360000003
+    }
+  ],
+  "source_count": 8,
+  "relevant_source_count": 1,
+  "supporting_source_count": 0,
+  "contradicting_source_count": 0,
+  "conflicting_evidence": false
+}

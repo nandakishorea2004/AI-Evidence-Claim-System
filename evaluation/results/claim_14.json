@@ -1,0 +1,121 @@
+{
+  "status": "evidence_found",
+  "verdict": "REFUTES",
+  "claim": "The Moon is a star.",
+  "message": "Retrieved evidence contradicts the claim.",
+  "selected_evidence": {
+    "title": "Why the sun a star but the moon is not? - Answers",
+    "evidence": "The moon is not a star. It is a large ball of rock that orbits Earth as a satellite. A star is a huge ball of burning gas. Our star is called The Sun.\n\nNo. The sun is a star, not a planet. The moon is a moon. If it had its own orbit around the sun it would be considered a terrestrial planet.\n\nA nonexample of a sun would have to be the moon.\n\nEvery star, including the sun, is brighter than the moon. In fact, you can't see the moon at all unless a star shines on it and lights it up. [...] 0\n\nAnonymous\n\nA star is an object that radiates its own heat and light. A typical star is a superheated ball of hydrogen and helium that releases energy through nuclear fusion. The moon is much smaller and less massive than any star and is mostly made of rock. It does not produce its own light, but simply reflects light from the sun.\n\nWiki User\n\nThe Sun is a Star, the Moon is just a rock",
+    "url": "https://www.answers.com/astronomy/Why_the_sun_a_star_but_the_moon_is_not",
+    "search_score": 0.8236123,
+    "contradiction_probability": 0.9990234375,
+    "entailment_probability": 0.0003027915954589844,
+    "neutral_probability": 0.0005755424499511719,
+    "nli_prediction": "contradiction",
+    "nli_confidence": 0.9990234375,
+    "relevance_score": 0.893776755
+  },
+  "candidates": [
+    {
+      "title": "Is The Moon A Planet Or A Star?",
+      "evidence": "The Moon is not a star because stars are massive celestial bodies made primarily of hydrogen and helium that generate their own energy through nuclear fusion. Stars produce heat and light independently, whereas the Moon does not emit its own light; it merely reflects sunlight. Unlike stars, which have extremely high temperatures and consist of gaseous plasma, the Moon is a solid, rocky object composed largely of minerals. Its surface remains relatively cold and inactive. Therefore, lacking [...] Therefore, lacking nuclear fusion, self-generated heat, and luminous energy, the Moon is distinctly classified as a natural satellite and clearly differs from a star. [...] Rather than being a planet or a star, the moon is a natural satellite that orbits the Earth. The moon formed around 4.5 billion years ago due to a collision between the Earth and another planet. The debris from this collision entered into Earth’s orbit and eventually coalesced to form the moon. In terms of composition, the moon is similar to the Earth in some ways. Interestingly, if the moon were not orbiting the Earth, it would likely be defined as a planet. The moon is more closely related to",
+      "url": "https://www.worldatlas.com/articles/is-the-moon-a-planet-or-a-star.html",
+      "search_score": 0.86188734,
+      "contradiction_probability": 0.99853515625,
+      "entailment_probability": 0.0006818771362304688,
+      "neutral_probability": 0.0009918212890625,
+      "nli_prediction": "contradiction",
+      "nli_confidence": 0.99853515625,
+      "relevance_score": 0.9165464664999999
+    },
+    {
+      "title": "Is the Moon a Star? Space Misconceptions | Buy a Star",
+      "evidence": "The Moon is an astronomical body that orbits the Earth as its only permanent natural satellite, similar to how Earth orbits the Sun. Basically, the Moon is neither a star nor a planet, though it is always by the Earth's side and rotates with us synchronically as a satellite. Contrary to what many think, the Moon doesn't produce its own light. Instead, it reflects sunlight, making it appear bright to us. [...] No, the Moon is not a star. Although both are celestial bodies glowing in our night sky, their compositions, behaviors, and formation processes are very different.\n\nStars are larger than planets, Moons, and anything else that floats in space and don't consist of solid materials like the Moon. Hot gases in them produce light and heat, which are not qualities of the Moon. Hence, the Moon isn't a star. [...] Simply put, no, the Moon is not a star, nor is it considered a planet. A Moon is a cosmic body made of solid material that does not glow, while stars are made of gas and produce their own light. So essentially, a Moon is a piece of rock floating in space. But why is it not a planet then?",
+      "url": "https://labelstars.com/uk/blog/is-the-moon-a-star.html",
+      "search_score": 0.8467045,
+      "contradiction_probability": 0.984375,
+      "entailment_probability": 0.00652313232421875,
+      "neutral_probability": 0.009246826171875,
+      "nli_prediction": "contradiction",
+      "nli_confidence": 0.984375,
+      "relevance_score": 0.9017727
+    },
+    {
+      "title": "What is the difference between a star and the Moon? - Quora",
+      "evidence": "Stars and the Moon differ fundamentally in what they are, how they produce light, their sizes and compositions, and how they move and appear from Earth. Key differences:\n\nNature and composition\n\n Star: a self-gravitating ball of plasma (mostly hydrogen and helium) undergoing nuclear fusion in its core. Fusion converts hydrogen into helium and releases vast energy.\n Moon: a natural satellite made of rock and metal (solid/partially molten interior), not self-luminous. It reflects sunlight. [...] Star: a self-gravitating ball of plasma (mostly hydrogen and helium) undergoing nuclear fusion in its core. Fusion converts hydrogen into helium and releases vast energy.\n Moon: a natural satellite made of rock and metal (solid/partially molten interior), not self-luminous. It reflects sunlight.\n\nSource of light\n\n Star: emits its own light and heat produced by nuclear fusion.\n Moon: shines by reflecting sunlight; i [...] Source of light\n\n Star: emits its own light and heat produced by nuclear fusion.\n Moon: shines by reflecting sunl",
+      "url": "https://www.quora.com/What-is-the-difference-between-a-star-and-the-Moon",
+      "search_score": 0.83775276,
+      "contradiction_probability": 0.99560546875,
+      "entailment_probability": 0.0018701553344726562,
+      "neutral_probability": 0.00238800048828125,
+      "nli_prediction": "contradiction",
+      "nli_confidence": 0.99560546875,
+      "relevance_score": 0.9008938435
+    },
+    {
+      "title": "What Is the Moon? A Simple Explanation for Kids",
+      "evidence": "It's not a planet because a planet has to orbit the Sun directly. The Moon orbits Earth, which orbits the Sun — so the Moon is one step removed.\n\nIt's not a star either, because stars make their own light from huge nuclear reactions deep inside them. The Moon doesn't make any light of its own — it only reflects sunlight from the Sun.\n\nSo what IS the Moon? It's a natural satellite — the official science name for a smaller body that orbits a bigger one. Earth's natural satellite is the Moon. [...] - Pulls Earth's oceans into tides — twice every single day.\n- Keeps Earth's tilt steady, which gives us our regular seasons.\n- Lit up the way for ancient humans long before electric lights existed.\n- Is the only other world humans have walked on — 12 of them, between 1969 and 1972.\n\n> The Moon isn't a planet. It isn't a star. It's something better — it's Earth's closest neighbour in space. [...] The Moon is Earth's only natural satellite — a big rocky ball that travels around our planet. It is about a quarter as wide as Earth, sits roughly 384,400 km away, and is the brightest object in our night sky after the Sun.\n\nThe Moon doesn't make its own light. It glows because sunlight bounces off its dusty grey surface, like sunlight reflecting off a giant mirror in space. Without the Sun, the Moon would be completely invisible.",
+      "url": "https://www.planetsforkids.org/planet/moon/what-is-the-moon-for-kids.html",
+      "search_score": 0.83575183,
+      "contradiction_probability": 0.99609375,
+      "entailment_probability": 0.0020465850830078125,
+      "neutral_probability": 0.0018453598022460938,
+      "nli_prediction": "contradiction",
+      "nli_confidence": 0.99609375,
+      "relevance_score": 0.899888598
+    },
+    {
+      "title": "Is The Moon a Star? What is Our Moon Really?",
+      "evidence": "moon facts\n\n## FAQ\n\n### Is the Moon a star?\n\nNo, the Moon is not a star. It’s a satellite that orbits the Earth. Stars are enormous, glowing balls of gas that shine on their own.\n\n### What is the Moon made of?\n\nThe Moon has a core full of iron and minerals like Earth’s. Scientists think it came to be after Earth collided with another object billions of years ago.\n\n### How does the Moon differ from stars? [...] Look up at the night sky and the Moon can look a lot like a giant star. It shines brightly, it sits among thousands of other stars, and we can see it almost every night. Have you ever wondered if the moon is a star or something else? It looks so similar to thousands of other stars we see in the sky every night. Pretty easy to confuse them, they shine brightly and look like little dots. But the moon is not a star, it’s Earth’s natural satellite. It does not make its own light like the Sun and [...] Stars are much bigger than the Moon and shine on their own. The Moon just reflects the Sun’s light. It’s a rocky body, not like the gasy stars.\n\n### Is the Moon a planet?\n\nNo, the Moon is not a planet. It’s a satellite that goes around the Earth, not the Sun. It hasn’t cleared its orbit of other objects and isn’t in balance like planets are.\n\n### What is the Moon’s role in the solar system?",
+      "url": "https://astronomyexplained.com/is-the-moon-a-star-our-satellite",
+      "search_score": 0.8345418,
+      "contradiction_probability": 0.998046875,
+      "entailment_probability": 0.000911712646484375,
+      "neutral_probability": 0.0012197494506835938,
+      "nli_prediction": "contradiction",
+      "nli_confidence": 0.998046875,
+      "relevance_score": 0.89994383
+    },
+    {
+      "title": "Is the Moon a Star | Moon Facts | Star & Galaxy Academy",
+      "evidence": "Unlike planets, stars are forces. They are giant: even bigger than planets, and they have no solid matter. Instead, they are made up of helium and hydrogen, and they are extremely full of energy. For example, the sun is over 100 times larger than the earth and it has numerous items (i.e. planets, among other things) that orbit around it. The moon doesn’t have this – first, it’s very small and it has no planets or objects floating (i.e. orbiting) around it. So, it is not a star! So, what is it [...] It is simply a satellite object that is floating around in the solar system! The moon was formed over billions of years ago from what is believed to be debris that originated from a collision between Earth and another planet (or another item that looks like a planet). The moon could then be assumed to be a planet, but we have already established that it is not. The moon is made up of a core that is rich in iron and a ton of other minerals that are found on Earth, which is why scientists believe [...] Ultimately, it may be an underwhelming answer, but the answer to our question, is the moon a star, is no! It’s just a satellite object. Were you surprised to learn this?",
+      "url": "https://star-naming.com/blogs/star-academy/is-the-moon-a-star",
+      "search_score": 0.8307315,
+      "contradiction_probability": 0.99853515625,
+      "entailment_probability": 0.000438690185546875,
+      "neutral_probability": 0.0008687973022460938,
+      "nli_prediction": "contradiction",
+      "nli_confidence": 0.99853515625,
+      "relevance_score": 0.8978529625
+    },
+    {
+      "title": "Why the sun a star but the moon is not? - Answers",
+      "evidence": "The moon is not a star. It is a large ball of rock that orbits Earth as a satellite. A star is a huge ball of burning gas. Our star is called The Sun.\n\nNo. The sun is a star, not a planet. The moon is a moon. If it had its own orbit around the sun it would be considered a terrestrial planet.\n\nA nonexample of a sun would have to be the moon.\n\nEvery star, including the sun, is brighter than the moon. In fact, you can't see the moon at all unless a star shines on it and lights it up. [...] 0\n\nAnonymous\n\nA star is an object that radiates its own heat and light. A typical star is a superheated ball of hydrogen and helium that releases energy through nuclear fusion. The moon is much smaller and less massive than any star and is mostly made of rock. It does not produce its own light, but simply reflects light from the sun.\n\nWiki User\n\nThe Sun is a Star, the Moon is just a rock",
+      "url": "https://www.answers.com/astronomy/Why_the_sun_a_star_but_the_moon_is_not",
+      "search_score": 0.8236123,
+      "contradiction_probability": 0.9990234375,
+      "entailment_probability": 0.0003027915954589844,
+      "neutral_probability": 0.0005755424499511719,
+      "nli_prediction": "contradiction",
+      "nli_confidence": 0.9990234375,
+      "relevance_score": 0.893776755
+    },
+    {
+      "title": "Is the Moon Considered a Star?",
+      "evidence": "No, the moon isn't a star — it's Earth's natural satellite that reflects sunlight instead of producing its own light. Stars are giant balls of hot gas that",
+      "url": "https://www.facebook.com/fb-answers/is-moon-considered-a-star",
+      "search_score": 0.82032555,
+      "contradiction_probability": 0.99853515625,
+      "entailment_probability": 0.00033164024353027344,
+      "neutral_probability": 0.0012063980102539062,
+      "nli_prediction": "contradiction",
+      "nli_confidence": 0.99853515625,
+      "relevance_score": 0.8916093924999999
+    }
+  ],
+  "source_count": 8,
+  "relevant_source_count": 8,
+  "supporting_source_count": 0,
+  "contradicting_source_count": 8,
+  "conflicting_evidence": false
+}

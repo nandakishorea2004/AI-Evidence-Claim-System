@@ -1,0 +1,121 @@
+{
+  "status": "evidence_found",
+  "verdict": "SUPPORTS",
+  "claim": "The human heart has four chambers.",
+  "message": "Retrieved evidence supports the claim.",
+  "selected_evidence": {
+    "title": "How Many Chambers Does the Human Heart Have?",
+    "evidence": "The human heart has four chambers: two atria and two ventricles. The atria receive blood returning to the heart, while the ventricles pump blood out to the lungs and the rest of the body. Working together, these four chambers keep blood circulating, deliver oxygen to tissues, and help remove carbon dioxide and other waste products. [...] In humans, the four-chambered design supports a high and reliable supply of oxygen to tissues. By keeping the pulmonary and systemic pathways separate, it helps maintain the pressure needed to circulate blood through the lungs and then throughout the body.\n\n## What happens when one of the chambers does not work properly?\n\nThe heart depends on all four chambers working together. A problem affecting one chamber can disrupt blood flow through the rest of the system. [...] The heart’s four-chamber arrangement allows oxygen-poor blood returning from the body to be directed to the lungs while oxygen-rich blood returning from the lungs is pumped to the body’s tissues.\n\nThe septum separates the right and left sides. This division is important because the two sides serve different circulatory pathways and operate at different pressures.",
+    "url": "https://www.sciencenewstoday.org/how-many-chambers-does-the-human-heart-have",
+    "search_score": 0.8976953,
+    "contradiction_probability": 0.00044655799865722656,
+    "entailment_probability": 0.9990234375,
+    "neutral_probability": 0.0003616809844970703,
+    "nli_prediction": "entailment",
+    "nli_confidence": 0.9990234375,
+    "relevance_score": 0.938226555
+  },
+  "candidates": [
+    {
+      "title": "How Many Chambers Does the Human Heart Have?",
+      "evidence": "The human heart has four chambers: two atria and two ventricles. The atria receive blood returning to the heart, while the ventricles pump blood out to the lungs and the rest of the body. Working together, these four chambers keep blood circulating, deliver oxygen to tissues, and help remove carbon dioxide and other waste products. [...] In humans, the four-chambered design supports a high and reliable supply of oxygen to tissues. By keeping the pulmonary and systemic pathways separate, it helps maintain the pressure needed to circulate blood through the lungs and then throughout the body.\n\n## What happens when one of the chambers does not work properly?\n\nThe heart depends on all four chambers working together. A problem affecting one chamber can disrupt blood flow through the rest of the system. [...] The heart’s four-chamber arrangement allows oxygen-poor blood returning from the body to be directed to the lungs while oxygen-rich blood returning from the lungs is pumped to the body’s tissues.\n\nThe septum separates the right and left sides. This division is important because the two sides serve different circulatory pathways and operate at different pressures.",
+      "url": "https://www.sciencenewstoday.org/how-many-chambers-does-the-human-heart-have",
+      "search_score": 0.8976953,
+      "contradiction_probability": 0.00044655799865722656,
+      "entailment_probability": 0.9990234375,
+      "neutral_probability": 0.0003616809844970703,
+      "nli_prediction": "entailment",
+      "nli_confidence": 0.9990234375,
+      "relevance_score": 0.938226555
+    },
+    {
+      "title": "Heart Anatomy | BIO103: Human Biology",
+      "evidence": "## Chambers and Circulation through the Heart\n\nThe human heart consists of four chambers: The left side and the right side each have one atrium and one ventricle. Each of the upper chambers, the right atrium (plural = atria) and the left atrium, acts as a receiving chamber and contracts to push blood into the lower chambers, the right ventricle and the left ventricle. The ventricles serve as the primary pumping chambers of the heart, propelling blood to the lungs or to the rest of the body.",
+      "url": "https://courses.lumenlearning.com/suny-dutchess-ap1/chapter/heart-anatomy",
+      "search_score": 0.89715594,
+      "contradiction_probability": 0.0003910064697265625,
+      "entailment_probability": 0.9990234375,
+      "neutral_probability": 0.000652313232421875,
+      "nli_prediction": "entailment",
+      "nli_confidence": 0.9990234375,
+      "relevance_score": 0.937902939
+    },
+    {
+      "title": "What Are the Names of the Chambers of the Heart? - ScienceInsights",
+      "evidence": "The human heart has four chambers: the right atrium, left atrium, right ventricle, and left ventricle. The two upper chambers (atria) receive blood entering the heart, while the two lower chambers (ventricles) pump blood out. A wall of tissue called the septum divides the heart’s right and left sides, keeping oxygen-rich and oxygen-poor blood completely separate.\n\n## The Two Atria: Receiving Chambers",
+      "url": "https://scienceinsights.org/what-are-the-names-of-the-chambers-of-the-heart",
+      "search_score": 0.89368117,
+      "contradiction_probability": 0.0010166168212890625,
+      "entailment_probability": 0.998046875,
+      "neutral_probability": 0.0011320114135742188,
+      "nli_prediction": "entailment",
+      "nli_confidence": 0.998046875,
+      "relevance_score": 0.9354274520000001
+    },
+    {
+      "title": "Human Heart Anatomy: Structure, Chambers, Valves & Blood Flow",
+      "evidence": "The heart contains four chambers: two upper chambers called atria and two lower chambers called ventricles. The right and left sides are separated by walls of tissue known as the septa. These partitions keep oxygen-poor blood on the right side separate from oxygen-rich blood on the left under normal conditions.\n\nEach chamber has a distinct role in maintaining circulation.\n\n### The right atrium [...] The human heart is a muscular organ that pumps blood through the body, delivering oxygen and nutrients to tissues while carrying away carbon dioxide and other waste products. Its structure is designed for continuous circulation: four chambers receive and pump blood, four valves keep blood moving in the correct direction, and an internal electrical system coordinates each heartbeat.",
+      "url": "https://www.sciencenewstoday.org/human-heart-anatomy-structure-chambers-valves-blood-flow",
+      "search_score": 0.89199936,
+      "contradiction_probability": 0.0003325939178466797,
+      "entailment_probability": 0.9990234375,
+      "neutral_probability": 0.0004067420959472656,
+      "nli_prediction": "entailment",
+      "nli_confidence": 0.9990234375,
+      "relevance_score": 0.934808991
+    },
+    {
+      "title": "Human heart - Wikiversity",
+      "evidence": "The human heart is a four-chambered organ with two atria (upper chambers) and two ventricles (lower chambers). It has four main valves: the tricuspid valve between the right atrium and right ventricle, the pulmonary valve between the right ventricle and pulmonary artery, the mitral valve between the left atrium and left ventricle, and the aortic valve between the left ventricle and aorta. The heart is encased in a protective sac called the pericardium and has a muscular wall called the [...] # Human heart\n\nThe human heart is a muscular organ located in the chest cavity, slightly to the left of the midline. It is responsible for pumping blood throughout the body via the circulatory system. The heart consists of four chambers: two upper atria and two lower ventricles. Blood flows through these chambers in a specific sequence, driven by rhythmic contractions of the heart muscle.\n\nThe heart's main functions include:",
+      "url": "https://en.wikiversity.org/wiki/Human_heart",
+      "search_score": 0.891811,
+      "contradiction_probability": 0.001003265380859375,
+      "entailment_probability": 0.99755859375,
+      "neutral_probability": 0.0013055801391601562,
+      "nli_prediction": "entailment",
+      "nli_confidence": 0.99755859375,
+      "relevance_score": 0.9341100375
+    },
+    {
+      "title": "Heart four chambers structure and function",
+      "evidence": "The heart consists of four chambers: two atria and two ventricles, each playing a key role in circulating blood throughout the body.\n\nThe human heart has four chambers: two atria at the top, which receive blood, and two ventricles at the bottom, which pump it out. The path of blood through these chambers and their valves explains how the heart works as two pumps in series \\\\.",
+      "url": "https://www.ai-futureschool.com/en/biology/understanding-the-hearts-four-chambers.php",
+      "search_score": 0.88856554,
+      "contradiction_probability": 0.0005340576171875,
+      "entailment_probability": 0.998046875,
+      "neutral_probability": 0.0012874603271484375,
+      "nli_prediction": "entailment",
+      "nli_confidence": 0.998046875,
+      "relevance_score": 0.9323580739999999
+    },
+    {
+      "title": "How many chambers are present in the human heart? | Study Prep in Pearson+",
+      "evidence": "Learn the names of the chambers: The human heart has four chambers. These are the right atrium, right ventricle, left atrium, and left ventricle. Each chamber has a specific role in the circulation of blood.\n\nDifferentiate between the upper and lower chambers: The atria (right atrium and left atrium) are the upper chambers that receive blood, while the ventricles (right ventricle and left ventricle) are the lower chambers that pump blood out of the heart.",
+      "url": "https://www.pearson.com/channels/biology/asset/15177909/how-many-chambers-are-present-in-the-human-he",
+      "search_score": 0.888372,
+      "contradiction_probability": 0.00048089027404785156,
+      "entailment_probability": 0.9990234375,
+      "neutral_probability": 0.0007038116455078125,
+      "nli_prediction": "entailment",
+      "nli_confidence": 0.9990234375,
+      "relevance_score": 0.9326325750000001
+    },
+    {
+      "title": "The Human Heart",
+      "evidence": "The human heart is made up of four chambers and four valves. These chambers and valves are made up of cardiac muscle and connective tissue. There are two upper chambers called the right atrium and the left atrium. These two smaller chambers feed the larger two lower chambers called the right ventricle and the left ventricle. The right atrium and the right ventricle together make up the right side of the heart. The right atrium and the right ventricle are separated by a valve called the",
+      "url": "https://www.acls-pals-bls.com/the-human-heart",
+      "search_score": 0.8866169,
+      "contradiction_probability": 0.00033593177795410156,
+      "entailment_probability": 0.9990234375,
+      "neutral_probability": 0.0004792213439941406,
+      "nli_prediction": "entailment",
+      "nli_confidence": 0.9990234375,
+      "relevance_score": 0.931579515
+    }
+  ],
+  "source_count": 8,
+  "relevant_source_count": 8,
+  "supporting_source_count": 8,
+  "contradicting_source_count": 0,
+  "conflicting_evidence": false
+}

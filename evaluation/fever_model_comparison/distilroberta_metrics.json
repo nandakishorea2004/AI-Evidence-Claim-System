@@ -1,0 +1,61 @@
+{
+  "model": "cross-encoder/nli-distilroberta-base",
+  "records": 13168,
+  "accuracy": 0.739140340218712,
+  "macro_f1": 0.7915758237229535,
+  "classification_report": {
+    "SUPPORTS": {
+      "precision": 0.9126716182759397,
+      "recall": 0.6167300380228137,
+      "f1-score": 0.7360682519513523,
+      "support": 6575.0
+    },
+    "REFUTES": {
+      "precision": 0.8334067224423896,
+      "recall": 0.8612164416805703,
+      "f1-score": 0.8470833954945547,
+      "support": 6593.0
+    },
+    "NOT_ENOUGH_INFO": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 0.0
+    },
+    "accuracy": 0.739140340218712,
+    "macro avg": {
+      "precision": 0.5820261135727764,
+      "recall": 0.49264882656779463,
+      "f1-score": 0.5277172158153024,
+      "support": 13168.0
+    },
+    "weighted avg": {
+      "precision": 0.8729849947772614,
+      "recall": 0.739140340218712,
+      "f1-score": 0.7916516998083035,
+      "support": 13168.0
+    }
+  },
+  "confusion_matrix_labels": [
+    "SUPPORTS",
+    "REFUTES",
+    "NOT_ENOUGH_INFO"
+  ],
+  "confusion_matrix": [
+    [
+      4055,
+      1135,
+      1385
+    ],
+    [
+      388,
+      5678,
+      527
+    ],
+    [
+      0,
+      0,
+      0
+    ]
+  ]
+}

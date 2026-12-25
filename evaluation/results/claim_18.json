@@ -1,0 +1,121 @@
+{
+  "status": "insufficient_evidence",
+  "verdict": "NOT_ENOUGH_INFO",
+  "claim": "A company called NovaHelix released a commercial teleportation device in 2026.",
+  "message": "No sufficiently strong supporting or contradicting evidence was found.",
+  "selected_evidence": {
+    "title": "MindArk Activates Interplanetary Teleportation and Expands AI-Led Development Team",
+    "evidence": "\"Teleportation has always been a sci-fi dream - now it's a practical transportation layer inside a working economy,\" said MindArk CEO Leif Evander Anderssson. \"We believe teleportation is the first true mass transit system for the metaverse - and it's powered by players.\" [...] GOTHENBURG, Sweden, July 2, 2025 /PRNewswire/ -- MindArk PE AB, the Swedish developer behind Entropia Universe - the real-cash economy metaverse - has activated real-time interplanetary teleporters, marking a bold leap toward a fully monetized, interoperable metaverse. At the same time, the company is expanding its AI-powered development team, accelerating its vision of becoming the world's first game studio primarily operated by artificial intelligence. [...] The newly launched Interplanetary Teleportation System enables avatars to instantly travel between independently developed planets within Entropia Universe, a milestone in virtual transportation. This mass transit system is powered by player-crafted Teleportation Tokens, using a rare resource called Scottium, only mineable in the game's asteroid belt. The result is a deeply integrated, player-driven economy that fuels industries like mining, manufacturing, and trade across the universe.",
+    "url": "https://finance.yahoo.com/news/mindark-activates-interplanetary-teleportation-expands-141100801.html",
+    "search_score": 0.05749328,
+    "contradiction_probability": 0.0022068023681640625,
+    "entailment_probability": 0.0015420913696289062,
+    "neutral_probability": 0.99609375,
+    "nli_prediction": "neutral",
+    "nli_confidence": 0.99609375,
+    "relevance_score": 0.432933468
+  },
+  "candidates": [
+    {
+      "title": "NovaHelix Research",
+      "evidence": "# NovaHelix Research\nID: O5lFH8CouPtj\nWebsite: www.wuaze.com\nLinkedIn: www.linkedin.com/company/novahelix-research · 1,122 followers\nIndustry: Research Services\nCompany type: Nonprofit\nFounded: 2026\nBusiness model: B2C\nSaaS: no [...] to leaving a mark on the global research map. #NovaHelixResearch #MedicalResearch #ScientificInnovation #FutureScientists [...] ## Products and services\nBusiness areas: Medical Research, Scientific Research Services, Academic Mentorship\nProducts: Collaborative Medical Research Programs, Epigenetic Studies, Scientific Writing Services, Research Mentorship Programs",
+      "url": "https://tavily.com/knowledge/company/O5lFH8CouPtj",
+      "search_score": 0.22712629,
+      "contradiction_probability": 0.0703125,
+      "entailment_probability": 0.0146484375,
+      "neutral_probability": 0.9150390625,
+      "nli_prediction": "neutral",
+      "nli_confidence": 0.9150390625,
+      "relevance_score": 0.502291399
+    },
+    {
+      "title": "NovaHelix - Where Digital Meets Revenue | Turn Your Website Into a Sales System",
+      "evidence": "### Website\n\n### Crunchbase\nN/A\n### LinkedIn\nN/A\n\n### Industry\nSoftware Development\n\n### Company Size\n2-10 employees  \n2 associated members (LinkedIn members who've listed NovaHelix as their current workplace on their profile)\n\n### Founded\n2019\n\n### Funding\nLast Round Date: N/A\nLast Round Type: N/A\nTotal Rounds: N/A\nLast Round Raised: N/A\n\n### Investors\nN/A [...] # NovaHelix\nWhere Digital Meets Revenue | Turn Your Website Into a Sales System\nSoftware Development • N/A • 34 followers • 2-10 employees [...] ## Media\n- Images: \n- Logo: Company Logo\n\n## Additional  \nNone",
+      "url": "https://www.linkedin.com/company/nova-helix",
+      "search_score": 0.14511536,
+      "contradiction_probability": 0.2958984375,
+      "entailment_probability": 0.007015228271484375,
+      "neutral_probability": 0.69677734375,
+      "nli_prediction": "neutral",
+      "nli_confidence": 0.69677734375,
+      "relevance_score": 0.36578015350000004
+    },
+    {
+      "title": "Expert Teleportation - 2026 Company Profile, Team, Funding & Competitors - Tracxn",
+      "evidence": "Expert Teleportation is a remote communication solution for manufacturers and field service professionals. The platform allows professionals to connect with field workers and manufacturers to collaborate in real-time to receive assistance. The product is used by manufacturers, field services, and industrial maintenance teams. The clientele includes Shell, Safran, Valco, Veolia, TechnipFMC, EDF, etc.\n\nWebsite\n\nexpert-teleportation.com\n\nSocial\n\nX\n\nKey Metrics\n\nFounded Year\n\n2011\n\nLocation [...] Magic Leap,XREALandLucyd. Here is the list of Top 10 competitors of Expert Teleportation, ranked by Tracxn score:\n\nRank\n\nCompany Details\n\nShort Description\n\nTotal Funding\n\nInvestors\n\nTracxn Score\n\n1st\n\nMagic Leap\n\n2011, Plantation (United States), Acquired\n\nProvider of a head-mounted virtual retinal display to view augmented reality\n\n$3.48B\n\n70/100\n\n2nd\n\nLogo for XREAL\n\nProvider of augmented reality smart glasses and immersive display technology\n\n$433M\n\n70/100\n\n3rd\n\nLucyd [...] ## Expert Teleportation - About the company\n\nExpert Teleportation is a deadpooled company based in Angouleme (France), founded in 2011by\n\nMohammed Ei latfiandFrederic Pedro. It operates as a Remote communication solution for manufacturers and field service professionals. The company has 381 active competitors, including 90 funded and 17 that have exited. Its top competitors include companies likeMagic Leap,XREALandLucyd.\n\n### Company Details",
+      "url": "https://tracxn.com/d/companies/expert-teleportation/__yZ2rQm_AbidsQhr9iLoNF06WeG4YFUumvbliy8EH7Ek",
+      "search_score": 0.1337543,
+      "contradiction_probability": 0.164794921875,
+      "entailment_probability": 0.00521087646484375,
+      "neutral_probability": 0.830078125,
+      "nli_prediction": "neutral",
+      "nli_confidence": 0.830078125,
+      "relevance_score": 0.41228383
+    },
+    {
+      "title": "NOVAHELIX LTD more information - Find and update company information - GOV.UK",
+      "evidence": "Companies House does not check the accuracy of the information filed(link opens a new window)\n\nSign in / Register\n\nAdvanced company searchLink opens in new window\n\n# NOVAHELIX LTD\n\nCompany number 17314746\n\nFollow this company  File for this company\n\n Company Overview for NOVAHELIX LTD (17314746)\n Filing history for NOVAHELIX LTD (17314746)\n People for NOVAHELIX LTD (17314746)\n More for NOVAHELIX LTD (17314746)\n\n## Company snapshot\n\n   What's included in the company snapshot? [...] The snapshot includes:\n\n Filing history\n Officers\n Persons with significant control\n Charges\n Insolvency\n Registers\n\n View company information snapshot link opens in new tab/window\n\n## Order a company certificate\n\nUse this service to order a company certificate with certified information about the company. A certificate can be used to prove that a company is incorporated, and that no action is being taken to remove the company from the register.\n\nOrder company certificate [...] ## Order a certified document\n\nUse this service to order a certified copy of a document from the company's filing history. You can also use this service to order an incorporation package, which includes the documents that were issued when the company was formed.\n\nOrder certified document\n\nTell us what you think of this service(link opens a new window) Is there anything wrong with this page?(link opens a new window)",
+      "url": "https://find-and-update.company-information.service.gov.uk/company/17314746/more",
+      "search_score": 0.115960725,
+      "contradiction_probability": 0.042327880859375,
+      "entailment_probability": 0.013031005859375,
+      "neutral_probability": 0.94482421875,
+      "nli_prediction": "neutral",
+      "nli_confidence": 0.94482421875,
+      "relevance_score": 0.4475061225
+    },
+    {
+      "title": "MindArk Activates Interplanetary Teleportation and Expands AI-Led Development Team",
+      "evidence": "\"Teleportation has always been a sci-fi dream - now it's a practical transportation layer inside a working economy,\" said MindArk CEO Leif Evander Anderssson. \"We believe teleportation is the first true mass transit system for the metaverse - and it's powered by players.\" [...] GOTHENBURG, Sweden, July 2, 2025 /PRNewswire/ -- MindArk PE AB, the Swedish developer behind Entropia Universe - the real-cash economy metaverse - has activated real-time interplanetary teleporters, marking a bold leap toward a fully monetized, interoperable metaverse. At the same time, the company is expanding its AI-powered development team, accelerating its vision of becoming the world's first game studio primarily operated by artificial intelligence. [...] The newly launched Interplanetary Teleportation System enables avatars to instantly travel between independently developed planets within Entropia Universe, a milestone in virtual transportation. This mass transit system is powered by player-crafted Teleportation Tokens, using a rare resource called Scottium, only mineable in the game's asteroid belt. The result is a deeply integrated, player-driven economy that fuels industries like mining, manufacturing, and trade across the universe.",
+      "url": "https://finance.yahoo.com/news/mindark-activates-interplanetary-teleportation-expands-141100801.html",
+      "search_score": 0.05749328,
+      "contradiction_probability": 0.0022068023681640625,
+      "entailment_probability": 0.0015420913696289062,
+      "neutral_probability": 0.99609375,
+      "nli_prediction": "neutral",
+      "nli_confidence": 0.99609375,
+      "relevance_score": 0.432933468
+    },
+    {
+      "title": "Top Expert Teleportation Alternatives, Competitors",
+      "evidence": "Kiber provides augmented reality solutions for remote assistance and inspection across various industries. The company offers wearable AR devices that allow professionals to access support and information while remaining hands-free, as well as software platforms that enable remote collaboration and integration with corporate tools. Kiber's technology is utilized in sectors such as oil and gas, manufacturing, maritime, renewables, and healthcare. It was founded in 2002 and is based in Pisa, [...] # Expert Teleportation\n\n## Expert Teleportation's alternatives and competitors\n\nSee how Expert Teleportation compares to similar products. Expert Teleportation's top competitors include Scope AR.\n\nScope AR provides augmented reality solutions for enterprise applications across various industries. The company has a platform that allows users to create, view, and m…\n\nView more in-depth data on:\n\n- Competitors\n- Products\n- Customer References and more\n\n### Top Expert Teleportation competitor [...] in 2016 and is based in San Jose, California.",
+      "url": "https://www.cbinsights.com/company/expert-teleportation/alternatives-competitors",
+      "search_score": 0.037047166,
+      "contradiction_probability": 0.0036449432373046875,
+      "entailment_probability": 0.0005793571472167969,
+      "neutral_probability": 0.99560546875,
+      "nli_prediction": "neutral",
+      "nli_confidence": 0.99560546875,
+      "relevance_score": 0.4204704871
+    },
+    {
+      "title": "Nova Biomedical Advances Integrated Cell Line Development Workflows: NanoCellect products are now part of Nova Biomedical | Corporate - EQS News",
+      "evidence": "WALTHAM, Mass., July 24, 2026 /PRNewswire/ — Nova Biomedical today announced a transaction involving certain assets of NanoCellect, a provider of microfluidic cell sorting technology.\n\nThis expands Nova Biomedical’s capabilities in cell line development and strengthens its ability to support biopharmaceutical workflows from early development through manufacturing. [...] 24.07.2026 CET/CEST Dissemination of a Corporate News, transmitted by EQS News – a service of EQS Group.  \nThe issuer is solely responsible for the content of this announcement.  \nThe EQS Distribution Services include Regulatory Announcements, Financial/Corporate News and Press Releases.\n\n2371474 24.07.2026 CET/CEST [...] - Country Vereinigte Staaten von Amerika\n\n# Nova Biomedical Nova Biomedical Advances Integrated Cell Line Development Workflows: NanoCellect products are now part of Nova Biomedical\n\nNova Biomedical / Key word(s): Mergers & Acquisitions/Private Equity  \nNova Biomedical Advances Integrated Cell Line Development Workflows: NanoCellect products are now part of Nova Biomedical  \n24.07.2026 / 16:00 CET/CEST  \nThe issuer is solely responsible for the content of this announcement.",
+      "url": "https://www.eqs-news.com/news/corporate/nova-biomedical-advances-integrated-cell-line-development-workflows-nanocellect-products-are-now-part-of-nova-biomedical/e5c6382f-0555-425b-b297-547973cb2e69_en",
+      "search_score": 0.020606475,
+      "contradiction_probability": 0.0416259765625,
+      "entailment_probability": 0.0030117034912109375,
+      "neutral_probability": 0.95556640625,
+      "nli_prediction": "neutral",
+      "nli_confidence": 0.95556640625,
+      "relevance_score": 0.39459044750000005
+    },
+    {
+      "title": "Press Releases | Novocure GmbH",
+      "evidence": "8:00 a.m. July 1, 2026 PDFPDF Version Read More [...] to Report Third Quarter 2026 Financial Results BAAR, Switzerland --(BUSINESS WIRE)--Oct. 1, 2026-- Novocure (Nasdaq: NVCR) will report financial results for the third quarter 2026 on October 29, 2026, before the U.S. financial markets open. Novocure management will host a conference call and webcast at 8:00 a.m. October 1, 2026 PDFPDF Version Read More Novocure Announces Upcoming Investor Events BAAR, Switzerland --(BUSINESS WIRE)--Sep. 2, 2026-- Novocure (NASDAQ: NVCR) announced today that",
+      "url": "https://investor.novocure.com/news-events/press-releases",
+      "search_score": 0.019606182,
+      "contradiction_probability": 0.053070068359375,
+      "entailment_probability": 0.007503509521484375,
+      "neutral_probability": 0.939453125,
+      "nli_prediction": "neutral",
+      "nli_confidence": 0.939453125,
+      "relevance_score": 0.3875449592
+    }
+  ],
+  "source_count": 8,
+  "relevant_source_count": 0,
+  "supporting_source_count": 0,
+  "contradicting_source_count": 0,
+  "conflicting_evidence": false
+}

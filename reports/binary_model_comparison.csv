@@ -1,0 +1,3 @@
+"model","accuracy","macro_f1","selected_lambda","train_rows","dev_rows"
+"Claim-only binary",0.693955042527339,0.674362066890585,1.19110313328301e-05,108745,13168
+"Claim + evidence binary",0.645124544349939,0.613530474080244,1e-05,108745,13168

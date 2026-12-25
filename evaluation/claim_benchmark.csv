@@ -1,0 +1,21 @@
+id,claim,expected_label
+1,The Pacific Ocean is the largest ocean on Earth.,SUPPORTS
+2,The Earth revolves around the Sun.,SUPPORTS
+3,Water freezes at 0 degrees Celsius at standard atmospheric pressure.,SUPPORTS
+4,The human heart has four chambers.,SUPPORTS
+5,Mount Everest is the highest mountain above sea level.,SUPPORTS
+6,The chemical symbol for gold is Au.,SUPPORTS
+7,Light travels faster than sound in air.,SUPPORTS
+8,Paris is the capital of Germany.,REFUTES
+9,The Sun orbits the Earth.,REFUTES
+10,Humans normally have three lungs.,REFUTES
+11,The chemical symbol for oxygen is Ox.,REFUTES
+12,Mount Everest is located in South America.,REFUTES
+13,The Pacific Ocean is smaller than the Arctic Ocean.,REFUTES
+14,The Moon is a star.,REFUTES
+15,A newly discovered planet named Xylora orbits a star 847 light years away.,NOT_ENOUGH_INFO
+16,A researcher named Arvin published a paper proving that dreams predict lottery numbers.,NOT_ENOUGH_INFO
+17,The town of Bellmere introduced a new underwater railway in 2025.,NOT_ENOUGH_INFO
+18,A company called NovaHelix released a commercial teleportation device in 2026.,NOT_ENOUGH_INFO
+19,A scientist named Mira Voss discovered a new element called Vossium.,NOT_ENOUGH_INFO
+20,The government of the fictional country Eldoria announced a lunar colony for 2027.,NOT_ENOUGH_INFO

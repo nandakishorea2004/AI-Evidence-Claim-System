@@ -1,0 +1,9 @@
+evidence_status,split,claims,claims_with_text,claims_without_text,complete_flag_true,sentence_counts_match
+complete,train,108745,108745,0,108745,108745
+not_required_in_annotation,train,35639,0,35639,0,35639
+partial,train,268,268,0,0,0
+unavailable,train,797,0,797,0,0
+complete,dev,13168,13168,0,13168,13168
+not_required_in_annotation,dev,6666,0,6666,0,6666
+partial,dev,27,27,0,0,0
+unavailable,dev,137,0,137,0,0

@@ -1,0 +1,121 @@
+{
+  "status": "evidence_found",
+  "verdict": "REFUTES",
+  "claim": "Humans normally have three lungs.",
+  "message": "Retrieved evidence contradicts the claim.",
+  "selected_evidence": {
+    "title": "DID YOU KNOW? — 15 MORE SAFE LUNG FACTS!! • The lungs are the main organs of the respiratory system. • Humans normally have two lungs. • The right lung has three lobes.",
+    "evidence": "Humans normally have two lungs. • The right lung has three lobes. • The left lung has two lobes. • The left lung has a cardiac notch for the",
+    "url": "https://www.facebook.com/groups/424831822449099/posts/1681434660122136",
+    "search_score": 0.69688743,
+    "contradiction_probability": 0.998046875,
+    "entailment_probability": 0.00074005126953125,
+    "neutral_probability": 0.0011873245239257812,
+    "nli_prediction": "contradiction",
+    "nli_confidence": 0.998046875,
+    "relevance_score": 0.817351208
+  },
+  "candidates": [
+    {
+      "title": "https://wellwisp.com/how-many-lungs-do-a-human-have/",
+      "evidence": "| Lung | Lobes | Function |\n --- \n| Right Lung | Three (Upper, Middle, Lower) | More efficient gas exchange due to larger volume. |\n| Left Lung | Two (Upper, Lower) | Accommodates space for heart; slightly smaller. |\n\nThe right lung's larger size allows it to hold more air and perform gas exchange more efficiently. Conversely, the left lung's smaller size is a result of anatomical constraints imposed by the heart's position.\n\n## The Functionality of Lungs [...] The human lungs consist of two spongy organs divided into lobes: three in the right lung and two in the left. They are encased in a protective layer known as the pleura, which consists of two membranes that facilitate smooth movement during breathing.\n\nThis dual-layered structure also creates a pleural cavity filled with fluid, which aids in reducing friction as the lungs expand and contract during respiration.\n\n### What is the function of the lungs? [...] Making conscious decisions about these aspects can profoundly impact overall lung health over time.\n\n## Key Takeaways: How Many Lungs Do A Human Have?\n\n➤ Humans have two lungs, located on either side of the heart.\n\n➤ The right lung is larger and has three lobes.\n\n➤ The left lung has two lobes to accommodate the heart.\n\n➤ Lungs are essential for breathing and gas exchange.\n\n➤ Healthy lungs are vital for overall well-being and fitness.\n\n## Frequently Asked Questions",
+      "url": "https://wellwisp.com/how-many-lungs-do-a-human-have",
+      "search_score": 0.83828294,
+      "contradiction_probability": 0.6396484375,
+      "entailment_probability": 0.0882568359375,
+      "neutral_probability": 0.27197265625,
+      "nli_prediction": "contradiction",
+      "nli_confidence": 0.6396484375,
+      "relevance_score": 0.758829139
+    },
+    {
+      "title": "How Your Lungs Get the Job Done | American Lung Association",
+      "evidence": "You have two lungs, the left lung and the right lung. The left lung is slightly smaller and has a notch to give room for the heart. Each lung is divided into lobes—the left lung has two and the right lung has three—which are similar to balloons filled with sponge-like tissue. Each lobe receives air from its own branch of the bronchial tree, but they all have the same function: bringing oxygen into the bloodstream and removing carbon dioxide. That's why it's possible (but by no means ideal) to",
+      "url": "https://www.lung.org/blog/how-your-lungs-work",
+      "search_score": 0.74706274,
+      "contradiction_probability": 0.978515625,
+      "entailment_probability": 0.002017974853515625,
+      "neutral_probability": 0.0196685791015625,
+      "nli_prediction": "contradiction",
+      "nli_confidence": 0.978515625,
+      "relevance_score": 0.839643894
+    },
+    {
+      "title": "Lungs: Anatomy, Lobes, Function and Location (Diagram)",
+      "evidence": "Humans have two lungs, a right lung and a left lung, and they are not mirror images of each other. The right lung is a little wider and heavier and is divided into three lobes. The left lung has two lobes and a hollow along its front edge that makes room for the heart. Each lung sits inside its own sealed pleural sac, so air or fluid that leaks around one lung does not automatically reach the other.\n\n### What do the lungs look like? [...] ## At a Glance\n\nThe lungs are the paired organs of breathing in the chest. The right lung has 3 lobes and the left lung has 2, and together they hold about 6 liters of air at full capacity in an adult man. Inside them, about 300 to 500 million alveoli pass oxygen into the blood and take carbon dioxide out.\n\n## What Are the Lungs? [...] Lower respiratory tract\n\n# Lungs\n\nThe lungs are two spongy, cone-shaped organs in the chest that bring oxygen into the blood and remove carbon dioxide. They fill most of the thoracic cavity on either side of the heart, rest on the diaphragm, and form the largest part of the lower respiratory tract.\n\nBy The Respiratory System Editorial TeamUpdated November 2026\n\nIllustration of the two lungs in front view with the trachea, a three-lobed right lung and a two-lobed left lung\n\n## At a Glance",
+      "url": "https://www.therespiratorysystem.com/lungs",
+      "search_score": 0.7407374,
+      "contradiction_probability": 0.884765625,
+      "entailment_probability": 0.0171051025390625,
+      "neutral_probability": 0.097900390625,
+      "nli_prediction": "contradiction",
+      "nli_confidence": 0.884765625,
+      "relevance_score": 0.7983486900000001
+    },
+    {
+      "title": "Human Lungs | Parts of Respiratory system | Human anatomy | 3D animation videos",
+      "evidence": "Humans for respiration need a continuous supply of oxygen. Humans take in oxygen and leave out carbon dioxide, which is the poisonous waste product in the process of respiration. The lungs are essential respiratory organs in the human body. The human anatomy consists of two lungs. They can be called as the left and the right lung, respectively. The left lung has two lobes while the right lung has three lobes. The lungs contain approximately 1500 miles of airways and about 300 to 500 million [...] Humans for respiration need a continuous supply of oxygen.\nHumans take in oxygen and leave out carbon dioxide, which is the poisonous waste product in the process of respiration.\nThe lungs are essential respiratory organs in the human body.\nThe human anatomy consists of two lungs. They can be called as the left and the right lung, respectively.\nThe left lung has two lobes while the right lung has three lobes. [...] People who smoke have a lower lung capacity than non-smokers.\nLungs function similar to that of bellows, which is a mechanical device that blows strong current of air.\nLungs convert the hormones that cause the narrowing of blood vessels and drives the blood pressure up and also remove the waste products in the blood.\nA lung is measured to be between 10-12 inches long. The two lungs are separated by a structure called \"media sternum\".",
+      "url": "https://www.youtube.com/watch?v=B1w3s9m3hIg",
+      "search_score": 0.72749174,
+      "contradiction_probability": 0.9931640625,
+      "entailment_probability": 0.0017347335815429688,
+      "neutral_probability": 0.005290985107421875,
+      "nli_prediction": "contradiction",
+      "nli_confidence": 0.9931640625,
+      "relevance_score": 0.833760669
+    },
+    {
+      "title": "DID YOU KNOW? — 15 MORE SAFE LUNG FACTS!! • The lungs are the main organs of the respiratory system. • Humans normally have two lungs. • The right lung has three lobes.",
+      "evidence": "Humans normally have two lungs. • The right lung has three lobes. • The left lung has two lobes. • The left lung has a cardiac notch for the",
+      "url": "https://www.facebook.com/groups/424831822449099/posts/1681434660122136",
+      "search_score": 0.69688743,
+      "contradiction_probability": 0.998046875,
+      "entailment_probability": 0.00074005126953125,
+      "neutral_probability": 0.0011873245239257812,
+      "nli_prediction": "contradiction",
+      "nli_confidence": 0.998046875,
+      "relevance_score": 0.817351208
+    },
+    {
+      "title": "Lung | Wikipedia audio article",
+      "evidence": "that drives breathing is the diaphragm. The lungs also provide airflow that makes\nvocal sounds including human speech possible. Humans have two lungs, a right lung and a\nleft lung. They are situated within the thoracic cavity\nof the chest. The right lung is bigger than the left, which\nshares space in the chest with the heart. The lungs together weigh approximately 1.3\nkilograms (2.9 lb), and the right is heavier. The lungs are part of the lower respiratory [...] Humans have two lungs, a right lung and a left lung. They are situated within the thoracic cavity of the chest. The right lung is bigger than the left, which shares space in the chest with the heart. The lungs together weigh approximately 1.3 kilograms (2.9 lb), and the right is heavier. The lungs are part of the lower respiratory tract that begins at the trachea and branches into the bronchi and bronchioles, and which receive air breathed in via the conducting zone. The conducting zone ends at [...] The lungs are the primary organs of the respiratory system in humans and many other animals including a few fish and some snails. In mammals and most other vertebrates, two lungs are located near the backbone on either side of the heart. Their function in the respiratory system is to extract oxygen from the atmosphere and transfer it into the bloodstream, and to release carbon dioxide from the bloodstream into the atmosphere, in a process of gas exchange. Respiration is driven by different",
+      "url": "https://www.youtube.com/watch?v=KKKWK_VNmLI",
+      "search_score": 0.685002,
+      "contradiction_probability": 0.984375,
+      "entailment_probability": 0.00432586669921875,
+      "neutral_probability": 0.0112152099609375,
+      "nli_prediction": "contradiction",
+      "nli_confidence": 0.984375,
+      "relevance_score": 0.8047512000000001
+    },
+    {
+      "title": "Lungs (Page 1) / Science HQ / Math Is Fun Forum",
+      "evidence": "Humans have two lungs, a right lung and a left lung. They are situated within the thoracic cavity of the chest. The right lung is bigger than the left, and the left lung shares space in the chest with the heart. The lungs together weigh approximately 1.3 kilograms (2.9 lb), and the right is heavier. The lungs are part of the lower respiratory tract that begins at the trachea and branches into the bronchi and bronchioles, which receive air breathed in via the conducting zone. These divide until [...] Lungs\n\nGist\n\nLungs are the primary, spongy, pinkish-gray respiratory organs in the chest that enable breathing by exchanging oxygen for carbon dioxide, a process vital for life. They consist of lobes (three on the right, two on the left), fill with air via the trachea and bronchial tree during inhalation, and are protected by the rib cage and pleural membrane. [...] The lungs are the primary organs of the respiratory system in many animals, including humans. In mammals and most other tetrapods, two lungs are located near the backbone on either side of the heart. Their function in the respiratory system is to extract oxygen from the atmosphere and transfer it into the bloodstream, and to release carbon dioxide from the bloodstream into the atmosphere, in a process of gas exchange. Respiration is driven by different muscular systems in different species.",
+      "url": "https://www.mathisfunforum.com/viewtopic.php?pid=452299",
+      "search_score": 0.6715783,
+      "contradiction_probability": 0.9931640625,
+      "entailment_probability": 0.0029754638671875,
+      "neutral_probability": 0.0038776397705078125,
+      "nli_prediction": "contradiction",
+      "nli_confidence": 0.9931640625,
+      "relevance_score": 0.800212605
+    },
+    {
+      "title": "Lung",
+      "evidence": "Humans have two lungs, a right lung and a left lung. They are situated within the thoracic cavity of the chest. The right lung is bigger than the left, and the left lung shares space in the chest with the heart. The lungs together weigh approximately 1.3 kilograms (2.9 lb), and the right is heavier. The lungs are part of the lower respiratory tract that begins at the trachea and branches into the bronchi and bronchioles, which receive air breathed in via the conducting zone. These divide until [...] The lungs are the primary organs of the respiratory system in many animals, including humans(homo sapien ). In mammals and most other tetrapods, two lungs are located near the backbone on either side of the heart. Their function in the respiratory system is to extract oxygen from the atmosphere and transfer it into the bloodstream, and to release carbon dioxide from the bloodstream into the atmosphere, in a process of gas exchange. Respiration is driven by different muscular systems in",
+      "url": "https://en.wikipedia.org/wiki/Lung",
+      "search_score": 0.67017674,
+      "contradiction_probability": 0.9951171875,
+      "entailment_probability": 0.001678466796875,
+      "neutral_probability": 0.0031490325927734375,
+      "nli_prediction": "contradiction",
+      "nli_confidence": 0.9951171875,
+      "relevance_score": 0.8001529190000001
+    }
+  ],
+  "source_count": 8,
+  "relevant_source_count": 8,
+  "supporting_source_count": 0,
+  "contradicting_source_count": 7,
+  "conflicting_evidence": false
+}

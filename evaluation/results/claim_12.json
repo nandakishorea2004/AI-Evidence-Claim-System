@@ -1,0 +1,121 @@
+{
+  "status": "evidence_found",
+  "verdict": "REFUTES",
+  "claim": "Mount Everest is located in South America.",
+  "message": "Retrieved evidence contradicts the claim.",
+  "selected_evidence": {
+    "title": "[FREE] Mt. Everest can be found in: A. Africa B. North America C. Europe D. South America E. Asia - brainly.com",
+    "evidence": "1. Geographical Location: Mount Everest forms part of the Himalayas, which is the highest mountain range on Earth.\n2. Significance: This peak is not only the highest point on Earth but also represents a significant challenge for climbers due to its extreme altitude and weather conditions.\n3. Cultural Importance: The mountain is culturally significant, with deep ties to local Sherpa traditions and spiritual beliefs. [...] Mount Everest is located in Asia, specifically on the border between Nepal and China, and it is the highest mountain in the world, standing at 29,035 feet. It holds significant geographical and cultural importance. The correct answer to the question is E. Asia.\n\n### Explanation\n\nMount Everest is located in Asia, specifically on the border between Nepal and China. It is renowned for being the highest mountain in the world, with an elevation of 29,035 feet (8,848 meters) above sea level. [...] In conclusion, Mount Everest, the tallest mountain in the world, is distinctly located in Asia, marking it as a crucial point in both geographical and cultural maps of the world.\n\n### Examples & Evidence\n\nAn example of Mount Everest's significance can be seen in its role as a major climbing destination for adventurers from around the globe, challenging climbers with its altitude and harsh weather conditions.",
+    "url": "https://brainly.com/question/18931837",
+    "search_score": 0.6752295,
+    "contradiction_probability": 0.99951171875,
+    "entailment_probability": 0.00013899803161621094,
+    "neutral_probability": 0.0003466606140136719,
+    "nli_prediction": "contradiction",
+    "nli_confidence": 0.99951171875,
+    "relevance_score": 0.8049423875
+  },
+  "candidates": [
+    {
+      "title": "Mount Everest's Location: Brazil Or Nepal? Unraveling The Myth",
+      "evidence": "Mount Everest, the highest peak on Earth, stands at 8,848.86 meters (29,031.7 feet) above sea level. Its precise geographical location is in the Himalayas, straddling the border between Nepal and Tibet (an autonomous region of China). This fact is well-documented in geographical databases, atlases, and mountaineering literature. Brazil, on the other hand, is located in South America, bordered by the Atlantic Ocean and several countries, including Argentina, Bolivia, and Colombia. The distance [...] Mount Everest, the highest peak in the world at 8,848 meters (29,029 feet), is not located in Brazil. It is situated in the Himalayas, straddling the border between Nepal and Tibet, an autonomous region of China. Brazil, on the other hand, is a country in South America known for its diverse landscapes, including the Amazon rainforest, beaches, and the Andes mountains, but none of its geographical features include the iconic Mount Everest. This misconception likely arises from confusion between [...] $4.4 $8.44\n\nshunculture\n\n## Geographical Location: Mount Everest is in Nepal/Tibet, not Brazil, which is in South America",
+      "url": "https://shunculture.com/article/is-mount-everest-in-brazil",
+      "search_score": 0.80193585,
+      "contradiction_probability": 0.98193359375,
+      "entailment_probability": 0.01416778564453125,
+      "neutral_probability": 0.0040283203125,
+      "nli_prediction": "contradiction",
+      "nli_confidence": 0.98193359375,
+      "relevance_score": 0.8739349475
+    },
+    {
+      "title": "[FREE] Mt. Everest can be found in: A. Africa B. North America C. Europe D. South America E. Asia - brainly.com",
+      "evidence": "1. Geographical Location: Mount Everest forms part of the Himalayas, which is the highest mountain range on Earth.\n2. Significance: This peak is not only the highest point on Earth but also represents a significant challenge for climbers due to its extreme altitude and weather conditions.\n3. Cultural Importance: The mountain is culturally significant, with deep ties to local Sherpa traditions and spiritual beliefs. [...] Mount Everest is located in Asia, specifically on the border between Nepal and China, and it is the highest mountain in the world, standing at 29,035 feet. It holds significant geographical and cultural importance. The correct answer to the question is E. Asia.\n\n### Explanation\n\nMount Everest is located in Asia, specifically on the border between Nepal and China. It is renowned for being the highest mountain in the world, with an elevation of 29,035 feet (8,848 meters) above sea level. [...] In conclusion, Mount Everest, the tallest mountain in the world, is distinctly located in Asia, marking it as a crucial point in both geographical and cultural maps of the world.\n\n### Examples & Evidence\n\nAn example of Mount Everest's significance can be seen in its role as a major climbing destination for adventurers from around the globe, challenging climbers with its altitude and harsh weather conditions.",
+      "url": "https://brainly.com/question/18931837",
+      "search_score": 0.6752295,
+      "contradiction_probability": 0.99951171875,
+      "entailment_probability": 0.00013899803161621094,
+      "neutral_probability": 0.0003466606140136719,
+      "nli_prediction": "contradiction",
+      "nli_confidence": 0.99951171875,
+      "relevance_score": 0.8049423875
+    },
+    {
+      "title": "Where is Mount Everest Located? Location of Mount Everest",
+      "evidence": "Mount Everest is situated at the junction of the Eurasian continent and the South Asian subcontinent, which is the largest plateau in China and the highest in the world. It is on the Qinghai-Tibet Plateau, known as the \"Roof of the World\" and the \"Third Pole\". It is located on the border between Tibet and Nepal. The middle section of the Himalayas is located at 27°59′15.85″ north latitude and 86°55′39.51″ east longitude.\n\n### Location of Mount Everest in Countries [...] Mount Everest is located on the border between China and Nepal. The northern slope is in Tingri County of the Tibet Autonomous Region of the People's Republic of China, and the southern slope is in the Kingdom of Nepal. In addition to China's Tibet and Nepal, which straddles Mount Everest, the countries surrounding Mount Everest include Pakistan, India, Nepal, Sikkim and Bhutan.\n\n### Location of Mount Everest in the Himalayas [...] # Where is Mount Everest Located\n\nMount Everest, 8,848.86 meters above sea level, is the highest peak in the world. Located on the border of Tibet and Nepal, Mount Everest is the main peak of the Himalayas. Its northern slope belongs to Tibet and its southern slope belongs to Nepal. Therefore, Mount Everest has different names in Nepal and Tibet.\n\n### Names of Mount Everest",
+      "url": "https://www.greattibettour.com/tibet-travel-tips/where-is-mount-everest-located.html?amp=1",
+      "search_score": 0.6354487,
+      "contradiction_probability": 0.99951171875,
+      "entailment_probability": 0.00016021728515625,
+      "neutral_probability": 0.00033926963806152344,
+      "nli_prediction": "contradiction",
+      "nli_confidence": 0.99951171875,
+      "relevance_score": 0.7810739074999999
+    },
+    {
+      "title": "Where is Mount Everest Located? Exact Location & Travel Guide | Best Heritage Treks",
+      "evidence": "When looking for Mount Everest on a global map, the peak can be traced to the heart of South Asia, nestled within the formidable Himalayan mountain range. This giant chain acts as a dramatic geological barrier separating the Indian subcontinent from the vast Tibetan Plateau.\n\nTo be entirely precise, the exact geographic coordinates of the summit are 27°59′17″ N latitude and 86°55′31″ E longitude.\n\n### Which Country is Mount Everest In? [...] A common misconception among first-time travelers is that Mount Everest sits entirely within one nation, or even in neighboring India. The reality is far more fascinating: Mount Everest is located directly on the international border between Nepal and the Tibet Autonomous Region of China.\n\nThe border line passes precisely through the summit point. This means that when standing on the very peak of Everest, your left foot could technically be in Nepal while your right foot rests in China.",
+      "url": "https://www.bestheritagetour.com/blog/where-is-mount-everest-located",
+      "search_score": 0.6348829,
+      "contradiction_probability": 0.99951171875,
+      "entailment_probability": 0.00012218952178955078,
+      "neutral_probability": 0.0003352165222167969,
+      "nli_prediction": "contradiction",
+      "nli_confidence": 0.99951171875,
+      "relevance_score": 0.7807344275000001
+    },
+    {
+      "title": "Where Is Mount Everest Located? Nepal or Tibet?",
+      "evidence": "These facts make Everest’s location even more fascinating.\n\nMount Everest is located in South Asia, near several countries influenced by the Himalayas.\n\nNearby countries include:\n\nThis strategic location makes Everest part of one of the most geographically and culturally diverse regions in the world.\n\nReaching Mount Everest is an adventure in itself. Due to its remote location in the Himalayas, there are no direct roads to the base of the highest mountain from the Nepal side. [...] Mount Everest lies exactly on the border between Nepal and Tibet (China), meaning the peak lies in an international border, so it is shared by both regions. The southern side of the mountain is in Nepal, while the northern side is in Tibet.\n\nOfficially, Mount Everest is shared by the two countries, Nepal and China. [...] Mount Everest, 8,848.86 meters (29,031.7 feet) above sea level, is located exactly on the border between Nepal and Tibet (China), in the Mahalangur Himal sub-range. Peak lies at approximately 27.9881° N latitude and 86.9250° E longitude, making it the highest mountain on Earth.\n\nThe southern side of Mount Everest lies in Nepal, while the northern side is in Tibet.\n\nTo clearly understand where Mount Everest is located, looking at a map helps visualize its position between Nepal and Tibet.",
+      "url": "https://boldhimalaya.com/where-is-mount-everest-located",
+      "search_score": 0.6281794,
+      "contradiction_probability": 0.9990234375,
+      "entailment_probability": 0.00018477439880371094,
+      "neutral_probability": 0.0006957054138183594,
+      "nli_prediction": "contradiction",
+      "nli_confidence": 0.9990234375,
+      "relevance_score": 0.776517015
+    },
+    {
+      "title": "Mount Everest Country: Where is Everest Located? Know the details - Blogs",
+      "evidence": "Mount Everest, the tallest mountain in the world, is in Nepal, a scenic landlocked country in South Asia. Nepal is bounded south by India and north by China. On the map, Nepal is a small country shaped like a rectangle in the Himalayas.\n\nNepal claims to be home to eight of the world's fourteen highest peaks, including Everest. Mount Everest sits on the border of Nepal and the Tibet Autonomous Region of China in northeastern Nepal. [...] ## Where Is Mount Everest on Google Earth?\n\nMount Everest is located in the Himalayan mountain range, on the border between Nepal and the Tibet Autonomous Region of China, for a chance to see it on Google Earth.\n\nIn the bar, just input \"27°59'17\" N, 86°55'31\" E. This will also state the exact location of the summit, which is the top of the Earth.",
+      "url": "https://www.everestviewtreks.com/blog/mount-everest-country-where-is-everest-located-know-the-details",
+      "search_score": 0.62738067,
+      "contradiction_probability": 0.99951171875,
+      "entailment_probability": 0.00013649463653564453,
+      "neutral_probability": 0.0002982616424560547,
+      "nli_prediction": "contradiction",
+      "nli_confidence": 0.99951171875,
+      "relevance_score": 0.7762330895
+    },
+    {
+      "title": "On which continent and in which country is Mount Everest located? - TravelAsker",
+      "evidence": "Mount Everest lies on the border between Nepal and Tibet, with the majority of the mountain laying on the Nepalese side. The border runs along the summit ridge, with the southern face of the mountain located in Nepal and the northern face in Tibet.\n\n## The challenges of climbing Mount Everest [...] Mount Everest is widely known as the highest point on earth, attracting thousands of adventurers and climbers every year. But where is it located exactly? This article aims to provide a detailed account of the geographical location of Mount Everest, on which continent it is situated, and the country that houses this iconic peak.\n\n## Geographical location of Mount Everest [...] Mount Everest is the crown jewel of Nepal’s Himalayas, standing at an elevation of 8,848 meters. The mountain holds a significant cultural and religious significance for the Nepalese people, and it is considered a symbol of national pride.\n\n## The significance of Mount Everest to Nepal",
+      "url": "https://travelasker.com/on-which-continent-and-in-which-country-is-mount-everest-located",
+      "search_score": 0.6239499,
+      "contradiction_probability": 0.99951171875,
+      "entailment_probability": 0.0001285076141357422,
+      "neutral_probability": 0.00040912628173828125,
+      "nli_prediction": "contradiction",
+      "nli_confidence": 0.99951171875,
+      "relevance_score": 0.7741746275
+    },
+    {
+      "title": "Where Is Mount Everest? Its Exact Location, Height & Facts",
+      "evidence": "| Feature | Details |\n---|\n| Location | Border of Nepal and Tibet (China) |\n| Official Height | 8,848.86 meters (29,031.7 feet) |\n| Local Names | Sagarmatha (Nepal), Chomolungma (Tibet, China) |\n| Coordinates | 27.9881°N, 86.9250°E |\n| Protected Areas | Sagarmatha National Park (Nepal), Qomolangma Nature Reserve (Tibet) |\n| Popular Climbing Routes | South Col (Nepal), North Col/Northeast Ridge (Tibet) |\n| First Ascent | 1953, Edmund Hillary & Tenzing Norgay |\n\n## Summary",
+      "url": "https://www.himalayanabode.com/where-is-mount-everest-guide-to-the-location-height-facts-more",
+      "search_score": 0.6225741,
+      "contradiction_probability": 0.9990234375,
+      "entailment_probability": 8.761882781982422e-05,
+      "neutral_probability": 0.0008311271667480469,
+      "nli_prediction": "contradiction",
+      "nli_confidence": 0.9990234375,
+      "relevance_score": 0.773153835
+    }
+  ],
+  "source_count": 8,
+  "relevant_source_count": 8,
+  "supporting_source_count": 0,
+  "contradicting_source_count": 8,
+  "conflicting_evidence": false
+}

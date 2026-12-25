@@ -1,0 +1,4 @@
+"Label","Precision","Recall","F1"
+"SUPPORTS",0.333333333333333,1,0.5
+"REFUTES",0,0,0
+"NOT ENOUGH INFO",0,0,0

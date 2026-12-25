@@ -1,0 +1,121 @@
+{
+  "status": "evidence_found",
+  "verdict": "SUPPORTS",
+  "claim": "Mount Everest is the highest mountain above sea level.",
+  "message": "Retrieved evidence supports the claim.",
+  "selected_evidence": {
+    "title": "Mount Everest: Earth’s Highest Mountain Above Sea Level",
+    "evidence": "Everest is a name that instantly evokes awe. Nestled high in the Himalayas, Mount Everest is widely recognized as the Earth’s highest mountain above sea level. The most commonly cited figure is 8, 848 meters, a number that has stood the test of time but has also evolved with more precise measurement techniques. In recent years, scientists and mountaineering communities have agreed on a refined height of 8, 848.86 meters, a slightly revised value that reflects improvements in measurement [...] Everest remains the highest point on Earth above sea level.The height is approximately 8, 848.86 meters in the latest measurements.Measurement is a collaborative effort involving national surveying agencies, scientists, and mountaineering communities.Social media conversations keep Everest in the public eye, blending science with storytelling and adventure.In summary, Mount Everest stands as Earth’s tallest mountain above sea level, and the ongoing refinement of its height showcases the blend [...] Official height: The widely accepted figure is near 8, 848 meters above sea level.Modern refinements: New measurements can add small refinements, such as the 8, 848.86 meters figure, reflecting improved accuracy.Measurement methods: A mix of ground surveys, GPS-based measurements, altimeters, and remote sensing contribute to the final height.Natural variability: Tectonic activity, snow and ice deposition, and weather conditions can introduce minor fluctuations in measurements over time.",
+    "url": "https://www.kaumimarg.com/news/81917-mount-everest-earth’s-highest-mountain-above-sea-level.aspx",
+    "search_score": 0.8778961,
+    "contradiction_probability": 0.0004248619079589844,
+    "entailment_probability": 0.998046875,
+    "neutral_probability": 0.0014095306396484375,
+    "nli_prediction": "entailment",
+    "nli_confidence": 0.998046875,
+    "relevance_score": 0.92595641
+  },
+  "candidates": [
+    {
+      "title": "Mount Everest (8848.86 meters): The World’s Highest Mountain",
+      "evidence": "Mount Everest is the highest mountain on Earth above sea level, rising 8,848.86 meters (29,031.7 feet) along the border of Nepal and Tibet in the Himalayas. Known as Sagarmatha and Chomolungma, Everest is the highest peak in the Mahalangur Himal and the defining summit of the Himalayan mountain system. Formed by the collision of the Indian and Eurasian tectonic plates around 50 million years ago, the mountain continues rising through tectonic uplift while anchoring one of Earth’s most extreme [...] ## What Makes Mount Everest the World's Highest Mountain?\n\nMount Everest is the world's highest mountain because its summit reaches 8,848.86 meters above mean sea level, the greatest elevation of any point on Earth's surface. This designation uses sea level as the universal baseline. Two competing metrics exist: height above sea level (where Everest wins) and distance from Earth's center (where Mount Chimborazo in Ecuador wins, due to the planet's equatorial bulge). [...] - Height: 8,848.86 meters above sea level, officially confirmed by China and Nepal in 2020 using GNSS and gravimetric survey methods.\n- Location: On the Nepal-Tibet (China) border within the Mahalangur Himal sub-range of the Himalayas, at 27.9881° N, 86.9250° E.\n- Formation: Created by the collision of the Indian and Eurasian tectonic plates approximately 50 million years ago; still growing at approximately 4 mm per year.",
+      "url": "https://www.nepalintrepidtreks.com/mount-everest-worlds-highest-mountain",
+      "search_score": 0.8838389,
+      "contradiction_probability": 0.0012598037719726562,
+      "entailment_probability": 0.9970703125,
+      "neutral_probability": 0.0018062591552734375,
+      "nli_prediction": "entailment",
+      "nli_confidence": 0.9970703125,
+      "relevance_score": 0.929131465
+    },
+    {
+      "title": "Mount Everest: Earth’s Highest Mountain Above Sea Level",
+      "evidence": "Everest is a name that instantly evokes awe. Nestled high in the Himalayas, Mount Everest is widely recognized as the Earth’s highest mountain above sea level. The most commonly cited figure is 8, 848 meters, a number that has stood the test of time but has also evolved with more precise measurement techniques. In recent years, scientists and mountaineering communities have agreed on a refined height of 8, 848.86 meters, a slightly revised value that reflects improvements in measurement [...] Everest remains the highest point on Earth above sea level.The height is approximately 8, 848.86 meters in the latest measurements.Measurement is a collaborative effort involving national surveying agencies, scientists, and mountaineering communities.Social media conversations keep Everest in the public eye, blending science with storytelling and adventure.In summary, Mount Everest stands as Earth’s tallest mountain above sea level, and the ongoing refinement of its height showcases the blend [...] Official height: The widely accepted figure is near 8, 848 meters above sea level.Modern refinements: New measurements can add small refinements, such as the 8, 848.86 meters figure, reflecting improved accuracy.Measurement methods: A mix of ground surveys, GPS-based measurements, altimeters, and remote sensing contribute to the final height.Natural variability: Tectonic activity, snow and ice deposition, and weather conditions can introduce minor fluctuations in measurements over time.",
+      "url": "https://www.kaumimarg.com/news/81917-mount-everest-earth’s-highest-mountain-above-sea-level.aspx",
+      "search_score": 0.8778961,
+      "contradiction_probability": 0.0004248619079589844,
+      "entailment_probability": 0.998046875,
+      "neutral_probability": 0.0014095306396484375,
+      "nli_prediction": "entailment",
+      "nli_confidence": 0.998046875,
+      "relevance_score": 0.92595641
+    },
+    {
+      "title": "Why Is Mount Everest Called the Highest Mountain in the World",
+      "evidence": "## Quick Answer\n\nMount Everest is called the highest mountain in the world because its summit reaches 8848.86 metres above sea level. That makes it the highest point on Earth when mountains are measured by elevation.\n\nThe important phrase is “above sea level.” Everest is not necessarily the tallest mountain from base to summit, and it is not the largest mountain by volume. It is the highest because its summit has the greatest elevation above mean sea level.\n\n## How Tall Is Mount Everest [...] ## Final Thoughts\n\nMount Everest is called the highest mountain in the world because its summit reaches 8848.86 metres above sea level. It is not the tallest mountain by every possible definition, but by the standard most commonly used around the world, Everest is the highest point on Earth. [...] This is why Everest is not just famous as a geographical point. It is also a symbol of high altitude risk.\n\n## What Ordinary Travellers Should Know\n\nIf you simply want to understand Everest, remember three things:\n\n- Mount Everest is 8848.86 metres high\n- It is the highest mountain by elevation above sea level\n- It stands on the border between Tibet in China and Nepal",
+      "url": "https://tfstents.co.uk/blogs/news/why-is-mount-everest-the-highest-mountain",
+      "search_score": 0.87621135,
+      "contradiction_probability": 0.006397247314453125,
+      "entailment_probability": 0.9853515625,
+      "neutral_probability": 0.0084075927734375,
+      "nli_prediction": "entailment",
+      "nli_confidence": 0.9853515625,
+      "relevance_score": 0.919867435
+    },
+    {
+      "title": "Mount Everest - Wikipedia",
+      "evidence": "Mount Everest (known in Nepali as Sagarmāthā( in Sherpa as Chamolangma( and in Tibetan \"Tibetan language (standard)\") as Jomolangma/Čhomolangma( is the highest mountain on Earth above sea level. It lies in the Mahalangur Himal sub-range of the Himalayas and marks part of the China–Nepal border at its summit.( Its height was most recently measured in 2020 through a joint survey by Nepalese and Chinese authorities as 8,848.86 m (29,031 ft 8+1⁄2 in).(",
+      "url": "https://en.wikipedia.org/wiki/Mount_Everest",
+      "search_score": 0.8749346,
+      "contradiction_probability": 0.002216339111328125,
+      "entailment_probability": 0.9921875,
+      "neutral_probability": 0.005767822265625,
+      "nli_prediction": "entailment",
+      "nli_confidence": 0.9921875,
+      "relevance_score": 0.92183576
+    },
+    {
+      "title": "What is the highest point on Earth as measured from Earth's center?",
+      "evidence": "Mount Everest, located in Nepal and Tibet, is usually said to be the highest mountain on Earth. Reaching 8,848 meters29,029 feet at its summit, Everest is indeed the highest point above global mean sea level—the average level for the ocean surface from which elevations are measured. But the summit of Mt. Everest is not the farthest point from Earth’s center. [...] Mount Everest's peak is the highest altitude above mean sea level at 29,029 feet [8,848 meters].\n Mount Chimborazo's peak is the furthest point on Earth from Earth's center. The summit is over 6,800 feet [2,072 meters] farther from Earth's center than Mount Everest's summit.\n Mauna Kea is the tallest mountain from base to peak at more than 33,500 feet [10,210 meters].\n\n##### More Information\n\n##### Get Social\n\n###### Social",
+      "url": "https://oceanservice.noaa.gov/facts/highestpoint.html",
+      "search_score": 0.86083776,
+      "contradiction_probability": 0.014923095703125,
+      "entailment_probability": 0.97314453125,
+      "neutral_probability": 0.01186370849609375,
+      "nli_prediction": "entailment",
+      "nli_confidence": 0.97314453125,
+      "relevance_score": 0.9057604685
+    },
+    {
+      "title": "EP.77 Mount Everest: The Highest Mountain on Earth | History, Climbing & Facts",
+      "evidence": "# EP.77 Mount Everest: The Highest Mountain on Earth | History, Climbing & Facts\n\n🏔️ Mount Everest — The Highest Mountain on Earth\n\nRising 8,848.86 meters (29,031.7 feet) above sea level, Mount Everest is the highest mountain on Earth. Located in the Himalayas on the border between Nepal and Tibet, Everest has become one of the world's greatest symbols of exploration, endurance, and human ambition. [...] 86 meters. Now, that's not just some rough back of the napkin estimate. This is the precise elevation. Back in 2020, through a joint survey by both Nepalese and Chinese authorities, this exact figure was locked in as the official height above sea level. To put that into perspective for a second, you are looking at over 29,031 ft extending straight up into the thin atmosphere. Geographically, this giant sits squarely in the Mahalonga Himal subrange, marking the border between China and Nepal. [...] around the word tallest when talking about Everest, but you know, that entirely depends on your definition. As you'll see here, Everest is undeniably the highest point above sea level. No contest. But if you measure a mountain from its absolute base on the ocean floor all the way up to its peak, Hawaii's Monacaya absolutely crushes Everest, rising over 10,200 m. What if you only look at land-based baseto peak measurements? Well, Denali in Alaska actually rises farther from its surrounding plane",
+      "url": "https://www.youtube.com/watch?v=zR66ugo_E4g",
+      "search_score": 0.8601343,
+      "contradiction_probability": 0.036102294921875,
+      "entailment_probability": 0.947265625,
+      "neutral_probability": 0.01666259765625,
+      "nli_prediction": "entailment",
+      "nli_confidence": 0.947265625,
+      "relevance_score": 0.89498683
+    },
+    {
+      "title": "Highest Mountain in the World – Mount Everest Height & Facts",
+      "evidence": "The highest mountain on Earth, the Mount Everest, measures 8,848.86 m or 29,031.69 ft above sea level. The mighty Himalaya Mountains, where Everest is situated, form the border between Nepal and the Tibet Autonomous Region of China. Because of its extreme height, the snow-capped peak of Mount Everest attracts all sorts of people: explorers, mountaineers, scientists and travelers from all parts of the globe. [...] Mount Everest stands at an impressive 8,848.86m or 29,031.69ft above sea level. The ancient mountain is unlike any other on Earth, and with a long history of amazing stories of climbing feats, the mountain is sure to remain in the Earth’s geography and history for long. [...] ## How High Is Mount Everest?\n\nEverest’s official height is 8,848.86m (or 29,031.69ft) above sea level. Nepal and China announced this jointly in December 2020, following years of detailed surveys by both countries.\n\nEverest’s height is a complex figure to measure. A host of factors including the Earth’s profile, gravity, GPS readings and the depth of snow and ice on the summit must all be taken into account in any measurement.",
+      "url": "https://www.burningcompass.com/blog/highest-mountain-in-the-world",
+      "search_score": 0.8556101,
+      "contradiction_probability": 0.0016832351684570312,
+      "entailment_probability": 0.98974609375,
+      "neutral_probability": 0.0083770751953125,
+      "nli_prediction": "entailment",
+      "nli_confidence": 0.98974609375,
+      "relevance_score": 0.9092644974999999
+    },
+    {
+      "title": "The Most Interesting Facts About Mount Everest",
+      "evidence": "Classic Everest Base Camp Trek  \nEverest Base Camp Luxury Trek  \nEverest Base Camp Helicopter Tour with Landing Flight  \nSleep at Everest Base Camp Trek - Sleeping Overnight at EBC\n\n## Fascinating Facts About Mount Everest\n\n### 1. Everest is the highest mountain, standing 8,848.86 m above sea level\n\nThe most famous Mount Everest fact is also the simplest: Everest is the highest mountain above sea level on Earth.\n\nIts officially recognized elevation is 8,848.86 m (29,031.7 ft) above sea level. [...] Everest is the highest mountain above sea level.\n\nBut Mauna Kea in Hawaii measures more than Everest when measured from its underwater base to its summit.\n\nSo Everest holds the record that matters in conventional geographic terms: the highest elevation above sea level.\n\n### 3. The mountain is named after Sir George Everest\n\nThe world's highest peak is named after Sir George Everest.",
+      "url": "https://www.sublimetrails.com/blog/facts-about-mount-everest",
+      "search_score": 0.8548847,
+      "contradiction_probability": 0.004566192626953125,
+      "entailment_probability": 0.98193359375,
+      "neutral_probability": 0.01334381103515625,
+      "nli_prediction": "entailment",
+      "nli_confidence": 0.98193359375,
+      "relevance_score": 0.9057042575
+    }
+  ],
+  "source_count": 8,
+  "relevant_source_count": 8,
+  "supporting_source_count": 8,
+  "contradicting_source_count": 0,
+  "conflicting_evidence": false
+}

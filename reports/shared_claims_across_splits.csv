@@ -1,0 +1,4 @@
+"claim","train_labels","dev_labels","conflicting_across_splits"
+"Floyd Mayweather Jr. is a professional boxer.","SUPPORTS","SUPPORTS",FALSE
+"Saturn is a planet in the Solar System.","SUPPORTS","SUPPORTS",FALSE
+"Warren Beatty co-wrote Reds.","SUPPORTS","SUPPORTS",FALSE
